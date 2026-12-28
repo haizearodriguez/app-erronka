@@ -88,7 +88,7 @@ import { PreferencesService } from './services/preferences.service';
           </main>
 
           <footer>
-            ERRONKA · Aprender con datos abiertos 2026
+            ERRONKA · Open Data Euskadi 2026
           </footer>
 
         </div>

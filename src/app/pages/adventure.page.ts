@@ -22,6 +22,57 @@ import { Question } from "../models/adventure.model";
   selector: "app-adventure",
   standalone: true,
   imports: [NgFor, NgIf, ChatMessageComponent],
+  styles: [
+    `
+      .resume-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 1200;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        background: #0008;
+      }
+      .resume-dialog {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+        max-width: 420px;
+        max-height: 100%;
+        overflow-y: auto;
+        padding: 24px;
+        border-radius: 18px;
+        background: #fff;
+        color: #111;
+        text-align: center;
+      }
+      .resume-dialog app-chat-message {
+        text-align: left;
+      }
+      .resume-dialog h2,
+      .resume-dialog p {
+        margin: 0;
+      }
+      .resume-dialog button {
+        min-height: 50px;
+        flex-shrink: 0;
+        border-radius: 14px;
+        font-weight: 700;
+        color: #111;
+      }
+      .resume-main {
+        border: 0;
+        border-bottom: 4px solid #9dba1f;
+        background: #d9f45f;
+      }
+      .resume-second {
+        border: 2px solid #ddd;
+        background: #fff;
+      }
+    `,
+  ],
   template: `
     <section class="investigation-screen">
       <header class="investigation-top">
@@ -29,24 +80,19 @@ import { Question } from "../models/adventure.model";
           <strong>{{ data.title(id, prefs.lang()) }}</strong
           ><span>{{ prefs.grade() }}.º ESO</span>
         </div>
-        <div
-          class="investigation-progress"
-          aria-label="Progreso de la aventura"
-        >
-          <div class="progress-meta">
-            <strong>Progreso de la aventura</strong
-            ><span>{{ step < 12 ? step + 1 : 12 }}/12</span>
+        <div class="lesson-progress">
+          <div
+            class="lesson-bar"
+            role="progressbar"
+            aria-label="Progreso de la aventura"
+            aria-valuemin="0"
+            aria-valuemax="12"
+            [attr.aria-valuenow]="answers.length"
+          >
+            <span [style.width.%]="(answers.length * 100) / 12"></span>
           </div>
-          <div class="phase-track">
-            <div
-              *ngFor="let phase of phases"
-              class="phase-node"
-              [class.active]="phaseAt(phase.start)"
-              [class.completed]="step > phase.end"
-            >
-              <span class="phase-dot"></span><small>{{ phase.name }}</small>
-            </div>
-          </div>
+          <strong>{{ step < 12 ? step + 1 : 12 }}/12</strong>
+          <small>{{ phase }}</small>
         </div>
         <button class="finish-link" type="button" (click)="exit.emit()">
           Finalizar
@@ -84,80 +130,61 @@ import { Question } from "../models/adventure.model";
           </div>
         </aside>
         <div
-          class="investigation-chat"
+          class="investigation-chat lesson"
           #chatScroll
           role="region"
-          aria-label="Conversación"
+          aria-label="Aventura"
           tabindex="0"
         >
-          <ng-container *ngIf="mode === 'resume'; else chatContent">
-            <div class="resume-card">
-              <h2>Investigación empezada</h2>
-              <p>
-                {{ answers.length }} de {{ questions.length }} preguntas
-                respondidas.
-              </p>
-              <button class="primary" (click)="continueSaved()">
-                Continuar
-              </button>
-              <button class="secondary" (click)="restart()">
-                Empezar de nuevo
+          <app-chat-message
+            *ngFor="let line of history; trackBy: byIndex"
+            [line]="line"
+          ></app-chat-message>
+          <article
+            *ngIf="mode === 'playing' && step < questions.length"
+            class="investigation-question"
+          >
+            <app-chat-message [line]="current"></app-chat-message>
+            <div class="lesson-options">
+              <button
+                *ngFor="let i of order(); let j = index"
+                type="button"
+                class="lesson-option"
+                [class.selected]="selected === i && !checked"
+                [class.correct]="checked && i === questions[step].respuesta"
+                [class.wrong]="
+                  checked && selected === i && i !== questions[step].respuesta
+                "
+                [attr.aria-pressed]="selected === i"
+                [disabled]="checked"
+                (click)="chooseAnswer(i)"
+              >
+                <span class="lesson-letter">{{
+                  checked && i === questions[step].respuesta
+                    ? "✓"
+                    : checked && selected === i
+                      ? "✗"
+                      : letters[j]
+                }}</span>
+                {{ questions[step].opciones[prefs.lang()][i] }}
               </button>
             </div>
-          </ng-container>
-          <ng-template #chatContent>
-            <app-chat-message
-              *ngFor="let line of lines"
-              [line]="line"
-            ></app-chat-message>
-            <button *ngIf="mode === 'intro'" class="primary" (click)="begin()">
-              Empezar investigación →
-            </button>
-            <article
-              *ngIf="mode === 'playing' && step < questions.length"
-              class="investigation-question"
-            >
-              <h2>{{ questions[step].pregunta[prefs.lang()] }}</h2>
-              <div class="investigation-choices">
-                <button
-                  *ngFor="let i of order(); let j = index"
-                  type="button"
-                  [class.chosen]="pendingAnswer === i"
-                  [disabled]="pendingAnswer !== null"
-                  (click)="chooseAnswer(i)"
-                >
-                  <span class="choice-letter">{{ letters[j] }}</span
-                  >{{ questions[step].opciones[prefs.lang()][i] }}
-                </button>
-              </div>
-              <div
-                *ngIf="pendingAnswer !== null"
-                class="investigation-feedback"
-                role="status"
-              >
-                {{
-                  pendingAnswer === questions[step].respuesta
-                    ? "Correcto. "
-                    : "Respuesta registrada. "
-                }}
-                {{ questions[step].retroalimentacion[prefs.lang()] }}
-              </div>
-            </article>
-            <article *ngIf="mode === 'done'" class="result-card">
-              <h2>¡Investigación completada!</h2>
-              <p>Aciertos: {{ total() }}/{{ questions.length }}</p>
-              <p>
-                Diagnóstico {{ score(0, 3) }}/3 · Investigación
-                {{ score(3, 9) }}/6 · Transferencia {{ score(9, 12) }}/3
-              </p>
-              <button class="primary" (click)="restart()">
-                Repetir aventura
-              </button>
-            </article>
-          </ng-template>
+          </article>
+          <article *ngIf="mode === 'done'" class="result-card">
+            <h2>¡Investigación completada!</h2>
+            <p>Aciertos: {{ total() }}/{{ questions.length }}</p>
+            <p>
+              Diagnóstico {{ score(0, 3) }}/3 · Investigación
+              {{ score(3, 9) }}/6 · Transferencia {{ score(9, 12) }}/3
+            </p>
+          </article>
         </div>
       </div>
-      <footer class="investigation-actions">
+      <footer
+        class="investigation-actions lesson-footer"
+        [class.ok]="checked && isCorrect"
+        [class.ko]="checked && !isCorrect"
+      >
         <button
           type="button"
           class="show-evidence"
@@ -165,16 +192,79 @@ import { Question } from "../models/adventure.model";
         >
           ☷ Ver evidencias
         </button>
+        <div class="lesson-feedback" role="status">
+          <ng-container *ngIf="checked && mode === 'playing'">
+            <strong>{{
+              isCorrect ? "¡Muy bien!" : "Casi. Mira la respuesta marcada."
+            }}</strong>
+            <span>{{ questions[step].retroalimentacion[prefs.lang()] }}</span>
+          </ng-container>
+        </div>
         <button
-          *ngIf="mode === 'playing'"
+          *ngIf="mode === 'intro'"
           type="button"
-          class="next-challenge"
-          [disabled]="pendingAnswer === null"
+          class="lesson-btn"
+          (click)="begin()"
+        >
+          Continuar
+        </button>
+        <button
+          *ngIf="mode === 'playing' && !checked"
+          type="button"
+          class="lesson-btn"
+          [disabled]="selected === null"
+          (click)="check()"
+        >
+          Comprobar
+        </button>
+        <button
+          *ngIf="mode === 'playing' && checked"
+          type="button"
+          class="lesson-btn"
           (click)="next()"
         >
-          {{ step === 11 ? "Ver resultados" : "Siguiente reto" }} →
+          {{ step === 11 ? "Ver resultados" : "Continuar" }}
+        </button>
+        <button
+          *ngIf="mode === 'done'"
+          type="button"
+          class="lesson-btn"
+          (click)="restart()"
+        >
+          Repetir aventura
         </button>
       </footer>
+      <div *ngIf="mode === 'resume'" class="resume-overlay">
+        <div
+          class="resume-dialog"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="resume-title"
+        >
+          <app-chat-message [line]="resumeLine"></app-chat-message>
+          <h2 id="resume-title">
+            {{
+              answers.length >= questions.length
+                ? "Aventura completada"
+                : "Investigación empezada"
+            }}
+          </h2>
+          <p>
+            {{ answers.length }} de {{ questions.length }} preguntas
+            respondidas. Si empiezas de nuevo, se borrará este progreso.
+          </p>
+          <button type="button" class="resume-main" (click)="continueSaved()">
+            {{
+              answers.length >= questions.length
+                ? "Ver mis respuestas"
+                : "Continuar"
+            }}
+          </button>
+          <button type="button" class="resume-second" (click)="restart()">
+            Empezar de nuevo
+          </button>
+        </div>
+      </div>
     </section>
   `,
 })
@@ -189,20 +279,10 @@ export class AdventurePage implements OnChanges {
   mode: "intro" | "resume" | "playing" | "done" = "intro";
   answers: number[] = [];
   step = 0;
-  lines: ChatLine[] = [];
   evidenceOpen = false;
-  pendingAnswer: number | null = null;
+  selected: number | null = null;
+  checked = false;
   readonly letters = ["A", "B", "C", "D"];
-  readonly phases = [
-    { name: "Diagnóstico", start: 0, end: 2 },
-    { name: "Investigación", start: 3, end: 7 },
-    { name: "Decisión", start: 8, end: 8 },
-    { name: "Transferencia", start: 9, end: 11 },
-    { name: "Resultados", start: 12, end: 12 },
-  ];
-  phaseAt(start: number) {
-    return this.step >= start;
-  }
   questions: Question[] = [];
   get evidence() {
     const q = this.questions[Math.min(this.step, this.questions.length - 1)];
@@ -217,16 +297,59 @@ export class AdventurePage implements OnChanges {
       text: m ? text.slice(m[0].length) : text,
     };
   }
+  get current() {
+    return this.questionLine(this.questions[this.step]) as {
+      speaker: "ane" | "mikel";
+      text: string;
+    };
+  }
+  // Conversación ya contestada: se reconstruye a partir de las respuestas, en el idioma activo.
+  get history(): ChatLine[] {
+    const lang = this.prefs.lang();
+    const lines = [...this.narrative.introduction(this.id, lang)];
+    this.questions.slice(0, this.step).forEach((q, i) => {
+      const a = this.answers[i];
+      lines.push(this.questionLine(q));
+      lines.push({
+        speaker: "student",
+        kind: "answer",
+        text: (a === q.respuesta ? "✓ " : "✗ ") + q.opciones[lang][a],
+      });
+      lines.push({
+        speaker: i % 2 === 0 ? "ane" : "mikel",
+        kind: "feedback",
+        text: q.retroalimentacion[lang],
+      });
+    });
+    return lines;
+  }
+  byIndex(i: number) {
+    return i;
+  }
+  get resumeLine(): ChatLine {
+    return {
+      speaker: "ane",
+      text: "¿Quieres continuar donde lo dejaste o empezar de nuevo?",
+    };
+  }
+  get isCorrect() {
+    return this.selected === this.questions[this.step]?.respuesta;
+  }
   get phase() {
     return this.step < 3
       ? "Diagnóstico"
       : this.step < 9
-        ? "Investigación"
-        : "Transferencia";
+        ? this.step === 8
+          ? "Decisión"
+          : "Investigación"
+        : this.step < 12
+          ? "Transferencia"
+          : "Resultados";
   }
 
   ngOnChanges(_: SimpleChanges) {
-    this.pendingAnswer = null;
+    this.selected = null;
+    this.checked = false;
     this.evidenceOpen = false;
     const saved = this.progress.get(this.id, this.prefs.grade());
     this.answers = [...(saved?.answers || [])];
@@ -235,37 +358,14 @@ export class AdventurePage implements OnChanges {
       : this.data.pick(this.id, this.prefs.grade());
     this.step = this.answers.length;
     this.mode = this.step ? "resume" : "intro";
-    this.lines = this.narrative.introduction(this.id, this.prefs.lang());
   }
   begin() {
     this.mode = "playing";
-    this.lines.push(this.narrative.beforeQuestion(0, this.prefs.lang()));
     this.scrollDown();
   }
   continueSaved() {
-    this.rebuildHistory();
     this.mode = this.step >= this.questions.length ? "done" : "playing";
     this.scrollDown();
-  }
-  private rebuildHistory() {
-    this.lines = this.narrative.introduction(this.id, this.prefs.lang());
-    this.answers.forEach((a, i) => {
-      this.lines.push(this.narrative.beforeQuestion(i, this.prefs.lang()));
-      this.lines.push(this.questionLine(this.questions[i]));
-      this.lines.push({
-        speaker: "student",
-        kind: "answer",
-        text: this.questions[i].opciones[this.prefs.lang()][a],
-      });
-      this.lines.push({
-        ...this.narrative.afterAnswer(i, this.prefs.lang()),
-        text: this.questions[i].retroalimentacion[this.prefs.lang()],
-      });
-    });
-    if (this.step < this.questions.length)
-      this.lines.push(
-        this.narrative.beforeQuestion(this.step, this.prefs.lang()),
-      );
   }
   order(): number[] {
     const n = this.questions[this.step]?.opciones.es.length || 0;
@@ -274,45 +374,29 @@ export class AdventurePage implements OnChanges {
     return Array.from({ length: n }, (_, i) => (i + shift) % n);
   }
   chooseAnswer(i: number) {
-    if (
-      this.mode !== "playing" ||
-      this.pendingAnswer !== null ||
-      this.step >= this.questions.length
-    )
-      return;
-    const q = this.questions[this.step];
-    if (!Number.isInteger(i) || i < 0 || i >= q.opciones.es.length) return;
-    this.pendingAnswer = i;
-    this.scrollDown();
+    if (this.mode !== "playing" || this.checked) return;
+    this.selected = i;
   }
-  next() {
-    if (this.pendingAnswer === null || this.mode !== "playing") return;
-    const i = this.pendingAnswer;
-    const q = this.questions[this.step];
-    this.lines.push(this.questionLine(q));
-    this.lines.push({
-      speaker: "student",
-      kind: "answer",
-      text: q.opciones[this.prefs.lang()][i],
-    });
-    this.lines.push({
-      ...this.narrative.afterAnswer(this.step, this.prefs.lang()),
-      text: q.retroalimentacion[this.prefs.lang()],
-    });
-    this.answers.push(i);
-    this.step++;
-    this.pendingAnswer = null;
+  // La respuesta se guarda al comprobar: ya no se puede cambiar.
+  check() {
+    if (this.selected === null || this.checked || this.mode !== "playing")
+      return;
+    this.checked = true;
+    this.answers.push(this.selected);
     this.progress.save(
       this.id,
       this.prefs.grade(),
       this.questions.map((x) => x.id),
       this.answers,
     );
+    this.scrollDown();
+  }
+  next() {
+    if (!this.checked) return;
+    this.step = this.answers.length;
+    this.selected = null;
+    this.checked = false;
     if (this.step >= this.questions.length) this.mode = "done";
-    else
-      this.lines.push(
-        this.narrative.beforeQuestion(this.step, this.prefs.lang()),
-      );
     this.scrollDown();
   }
   score(a: number, b: number) {
@@ -328,8 +412,8 @@ export class AdventurePage implements OnChanges {
     this.questions = this.data.pick(this.id, this.prefs.grade());
     this.answers = [];
     this.step = 0;
-    this.pendingAnswer = null;
-    this.lines = this.narrative.introduction(this.id, this.prefs.lang());
+    this.selected = null;
+    this.checked = false;
     this.mode = "intro";
     this.scrollDown();
   }
