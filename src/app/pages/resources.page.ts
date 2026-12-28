@@ -5,11 +5,14 @@ import { AdventureService } from "../services/adventure.service";
   selector: "app-resources",
   standalone: true,
   imports: [NgFor],
-  template: `<section class="page">
+  template: ` <section class="page">
     <p class="eyebrow">TRANSPARENCIA</p>
+    <h1>Fuentes de datos</h1>
     <p>
-      Las aventuras utilizan datos abiertos. Puedes consultar las fuentes
-      originales:
+      Estas son las fichas oficiales de los conjuntos utilizados como
+      referencia. Las preguntas emplean una selección educativa de los datos;
+      consulta el periodo y las unidades del conjunto original antes de
+      interpretar cifras.
     </p>
     <div class="progress-grid">
       <article class="progress-card" *ngFor="let id of data.ids">
@@ -19,16 +22,16 @@ import { AdventureService } from "../services/adventure.service";
           [href]="data.sources[id][1]"
           target="_blank"
           rel="noopener noreferrer"
-          >Consultar fuente original ↗</a
+          >Consultar ficha oficial ↗</a
         >
       </article>
     </div>
     <p>
-      Los conjuntos de datos deben contrastarse antes de utilizar sus cifras
-      para evaluación.
+      La existencia de una ficha oficial no implica que todas las cifras de los
+      bancos estén contrastadas individualmente.
     </p>
   </section>`,
 })
 export class ResourcesPage {
-  data = inject(AdventureService);
+  readonly data = inject(AdventureService);
 }

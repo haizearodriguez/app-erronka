@@ -17,7 +17,6 @@ import { NarrativeService } from "../services/narrative.service";
 import { ChatMessageComponent } from "../components/chat-message.component";
 import { ChatLine } from "../models/chat.model";
 import { Question } from "../models/adventure.model";
-
 @Component({
   selector: "app-adventure",
   standalone: true,
@@ -48,19 +47,14 @@ import { Question } from "../models/adventure.model";
         color: #111;
         text-align: center;
       }
-      .resume-dialog app-chat-message {
-        text-align: left;
-      }
       .resume-dialog h2,
       .resume-dialog p {
         margin: 0;
       }
       .resume-dialog button {
         min-height: 50px;
-        flex-shrink: 0;
         border-radius: 14px;
         font-weight: 700;
-        color: #111;
       }
       .resume-main {
         border: 0;
@@ -73,200 +67,196 @@ import { Question } from "../models/adventure.model";
       }
     `,
   ],
-  template: `
-    <section class="investigation-screen">
-      <header class="investigation-top">
-        <div class="investigation-title">
-          <strong>{{ data.title(id, prefs.lang()) }}</strong
-          ><span>{{ prefs.grade() }}.º ESO</span>
-        </div>
-        <div class="lesson-progress">
-          <div
-            class="lesson-bar"
-            role="progressbar"
-            aria-label="Progreso de la aventura"
-            aria-valuemin="0"
-            aria-valuemax="12"
-            [attr.aria-valuenow]="answers.length"
-          >
-            <span [style.width.%]="(answers.length * 100) / 12"></span>
-          </div>
-          <strong>{{ step < 12 ? step + 1 : 12 }}/12</strong>
-          <small>{{ phase }}</small>
-        </div>
-        <button class="finish-link" type="button" (click)="exit.emit()">
-          Finalizar
-        </button>
-      </header>
-      <div class="investigation-body">
-        <aside
-          class="investigation-evidence"
-          [class.open]="evidenceOpen"
-          aria-label="Evidencias"
+  template: ` <section class="investigation-screen">
+    <header class="investigation-top">
+      <div class="investigation-title">
+        <strong>{{ data.title(id, prefs.lang()) }}</strong
+        ><span>{{ prefs.grade() }}.º ESO</span>
+      </div>
+      <div class="lesson-progress">
+        <div
+          class="lesson-bar"
+          role="progressbar"
+          aria-label="Progreso"
+          aria-valuemin="0"
+          aria-valuemax="12"
+          [attr.aria-valuenow]="answers.length"
         >
-          <div class="evidence-head">
-            <h2>Evidencias</h2>
+          <span [style.width.%]="(answers.length * 100) / 12"></span>
+        </div>
+        <strong>{{ step < 12 ? step + 1 : 12 }}/12</strong
+        ><small>{{ phase }}</small>
+      </div>
+      <button class="finish-link" type="button" (click)="exit.emit()">
+        Finalizar
+      </button>
+    </header>
+    <div class="investigation-body">
+      <aside
+        class="investigation-evidence"
+        [class.open]="evidenceOpen"
+        aria-label="Evidencias"
+      >
+        <div class="evidence-head">
+          <h2>Evidencias</h2>
+          <button
+            class="evidence-close"
+            type="button"
+            (click)="evidenceOpen = false"
+          >
+            ✕
+          </button>
+        </div>
+        <div class="evidence-sheet">
+          <h3>Datos del caso</h3>
+          <p *ngIf="!evidence.length">
+            No hay datos adicionales verificados para mostrar en este caso.
+          </p>
+          <div *ngFor="let item of evidence" class="evidence-row">
+            <span>{{ item[0] }}</span
+            ><strong>{{ item[1] }}</strong>
+          </div>
+          <a
+            [href]="data.sources[id][1]"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Ficha oficial de los datos ↗</a
+          >
+        </div>
+      </aside>
+      <div
+        class="investigation-chat lesson"
+        #chatScroll
+        role="region"
+        aria-label="Aventura"
+        tabindex="0"
+      >
+        <app-chat-message
+          *ngFor="let line of history; trackBy: byIndex"
+          [line]="line"
+        ></app-chat-message>
+        <article
+          *ngIf="mode === 'playing' && step < questions.length"
+          class="investigation-question"
+        >
+          <app-chat-message [line]="current"></app-chat-message>
+          <div class="lesson-options">
             <button
-              class="evidence-close"
+              *ngFor="let i of order(); let j = index"
               type="button"
-              (click)="evidenceOpen = false"
-              aria-label="Cerrar evidencias"
+              class="lesson-option"
+              [class.selected]="selected === i && !checked"
+              [class.correct]="checked && i === questions[step].respuesta"
+              [class.wrong]="
+                checked && selected === i && i !== questions[step].respuesta
+              "
+              [attr.aria-pressed]="selected === i"
+              [disabled]="checked"
+              (click)="chooseAnswer(i)"
             >
-              ✕
+              <span class="lesson-letter">{{
+                checked && i === questions[step].respuesta
+                  ? "✓"
+                  : checked && selected === i
+                    ? "✗"
+                    : letters[j]
+              }}</span
+              >{{ questions[step].opciones[prefs.lang()][i] }}
             </button>
           </div>
-          <div class="evidence-sheet">
-            <h3>Datos del caso</h3>
-            <div *ngFor="let item of evidence" class="evidence-row">
-              <span>{{ item[0] }}</span
-              ><strong>{{ item[1] }}</strong>
-            </div>
-            <a
-              [href]="data.sources[id][1]"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Fuente original ↗</a
-            >
-          </div>
-        </aside>
-        <div
-          class="investigation-chat lesson"
-          #chatScroll
-          role="region"
-          aria-label="Aventura"
-          tabindex="0"
-        >
-          <app-chat-message
-            *ngFor="let line of history; trackBy: byIndex"
-            [line]="line"
-          ></app-chat-message>
-          <article
-            *ngIf="mode === 'playing' && step < questions.length"
-            class="investigation-question"
-          >
-            <app-chat-message [line]="current"></app-chat-message>
-            <div class="lesson-options">
-              <button
-                *ngFor="let i of order(); let j = index"
-                type="button"
-                class="lesson-option"
-                [class.selected]="selected === i && !checked"
-                [class.correct]="checked && i === questions[step].respuesta"
-                [class.wrong]="
-                  checked && selected === i && i !== questions[step].respuesta
-                "
-                [attr.aria-pressed]="selected === i"
-                [disabled]="checked"
-                (click)="chooseAnswer(i)"
-              >
-                <span class="lesson-letter">{{
-                  checked && i === questions[step].respuesta
-                    ? "✓"
-                    : checked && selected === i
-                      ? "✗"
-                      : letters[j]
-                }}</span>
-                {{ questions[step].opciones[prefs.lang()][i] }}
-              </button>
-            </div>
-          </article>
-          <article *ngIf="mode === 'done'" class="result-card">
-            <h2>¡Investigación completada!</h2>
-            <p>Aciertos: {{ total() }}/{{ questions.length }}</p>
-            <p>
-              Diagnóstico {{ score(0, 3) }}/3 · Investigación
-              {{ score(3, 9) }}/6 · Transferencia {{ score(9, 12) }}/3
-            </p>
-          </article>
-        </div>
-      </div>
-      <footer
-        class="investigation-actions lesson-footer"
-        [class.ok]="checked && isCorrect"
-        [class.ko]="checked && !isCorrect"
-      >
-        <button
-          type="button"
-          class="show-evidence"
-          (click)="evidenceOpen = true"
-        >
-          ☷ Ver evidencias
-        </button>
-        <div class="lesson-feedback" role="status">
-          <ng-container *ngIf="checked && mode === 'playing'">
-            <strong>{{
-              isCorrect ? "¡Muy bien!" : "Casi. Mira la respuesta marcada."
-            }}</strong>
-            <span>{{ questions[step].retroalimentacion[prefs.lang()] }}</span>
-          </ng-container>
-        </div>
-        <button
-          *ngIf="mode === 'intro'"
-          type="button"
-          class="lesson-btn"
-          (click)="begin()"
-        >
-          Continuar
-        </button>
-        <button
-          *ngIf="mode === 'playing' && !checked"
-          type="button"
-          class="lesson-btn"
-          [disabled]="selected === null"
-          (click)="check()"
-        >
-          Comprobar
-        </button>
-        <button
-          *ngIf="mode === 'playing' && checked"
-          type="button"
-          class="lesson-btn"
-          (click)="next()"
-        >
-          {{ step === 11 ? "Ver resultados" : "Continuar" }}
-        </button>
-        <button
-          *ngIf="mode === 'done'"
-          type="button"
-          class="lesson-btn"
-          (click)="restart()"
-        >
-          Repetir aventura
-        </button>
-      </footer>
-      <div *ngIf="mode === 'resume'" class="resume-overlay">
-        <div
-          class="resume-dialog"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="resume-title"
-        >
-          <app-chat-message [line]="resumeLine"></app-chat-message>
-          <h2 id="resume-title">
-            {{
-              answers.length >= questions.length
-                ? "Aventura completada"
-                : "Investigación empezada"
-            }}
-          </h2>
+        </article>
+        <article *ngIf="mode === 'done'" class="result-card">
+          <h2>¡Investigación completada!</h2>
+          <p>Aciertos: {{ total() }}/{{ questions.length }}</p>
           <p>
-            {{ answers.length }} de {{ questions.length }} preguntas
-            respondidas. Si empiezas de nuevo, se borrará este progreso.
+            Diagnóstico {{ score(0, 3) }}/3 · Investigación {{ score(3, 9) }}/6
+            · Transferencia {{ score(9, 12) }}/3
           </p>
-          <button type="button" class="resume-main" (click)="continueSaved()">
-            {{
-              answers.length >= questions.length
-                ? "Ver mis respuestas"
-                : "Continuar"
-            }}
-          </button>
-          <button type="button" class="resume-second" (click)="restart()">
-            Empezar de nuevo
-          </button>
-        </div>
+        </article>
       </div>
-    </section>
-  `,
+    </div>
+    <footer
+      class="investigation-actions lesson-footer"
+      [class.ok]="checked && isCorrect"
+      [class.ko]="checked && !isCorrect"
+    >
+      <button type="button" class="show-evidence" (click)="evidenceOpen = true">
+        ☷ Ver evidencias
+      </button>
+      <div class="lesson-feedback" role="status">
+        <ng-container *ngIf="checked && mode === 'playing'"
+          ><strong>{{
+            isCorrect ? "¡Muy bien!" : "Revisa la respuesta señalada."
+          }}</strong
+          ><span>{{
+            questions[step].retroalimentacion[prefs.lang()]
+          }}</span></ng-container
+        >
+      </div>
+      <button
+        *ngIf="mode === 'intro'"
+        type="button"
+        class="lesson-btn"
+        (click)="begin()"
+      >
+        Continuar
+      </button>
+      <button
+        *ngIf="mode === 'playing' && !checked"
+        type="button"
+        class="lesson-btn"
+        [disabled]="selected === null"
+        (click)="check()"
+      >
+        Comprobar
+      </button>
+      <button
+        *ngIf="mode === 'playing' && checked"
+        type="button"
+        class="lesson-btn"
+        (click)="next()"
+      >
+        {{ step === 11 ? "Ver resultados" : "Continuar" }}
+      </button>
+      <button
+        *ngIf="mode === 'done'"
+        type="button"
+        class="lesson-btn"
+        (click)="restart()"
+      >
+        Repetir aventura
+      </button>
+    </footer>
+    <div *ngIf="mode === 'resume'" class="resume-overlay">
+      <div
+        class="resume-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="resume-title"
+      >
+        <app-chat-message [line]="resumeLine"></app-chat-message>
+        <h2 id="resume-title">
+          {{
+            answers.length >= questions.length
+              ? "Aventura completada"
+              : "Investigación empezada"
+          }}
+        </h2>
+        <p>
+          {{ answers.length }} de {{ questions.length }} preguntas respondidas.
+        </p>
+        <button type="button" class="resume-main" (click)="continueSaved()">
+          {{
+            answers.length >= questions.length
+              ? "Ver mis respuestas"
+              : "Continuar"
+          }}</button
+        ><button type="button" class="resume-second" (click)="restart()">
+          Empezar de nuevo
+        </button>
+      </div>
+    </div>
+  </section>`,
 })
 export class AdventurePage implements OnChanges {
   @Input({ required: true }) id = "plazas";
@@ -288,7 +278,6 @@ export class AdventurePage implements OnChanges {
     const q = this.questions[Math.min(this.step, this.questions.length - 1)];
     return q ? this.data.evidence(this.id, q.caso_id) : [];
   }
-  // El texto puede empezar por "Ane:" o "Mikel:"; si no, manda el campo personaje.
   private questionLine(q: Question): ChatLine {
     const text = q.pregunta[this.prefs.lang()];
     const m = /^(Ane|Mikel):\s*/.exec(text);
@@ -297,30 +286,39 @@ export class AdventurePage implements OnChanges {
       text: m ? text.slice(m[0].length) : text,
     };
   }
-  get current() {
-    return this.questionLine(this.questions[this.step]) as {
-      speaker: "ane" | "mikel";
-      text: string;
-    };
+  get current(): ChatLine {
+    return this.questionLine(this.questions[this.step]);
   }
-  // Conversación ya contestada: se reconstruye a partir de las respuestas, en el idioma activo.
   get history(): ChatLine[] {
-    const lang = this.prefs.lang();
-    const lines = [...this.narrative.introduction(this.id, lang)];
-    this.questions.slice(0, this.step).forEach((q, i) => {
-      const a = this.answers[i];
-      lines.push(this.questionLine(q));
-      lines.push({
-        speaker: "student",
-        kind: "answer",
-        text: (a === q.respuesta ? "✓ " : "✗ ") + q.opciones[lang][a],
-      });
-      lines.push({
-        speaker: i % 2 === 0 ? "ane" : "mikel",
-        kind: "feedback",
-        text: q.retroalimentacion[lang],
-      });
-    });
+    const lang = this.prefs.lang(),
+      lines = [...this.narrative.introduction(this.id, lang)];
+    // Only committed, advanced questions belong in history. The checked current question stays visible once.
+    for (let i = 0; i < this.step; i++) {
+      const q = this.questions[i],
+        a = this.answers[i];
+      if (!q || a === undefined) continue;
+      const before = this.narrative.beforeQuestion(i, lang);
+      if (before) lines.push(before);
+      lines.push(
+        this.questionLine(q),
+        {
+          speaker: "student",
+          kind: "answer",
+          text: (a === q.respuesta ? "✓ " : "✗ ") + q.opciones[lang][a],
+        },
+        {
+          speaker: q.personaje === "ane" ? "mikel" : "ane",
+          kind: "feedback",
+          text: q.retroalimentacion[lang],
+        },
+      );
+      const after = this.narrative.afterAnswer(i, lang);
+      if (after) lines.push(after);
+    }
+    if (this.mode === "playing" && this.step < this.questions.length) {
+      const before = this.narrative.beforeQuestion(this.step, lang);
+      if (before) lines.push(before);
+    }
     return lines;
   }
   byIndex(i: number) {
@@ -346,7 +344,6 @@ export class AdventurePage implements OnChanges {
           ? "Transferencia"
           : "Resultados";
   }
-
   ngOnChanges(_: SimpleChanges) {
     this.selected = null;
     this.checked = false;
@@ -374,10 +371,14 @@ export class AdventurePage implements OnChanges {
     return Array.from({ length: n }, (_, i) => (i + shift) % n);
   }
   chooseAnswer(i: number) {
-    if (this.mode !== "playing" || this.checked) return;
-    this.selected = i;
+    if (
+      this.mode === "playing" &&
+      !this.checked &&
+      i >= 0 &&
+      i < (this.questions[this.step]?.opciones.es.length || 0)
+    )
+      this.selected = i;
   }
-  // La respuesta se guarda al comprobar: ya no se puede cambiar.
   check() {
     if (this.selected === null || this.checked || this.mode !== "playing")
       return;
@@ -386,7 +387,7 @@ export class AdventurePage implements OnChanges {
     this.progress.save(
       this.id,
       this.prefs.grade(),
-      this.questions.map((x) => x.id),
+      this.questions.map((q) => q.id),
       this.answers,
     );
     this.scrollDown();
@@ -402,10 +403,10 @@ export class AdventurePage implements OnChanges {
   score(a: number, b: number) {
     return this.answers
       .slice(a, b)
-      .filter((v, i) => v === this.questions[a + i].respuesta).length;
+      .filter((v, i) => v === this.questions[a + i]?.respuesta).length;
   }
   total() {
-    return this.score(0, 12);
+    return this.score(0, this.questions.length);
   }
   restart() {
     this.progress.clear(this.id, this.prefs.grade());
