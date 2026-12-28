@@ -1,0 +1,4609 @@
+{
+  "schema": "erronka.question-bank.v1",
+  "estado": "BORRADOR_REVISAR_DIDACTICA_EUSKERA",
+  "aventura": "trafico",
+  "titulo": {
+    "es": "El enigma de la GI-40",
+    "eu": "GI-40ko enigma"
+  },
+  "fuente": {
+    "fuente": "CSV original aportado por la usuaria: 20261109_datosvelocidad (1).csv",
+    "catalogo": "https://opendata.euskadi.eus/catalogo/-/datos-trafico-semanales-velocidad-2026/",
+    "periodo": {
+      "inicio": "2026-11-09",
+      "fin": "2026-11-15"
+    },
+    "formato_origen": "CSV separado por punto y coma; codificación Windows-1252; coma decimal",
+    "nota": "Datos de medición, no estimaciones de duración de trayectos"
+  },
+  "advertencias": [
+    "Los registros son observaciones de detectores, no tiempos de viaje.",
+    "La velocidad media no representa cada vehículo.",
+    "Los rangos no permiten deducir por sí solos infracciones ni causas de congestión.",
+    "La decisión ciudadana se coloca como sexto reto de investigación."
+  ],
+  "casos": {
+    "trafico-c01": {
+      "fecha": "2026-11-09",
+      "hora": "08:00:00 - 08:30:00",
+      "detector": "Lento A LA GI-41",
+      "vehiculos_totales": 291,
+      "velocidad_media_kmh": 71.94,
+      "rangos_velocidad": {
+        "0_50_kmh": 2,
+        "50_80_kmh": 229,
+        "80_120_kmh": 60,
+        "120_255_kmh": 0
+      },
+      "rangos_longitud": {
+        "0_6_m": 252,
+        "6_999_m": 39
+      }
+    },
+    "trafico-c02": {
+      "fecha": "2026-11-09",
+      "hora": "17:00:00 - 17:30:00",
+      "detector": "Lento ROTONDA GARBERA",
+      "vehiculos_totales": 425,
+      "velocidad_media_kmh": 67.75,
+      "rangos_velocidad": {
+        "0_50_kmh": 4,
+        "50_80_kmh": 383,
+        "80_120_kmh": 38,
+        "120_255_kmh": 0
+      },
+      "rangos_longitud": {
+        "0_6_m": 402,
+        "6_999_m": 23
+      }
+    },
+    "trafico-c03": {
+      "fecha": "2026-11-10",
+      "hora": "08:00:00 - 08:30:00",
+      "detector": "Lento A LA GI-41",
+      "vehiculos_totales": 292,
+      "velocidad_media_kmh": 69.64,
+      "rangos_velocidad": {
+        "0_50_kmh": 9,
+        "50_80_kmh": 234,
+        "80_120_kmh": 49,
+        "120_255_kmh": 0
+      },
+      "rangos_longitud": {
+        "0_6_m": 256,
+        "6_999_m": 36
+      }
+    },
+    "trafico-c04": {
+      "fecha": "2026-11-10",
+      "hora": "17:00:00 - 17:30:00",
+      "detector": "Lento ROTONDA GARBERA",
+      "vehiculos_totales": 449,
+      "velocidad_media_kmh": 68.1,
+      "rangos_velocidad": {
+        "0_50_kmh": 2,
+        "50_80_kmh": 405,
+        "80_120_kmh": 42,
+        "120_255_kmh": 0
+      },
+      "rangos_longitud": {
+        "0_6_m": 411,
+        "6_999_m": 38
+      }
+    },
+    "trafico-c05": {
+      "fecha": "2026-11-11",
+      "hora": "08:00:00 - 08:30:00",
+      "detector": "Lento A LA GI-41",
+      "vehiculos_totales": 214,
+      "velocidad_media_kmh": 70.16,
+      "rangos_velocidad": {
+        "0_50_kmh": 3,
+        "50_80_kmh": 176,
+        "80_120_kmh": 35,
+        "120_255_kmh": 0
+      },
+      "rangos_longitud": {
+        "0_6_m": 200,
+        "6_999_m": 14
+      }
+    },
+    "trafico-c06": {
+      "fecha": "2026-11-11",
+      "hora": "17:00:00 - 17:30:00",
+      "detector": "Lento ROTONDA GARBERA",
+      "vehiculos_totales": 347,
+      "velocidad_media_kmh": 67.56,
+      "rangos_velocidad": {
+        "0_50_kmh": 4,
+        "50_80_kmh": 313,
+        "80_120_kmh": 30,
+        "120_255_kmh": 0
+      },
+      "rangos_longitud": {
+        "0_6_m": 335,
+        "6_999_m": 12
+      }
+    },
+    "trafico-c07": {
+      "fecha": "2026-11-12",
+      "hora": "08:00:00 - 08:30:00",
+      "detector": "Lento A LA GI-41",
+      "vehiculos_totales": 282,
+      "velocidad_media_kmh": 67.59,
+      "rangos_velocidad": {
+        "0_50_kmh": 8,
+        "50_80_kmh": 244,
+        "80_120_kmh": 30,
+        "120_255_kmh": 0
+      },
+      "rangos_longitud": {
+        "0_6_m": 250,
+        "6_999_m": 32
+      }
+    },
+    "trafico-c08": {
+      "fecha": "2026-11-12",
+      "hora": "17:00:00 - 17:30:00",
+      "detector": "Lento ROTONDA GARBERA",
+      "vehiculos_totales": 423,
+      "velocidad_media_kmh": 65.71,
+      "rangos_velocidad": {
+        "0_50_kmh": 3,
+        "50_80_kmh": 408,
+        "80_120_kmh": 12,
+        "120_255_kmh": 0
+      },
+      "rangos_longitud": {
+        "0_6_m": 401,
+        "6_999_m": 22
+      }
+    },
+    "trafico-c09": {
+      "fecha": "2026-11-13",
+      "hora": "08:00:00 - 08:30:00",
+      "detector": "Lento A LA GI-41",
+      "vehiculos_totales": 277,
+      "velocidad_media_kmh": 67.83,
+      "rangos_velocidad": {
+        "0_50_kmh": 11,
+        "50_80_kmh": 231,
+        "80_120_kmh": 35,
+        "120_255_kmh": 0
+      },
+      "rangos_longitud": {
+        "0_6_m": 241,
+        "6_999_m": 36
+      }
+    },
+    "trafico-c10": {
+      "fecha": "2026-11-13",
+      "hora": "17:00:00 - 17:30:00",
+      "detector": "Lento ROTONDA GARBERA",
+      "vehiculos_totales": 409,
+      "velocidad_media_kmh": 66.56,
+      "rangos_velocidad": {
+        "0_50_kmh": 5,
+        "50_80_kmh": 380,
+        "80_120_kmh": 24,
+        "120_255_kmh": 0
+      },
+      "rangos_longitud": {
+        "0_6_m": 388,
+        "6_999_m": 21
+      }
+    },
+    "trafico-c11": {
+      "fecha": "2026-11-14",
+      "hora": "08:00:00 - 08:30:00",
+      "detector": "Lento A LA GI-41",
+      "vehiculos_totales": 107,
+      "velocidad_media_kmh": 70.09,
+      "rangos_velocidad": {
+        "0_50_kmh": 3,
+        "50_80_kmh": 85,
+        "80_120_kmh": 19,
+        "120_255_kmh": 0
+      },
+      "rangos_longitud": {
+        "0_6_m": 96,
+        "6_999_m": 11
+      }
+    },
+    "trafico-c12": {
+      "fecha": "2026-11-14",
+      "hora": "17:00:00 - 17:30:00",
+      "detector": "Lento ROTONDA GARBERA",
+      "vehiculos_totales": 334,
+      "velocidad_media_kmh": 67.17,
+      "rangos_velocidad": {
+        "0_50_kmh": 2,
+        "50_80_kmh": 309,
+        "80_120_kmh": 23,
+        "120_255_kmh": 0
+      },
+      "rangos_longitud": {
+        "0_6_m": 326,
+        "6_999_m": 8
+      }
+    }
+  },
+  "cursos": {
+    "1": {
+      "diagnostico": [
+        {
+          "id": "trafico-g1-q01",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "trafico-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-09, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-09ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "308",
+              "278",
+              "291"
+            ],
+            "eu": [
+              "308",
+              "278",
+              "291"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q02",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "trafico-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuántos vehículos aparecen juntos en los intervalos de 50 a 80 y de 80 a 120 km/h?",
+            "eu": "Mikel: Zenbat ibilgailu ageri dira guztira 50-80 eta 80-120 km/h tarteetan?"
+          },
+          "opciones": {
+            "es": [
+              "38",
+              "421",
+              "383"
+            ],
+            "eu": [
+              "38",
+              "421",
+              "383"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q03",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "trafico-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "Una media de las observaciones del intervalo",
+              "La velocidad de cada vehículo por separado",
+              "El tiempo exacto de todos los trayectos"
+            ],
+            "eu": [
+              "Tarteko behaketen batezbestekoa",
+              "Ibilgailu bakoitzaren abiadura",
+              "Bidaia guztien iraupen zehatza"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q04",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "trafico-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-10, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-10ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "466",
+              "436",
+              "449"
+            ],
+            "eu": [
+              "466",
+              "436",
+              "449"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q05",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "trafico-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuántos vehículos aparecen juntos en los intervalos de 50 a 80 y de 80 a 120 km/h?",
+            "eu": "Mikel: Zenbat ibilgailu ageri dira guztira 50-80 eta 80-120 km/h tarteetan?"
+          },
+          "opciones": {
+            "es": [
+              "35",
+              "211",
+              "176"
+            ],
+            "eu": [
+              "35",
+              "211",
+              "176"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q06",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "trafico-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "Que el mismo patrón se repita toda la semana",
+              "El número registrado de vehículos",
+              "La franja horaria de la medición"
+            ],
+            "eu": [
+              "Eredu bera aste osoan errepikatzen dela",
+              "Erregistratutako ibilgailu kopurua",
+              "Neurketaren ordu-tartea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q07",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "trafico-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-12, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-12ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "299",
+              "269",
+              "282"
+            ],
+            "eu": [
+              "299",
+              "269",
+              "282"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q08",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "trafico-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuántos vehículos aparecen juntos en los intervalos de 50 a 80 y de 80 a 120 km/h?",
+            "eu": "Mikel: Zenbat ibilgailu ageri dira guztira 50-80 eta 80-120 km/h tarteetan?"
+          },
+          "opciones": {
+            "es": [
+              "12",
+              "420",
+              "408"
+            ],
+            "eu": [
+              "12",
+              "420",
+              "408"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q09",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "trafico-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución hay que tomar al comparar detectores?",
+            "eu": "Ane: Zer kontuan hartu behar da detektagailuak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Comprobar sentido, carril y franja temporal",
+              "Sumar velocidades medias sin contexto",
+              "Suponer que miden exactamente lo mismo"
+            ],
+            "eu": [
+              "Noranzkoa, erreia eta ordu-tartea egiaztatzea",
+              "Batez besteko abiadurak testuingururik gabe batzea",
+              "Gauza bera neurtzen dutela pentsatzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "trafico-g1-q10",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "trafico-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-13, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-13ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "426",
+              "396",
+              "409"
+            ],
+            "eu": [
+              "426",
+              "396",
+              "409"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q11",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "trafico-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuántos vehículos aparecen juntos en los intervalos de 50 a 80 y de 80 a 120 km/h?",
+            "eu": "Mikel: Zenbat ibilgailu ageri dira guztira 50-80 eta 80-120 km/h tarteetan?"
+          },
+          "opciones": {
+            "es": [
+              "19",
+              "104",
+              "85"
+            ],
+            "eu": [
+              "19",
+              "104",
+              "85"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q12",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "trafico-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "Una media de las observaciones del intervalo",
+              "La velocidad de cada vehículo por separado",
+              "El tiempo exacto de todos los trayectos"
+            ],
+            "eu": [
+              "Tarteko behaketen batezbestekoa",
+              "Ibilgailu bakoitzaren abiadura",
+              "Bidaia guztien iraupen zehatza"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q13",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "trafico-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-09, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-09ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "308",
+              "278",
+              "291"
+            ],
+            "eu": [
+              "308",
+              "278",
+              "291"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q14",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "trafico-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuántos vehículos aparecen juntos en los intervalos de 50 a 80 y de 80 a 120 km/h?",
+            "eu": "Mikel: Zenbat ibilgailu ageri dira guztira 50-80 eta 80-120 km/h tarteetan?"
+          },
+          "opciones": {
+            "es": [
+              "38",
+              "421",
+              "383"
+            ],
+            "eu": [
+              "38",
+              "421",
+              "383"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q15",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "trafico-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "Que el mismo patrón se repita toda la semana",
+              "El número registrado de vehículos",
+              "La franja horaria de la medición"
+            ],
+            "eu": [
+              "Eredu bera aste osoan errepikatzen dela",
+              "Erregistratutako ibilgailu kopurua",
+              "Neurketaren ordu-tartea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q16",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "trafico-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-10, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-10ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "466",
+              "436",
+              "449"
+            ],
+            "eu": [
+              "466",
+              "436",
+              "449"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q17",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "trafico-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuántos vehículos aparecen juntos en los intervalos de 50 a 80 y de 80 a 120 km/h?",
+            "eu": "Mikel: Zenbat ibilgailu ageri dira guztira 50-80 eta 80-120 km/h tarteetan?"
+          },
+          "opciones": {
+            "es": [
+              "35",
+              "211",
+              "176"
+            ],
+            "eu": [
+              "35",
+              "211",
+              "176"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q18",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "trafico-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución hay que tomar al comparar detectores?",
+            "eu": "Ane: Zer kontuan hartu behar da detektagailuak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Comprobar sentido, carril y franja temporal",
+              "Sumar velocidades medias sin contexto",
+              "Suponer que miden exactamente lo mismo"
+            ],
+            "eu": [
+              "Noranzkoa, erreia eta ordu-tartea egiaztatzea",
+              "Batez besteko abiadurak testuingururik gabe batzea",
+              "Gauza bera neurtzen dutela pentsatzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q19",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "trafico-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-12, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-12ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "299",
+              "269",
+              "282"
+            ],
+            "eu": [
+              "299",
+              "269",
+              "282"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q20",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "trafico-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuántos vehículos aparecen juntos en los intervalos de 50 a 80 y de 80 a 120 km/h?",
+            "eu": "Mikel: Zenbat ibilgailu ageri dira guztira 50-80 eta 80-120 km/h tarteetan?"
+          },
+          "opciones": {
+            "es": [
+              "12",
+              "420",
+              "408"
+            ],
+            "eu": [
+              "12",
+              "420",
+              "408"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q21",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "trafico-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "Una media de las observaciones del intervalo",
+              "La velocidad de cada vehículo por separado",
+              "El tiempo exacto de todos los trayectos"
+            ],
+            "eu": [
+              "Tarteko behaketen batezbestekoa",
+              "Ibilgailu bakoitzaren abiadura",
+              "Bidaia guztien iraupen zehatza"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q22",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "trafico-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-13, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-13ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "426",
+              "396",
+              "409"
+            ],
+            "eu": [
+              "426",
+              "396",
+              "409"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q23",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "trafico-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuántos vehículos aparecen juntos en los intervalos de 50 a 80 y de 80 a 120 km/h?",
+            "eu": "Mikel: Zenbat ibilgailu ageri dira guztira 50-80 eta 80-120 km/h tarteetan?"
+          },
+          "opciones": {
+            "es": [
+              "19",
+              "104",
+              "85"
+            ],
+            "eu": [
+              "19",
+              "104",
+              "85"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q24",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "trafico-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "Que el mismo patrón se repita toda la semana",
+              "El número registrado de vehículos",
+              "La franja horaria de la medición"
+            ],
+            "eu": [
+              "Eredu bera aste osoan errepikatzen dela",
+              "Erregistratutako ibilgailu kopurua",
+              "Neurketaren ordu-tartea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q25",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "trafico-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-09, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-09ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "308",
+              "278",
+              "291"
+            ],
+            "eu": [
+              "308",
+              "278",
+              "291"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q26",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "trafico-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuántos vehículos aparecen juntos en los intervalos de 50 a 80 y de 80 a 120 km/h?",
+            "eu": "Mikel: Zenbat ibilgailu ageri dira guztira 50-80 eta 80-120 km/h tarteetan?"
+          },
+          "opciones": {
+            "es": [
+              "38",
+              "421",
+              "383"
+            ],
+            "eu": [
+              "38",
+              "421",
+              "383"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q27",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "trafico-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: El municipio quiere estudiar la movilidad en este tramo. ¿Qué decisión es responsable con estos datos?",
+            "eu": "Ane: Udalak tarte honetako mugikortasuna aztertu nahi du. Zein erabaki da arduratsua datu hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Comparar más días y franjas antes de decidir medidas",
+              "Atribuir el tráfico a una única causa sin más datos",
+              "Suponer que todas las carreteras tienen la misma situación"
+            ],
+            "eu": [
+              "Egun eta ordu-tarte gehiago alderatzea neurriak erabaki aurretik",
+              "Datu gehiagorik gabe trafikoa kausa bakarrari egoztea",
+              "Errepide guztietan egoera bera dela pentsatzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": true,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "trafico-g1-q28",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "trafico-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-10, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-10ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "466",
+              "436",
+              "449"
+            ],
+            "eu": [
+              "466",
+              "436",
+              "449"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q29",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "trafico-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuántos vehículos aparecen juntos en los intervalos de 50 a 80 y de 80 a 120 km/h?",
+            "eu": "Mikel: Zenbat ibilgailu ageri dira guztira 50-80 eta 80-120 km/h tarteetan?"
+          },
+          "opciones": {
+            "es": [
+              "35",
+              "211",
+              "176"
+            ],
+            "eu": [
+              "35",
+              "211",
+              "176"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q30",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "trafico-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "Una media de las observaciones del intervalo",
+              "La velocidad de cada vehículo por separado",
+              "El tiempo exacto de todos los trayectos"
+            ],
+            "eu": [
+              "Tarteko behaketen batezbestekoa",
+              "Ibilgailu bakoitzaren abiadura",
+              "Bidaia guztien iraupen zehatza"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q31",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "trafico-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-12, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-12ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "299",
+              "269",
+              "282"
+            ],
+            "eu": [
+              "299",
+              "269",
+              "282"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q32",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "trafico-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuántos vehículos aparecen juntos en los intervalos de 50 a 80 y de 80 a 120 km/h?",
+            "eu": "Mikel: Zenbat ibilgailu ageri dira guztira 50-80 eta 80-120 km/h tarteetan?"
+          },
+          "opciones": {
+            "es": [
+              "12",
+              "420",
+              "408"
+            ],
+            "eu": [
+              "12",
+              "420",
+              "408"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q33",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "trafico-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "Que el mismo patrón se repita toda la semana",
+              "El número registrado de vehículos",
+              "La franja horaria de la medición"
+            ],
+            "eu": [
+              "Eredu bera aste osoan errepikatzen dela",
+              "Erregistratutako ibilgailu kopurua",
+              "Neurketaren ordu-tartea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q34",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "trafico-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-13, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-13ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "426",
+              "396",
+              "409"
+            ],
+            "eu": [
+              "426",
+              "396",
+              "409"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q35",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "trafico-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuántos vehículos aparecen juntos en los intervalos de 50 a 80 y de 80 a 120 km/h?",
+            "eu": "Mikel: Zenbat ibilgailu ageri dira guztira 50-80 eta 80-120 km/h tarteetan?"
+          },
+          "opciones": {
+            "es": [
+              "19",
+              "104",
+              "85"
+            ],
+            "eu": [
+              "19",
+              "104",
+              "85"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g1-q36",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "trafico-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución hay que tomar al comparar detectores?",
+            "eu": "Ane: Zer kontuan hartu behar da detektagailuak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Comprobar sentido, carril y franja temporal",
+              "Sumar velocidades medias sin contexto",
+              "Suponer que miden exactamente lo mismo"
+            ],
+            "eu": [
+              "Noranzkoa, erreia eta ordu-tartea egiaztatzea",
+              "Batez besteko abiadurak testuingururik gabe batzea",
+              "Gauza bera neurtzen dutela pentsatzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "trafico-g1-q27"
+      }
+    },
+    "2": {
+      "diagnostico": [
+        {
+          "id": "trafico-g2-q01",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "trafico-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-09, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-09ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "412",
+              "425",
+              "442"
+            ],
+            "eu": [
+              "412",
+              "425",
+              "442"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q02",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "trafico-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia entre los vehículos de los intervalos 50-80 y 80-120 km/h?",
+            "eu": "Mikel: Zein da 50-80 eta 80-120 km/h tarteetako ibilgailuen kopuruen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "185",
+              "283",
+              "49"
+            ],
+            "eu": [
+              "185",
+              "283",
+              "49"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q03",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "trafico-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "La velocidad de cada vehículo por separado",
+              "El tiempo exacto de todos los trayectos",
+              "Una media de las observaciones del intervalo"
+            ],
+            "eu": [
+              "Ibilgailu bakoitzaren abiadura",
+              "Bidaia guztien iraupen zehatza",
+              "Tarteko behaketen batezbestekoa"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q04",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "trafico-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-11, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-11ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "201",
+              "214",
+              "231"
+            ],
+            "eu": [
+              "201",
+              "214",
+              "231"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q05",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "trafico-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia entre los vehículos de los intervalos 50-80 y 80-120 km/h?",
+            "eu": "Mikel: Zein da 50-80 eta 80-120 km/h tarteetako ibilgailuen kopuruen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "283",
+              "343",
+              "30"
+            ],
+            "eu": [
+              "283",
+              "343",
+              "30"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q06",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "trafico-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "El número registrado de vehículos",
+              "La franja horaria de la medición",
+              "Que el mismo patrón se repita toda la semana"
+            ],
+            "eu": [
+              "Erregistratutako ibilgailu kopurua",
+              "Neurketaren ordu-tartea",
+              "Eredu bera aste osoan errepikatzen dela"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q07",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "trafico-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-12, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-12ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "410",
+              "423",
+              "440"
+            ],
+            "eu": [
+              "410",
+              "423",
+              "440"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q08",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "trafico-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia entre los vehículos de los intervalos 50-80 y 80-120 km/h?",
+            "eu": "Mikel: Zein da 50-80 eta 80-120 km/h tarteetako ibilgailuen kopuruen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "196",
+              "266",
+              "35"
+            ],
+            "eu": [
+              "196",
+              "266",
+              "35"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q09",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "trafico-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución hay que tomar al comparar detectores?",
+            "eu": "Ane: Zer kontuan hartu behar da detektagailuak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Sumar velocidades medias sin contexto",
+              "Suponer que miden exactamente lo mismo",
+              "Comprobar sentido, carril y franja temporal"
+            ],
+            "eu": [
+              "Batez besteko abiadurak testuingururik gabe batzea",
+              "Gauza bera neurtzen dutela pentsatzea",
+              "Noranzkoa, erreia eta ordu-tartea egiaztatzea"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "trafico-g2-q10",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "trafico-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-14, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-14ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "94",
+              "107",
+              "124"
+            ],
+            "eu": [
+              "94",
+              "107",
+              "124"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q11",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "trafico-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia entre los vehículos de los intervalos 50-80 y 80-120 km/h?",
+            "eu": "Mikel: Zein da 50-80 eta 80-120 km/h tarteetako ibilgailuen kopuruen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "286",
+              "332",
+              "23"
+            ],
+            "eu": [
+              "286",
+              "332",
+              "23"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q12",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "trafico-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "La velocidad de cada vehículo por separado",
+              "El tiempo exacto de todos los trayectos",
+              "Una media de las observaciones del intervalo"
+            ],
+            "eu": [
+              "Ibilgailu bakoitzaren abiadura",
+              "Bidaia guztien iraupen zehatza",
+              "Tarteko behaketen batezbestekoa"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q13",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "trafico-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-09, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-09ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "412",
+              "425",
+              "442"
+            ],
+            "eu": [
+              "412",
+              "425",
+              "442"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q14",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "trafico-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia entre los vehículos de los intervalos 50-80 y 80-120 km/h?",
+            "eu": "Mikel: Zein da 50-80 eta 80-120 km/h tarteetako ibilgailuen kopuruen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "185",
+              "283",
+              "49"
+            ],
+            "eu": [
+              "185",
+              "283",
+              "49"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q15",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "trafico-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "El número registrado de vehículos",
+              "La franja horaria de la medición",
+              "Que el mismo patrón se repita toda la semana"
+            ],
+            "eu": [
+              "Erregistratutako ibilgailu kopurua",
+              "Neurketaren ordu-tartea",
+              "Eredu bera aste osoan errepikatzen dela"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q16",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "trafico-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-11, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-11ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "201",
+              "214",
+              "231"
+            ],
+            "eu": [
+              "201",
+              "214",
+              "231"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q17",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "trafico-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia entre los vehículos de los intervalos 50-80 y 80-120 km/h?",
+            "eu": "Mikel: Zein da 50-80 eta 80-120 km/h tarteetako ibilgailuen kopuruen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "283",
+              "343",
+              "30"
+            ],
+            "eu": [
+              "283",
+              "343",
+              "30"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q18",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "trafico-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución hay que tomar al comparar detectores?",
+            "eu": "Ane: Zer kontuan hartu behar da detektagailuak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Sumar velocidades medias sin contexto",
+              "Suponer que miden exactamente lo mismo",
+              "Comprobar sentido, carril y franja temporal"
+            ],
+            "eu": [
+              "Batez besteko abiadurak testuingururik gabe batzea",
+              "Gauza bera neurtzen dutela pentsatzea",
+              "Noranzkoa, erreia eta ordu-tartea egiaztatzea"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q19",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "trafico-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-12, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-12ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "410",
+              "423",
+              "440"
+            ],
+            "eu": [
+              "410",
+              "423",
+              "440"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q20",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "trafico-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia entre los vehículos de los intervalos 50-80 y 80-120 km/h?",
+            "eu": "Mikel: Zein da 50-80 eta 80-120 km/h tarteetako ibilgailuen kopuruen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "196",
+              "266",
+              "35"
+            ],
+            "eu": [
+              "196",
+              "266",
+              "35"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q21",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "trafico-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "La velocidad de cada vehículo por separado",
+              "El tiempo exacto de todos los trayectos",
+              "Una media de las observaciones del intervalo"
+            ],
+            "eu": [
+              "Ibilgailu bakoitzaren abiadura",
+              "Bidaia guztien iraupen zehatza",
+              "Tarteko behaketen batezbestekoa"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q22",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "trafico-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-14, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-14ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "94",
+              "107",
+              "124"
+            ],
+            "eu": [
+              "94",
+              "107",
+              "124"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q23",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "trafico-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia entre los vehículos de los intervalos 50-80 y 80-120 km/h?",
+            "eu": "Mikel: Zein da 50-80 eta 80-120 km/h tarteetako ibilgailuen kopuruen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "286",
+              "332",
+              "23"
+            ],
+            "eu": [
+              "286",
+              "332",
+              "23"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q24",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "trafico-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "El número registrado de vehículos",
+              "La franja horaria de la medición",
+              "Que el mismo patrón se repita toda la semana"
+            ],
+            "eu": [
+              "Erregistratutako ibilgailu kopurua",
+              "Neurketaren ordu-tartea",
+              "Eredu bera aste osoan errepikatzen dela"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q25",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "trafico-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-09, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-09ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "412",
+              "425",
+              "442"
+            ],
+            "eu": [
+              "412",
+              "425",
+              "442"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q26",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "trafico-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia entre los vehículos de los intervalos 50-80 y 80-120 km/h?",
+            "eu": "Mikel: Zein da 50-80 eta 80-120 km/h tarteetako ibilgailuen kopuruen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "185",
+              "283",
+              "49"
+            ],
+            "eu": [
+              "185",
+              "283",
+              "49"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q27",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "trafico-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: El municipio quiere estudiar la movilidad en este tramo. ¿Qué decisión es responsable con estos datos?",
+            "eu": "Ane: Udalak tarte honetako mugikortasuna aztertu nahi du. Zein erabaki da arduratsua datu hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Atribuir el tráfico a una única causa sin más datos",
+              "Suponer que todas las carreteras tienen la misma situación",
+              "Comparar más días y franjas antes de decidir medidas"
+            ],
+            "eu": [
+              "Datu gehiagorik gabe trafikoa kausa bakarrari egoztea",
+              "Errepide guztietan egoera bera dela pentsatzea",
+              "Egun eta ordu-tarte gehiago alderatzea neurriak erabaki aurretik"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": true,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "trafico-g2-q28",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "trafico-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-11, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-11ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "201",
+              "214",
+              "231"
+            ],
+            "eu": [
+              "201",
+              "214",
+              "231"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q29",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "trafico-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia entre los vehículos de los intervalos 50-80 y 80-120 km/h?",
+            "eu": "Mikel: Zein da 50-80 eta 80-120 km/h tarteetako ibilgailuen kopuruen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "283",
+              "343",
+              "30"
+            ],
+            "eu": [
+              "283",
+              "343",
+              "30"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q30",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "trafico-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "La velocidad de cada vehículo por separado",
+              "El tiempo exacto de todos los trayectos",
+              "Una media de las observaciones del intervalo"
+            ],
+            "eu": [
+              "Ibilgailu bakoitzaren abiadura",
+              "Bidaia guztien iraupen zehatza",
+              "Tarteko behaketen batezbestekoa"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q31",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "trafico-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-12, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-12ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "410",
+              "423",
+              "440"
+            ],
+            "eu": [
+              "410",
+              "423",
+              "440"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q32",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "trafico-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia entre los vehículos de los intervalos 50-80 y 80-120 km/h?",
+            "eu": "Mikel: Zein da 50-80 eta 80-120 km/h tarteetako ibilgailuen kopuruen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "196",
+              "266",
+              "35"
+            ],
+            "eu": [
+              "196",
+              "266",
+              "35"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q33",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "trafico-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "El número registrado de vehículos",
+              "La franja horaria de la medición",
+              "Que el mismo patrón se repita toda la semana"
+            ],
+            "eu": [
+              "Erregistratutako ibilgailu kopurua",
+              "Neurketaren ordu-tartea",
+              "Eredu bera aste osoan errepikatzen dela"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q34",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "trafico-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-14, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-14ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "94",
+              "107",
+              "124"
+            ],
+            "eu": [
+              "94",
+              "107",
+              "124"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q35",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "trafico-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia entre los vehículos de los intervalos 50-80 y 80-120 km/h?",
+            "eu": "Mikel: Zein da 50-80 eta 80-120 km/h tarteetako ibilgailuen kopuruen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "286",
+              "332",
+              "23"
+            ],
+            "eu": [
+              "286",
+              "332",
+              "23"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g2-q36",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "trafico-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución hay que tomar al comparar detectores?",
+            "eu": "Ane: Zer kontuan hartu behar da detektagailuak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Sumar velocidades medias sin contexto",
+              "Suponer que miden exactamente lo mismo",
+              "Comprobar sentido, carril y franja temporal"
+            ],
+            "eu": [
+              "Batez besteko abiadurak testuingururik gabe batzea",
+              "Gauza bera neurtzen dutela pentsatzea",
+              "Noranzkoa, erreia eta ordu-tartea egiaztatzea"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "trafico-g2-q27"
+      }
+    },
+    "3": {
+      "diagnostico": [
+        {
+          "id": "trafico-g3-q01",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "trafico-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-10, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-10ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "292",
+              "309",
+              "279"
+            ],
+            "eu": [
+              "292",
+              "309",
+              "279"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q02",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "trafico-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 50-80 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 50-80 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "9%",
+              "100%",
+              "90%"
+            ],
+            "eu": [
+              "9%",
+              "100%",
+              "90%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q03",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "trafico-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "El tiempo exacto de todos los trayectos",
+              "Una media de las observaciones del intervalo",
+              "La velocidad de cada vehículo por separado"
+            ],
+            "eu": [
+              "Bidaia guztien iraupen zehatza",
+              "Tarteko behaketen batezbestekoa",
+              "Ibilgailu bakoitzaren abiadura"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q04",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "trafico-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-11, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-11ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "347",
+              "364",
+              "334"
+            ],
+            "eu": [
+              "347",
+              "364",
+              "334"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q05",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "trafico-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 50-80 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 50-80 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "11%",
+              "97%",
+              "87%"
+            ],
+            "eu": [
+              "11%",
+              "97%",
+              "87%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q06",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "trafico-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "La franja horaria de la medición",
+              "Que el mismo patrón se repita toda la semana",
+              "El número registrado de vehículos"
+            ],
+            "eu": [
+              "Neurketaren ordu-tartea",
+              "Eredu bera aste osoan errepikatzen dela",
+              "Erregistratutako ibilgailu kopurua"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q07",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "trafico-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-13, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-13ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "277",
+              "294",
+              "264"
+            ],
+            "eu": [
+              "277",
+              "294",
+              "264"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q08",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "trafico-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 50-80 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 50-80 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "6%",
+              "99%",
+              "93%"
+            ],
+            "eu": [
+              "6%",
+              "99%",
+              "93%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q09",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "trafico-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución hay que tomar al comparar detectores?",
+            "eu": "Ane: Zer kontuan hartu behar da detektagailuak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Suponer que miden exactamente lo mismo",
+              "Comprobar sentido, carril y franja temporal",
+              "Sumar velocidades medias sin contexto"
+            ],
+            "eu": [
+              "Gauza bera neurtzen dutela pentsatzea",
+              "Noranzkoa, erreia eta ordu-tartea egiaztatzea",
+              "Batez besteko abiadurak testuingururik gabe batzea"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "trafico-g3-q10",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "trafico-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-14, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-14ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "334",
+              "351",
+              "321"
+            ],
+            "eu": [
+              "334",
+              "351",
+              "321"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q11",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "trafico-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 50-80 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 50-80 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "21%",
+              "99%",
+              "79%"
+            ],
+            "eu": [
+              "21%",
+              "99%",
+              "79%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q12",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "trafico-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "El tiempo exacto de todos los trayectos",
+              "Una media de las observaciones del intervalo",
+              "La velocidad de cada vehículo por separado"
+            ],
+            "eu": [
+              "Bidaia guztien iraupen zehatza",
+              "Tarteko behaketen batezbestekoa",
+              "Ibilgailu bakoitzaren abiadura"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q13",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "trafico-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-10, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-10ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "292",
+              "309",
+              "279"
+            ],
+            "eu": [
+              "292",
+              "309",
+              "279"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q14",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "trafico-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 50-80 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 50-80 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "9%",
+              "100%",
+              "90%"
+            ],
+            "eu": [
+              "9%",
+              "100%",
+              "90%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q15",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "trafico-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "La franja horaria de la medición",
+              "Que el mismo patrón se repita toda la semana",
+              "El número registrado de vehículos"
+            ],
+            "eu": [
+              "Neurketaren ordu-tartea",
+              "Eredu bera aste osoan errepikatzen dela",
+              "Erregistratutako ibilgailu kopurua"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q16",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "trafico-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-11, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-11ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "347",
+              "364",
+              "334"
+            ],
+            "eu": [
+              "347",
+              "364",
+              "334"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q17",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "trafico-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 50-80 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 50-80 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "11%",
+              "97%",
+              "87%"
+            ],
+            "eu": [
+              "11%",
+              "97%",
+              "87%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q18",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "trafico-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución hay que tomar al comparar detectores?",
+            "eu": "Ane: Zer kontuan hartu behar da detektagailuak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Suponer que miden exactamente lo mismo",
+              "Comprobar sentido, carril y franja temporal",
+              "Sumar velocidades medias sin contexto"
+            ],
+            "eu": [
+              "Gauza bera neurtzen dutela pentsatzea",
+              "Noranzkoa, erreia eta ordu-tartea egiaztatzea",
+              "Batez besteko abiadurak testuingururik gabe batzea"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q19",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "trafico-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-13, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-13ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "277",
+              "294",
+              "264"
+            ],
+            "eu": [
+              "277",
+              "294",
+              "264"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q20",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "trafico-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 50-80 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 50-80 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "6%",
+              "99%",
+              "93%"
+            ],
+            "eu": [
+              "6%",
+              "99%",
+              "93%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q21",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "trafico-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "El tiempo exacto de todos los trayectos",
+              "Una media de las observaciones del intervalo",
+              "La velocidad de cada vehículo por separado"
+            ],
+            "eu": [
+              "Bidaia guztien iraupen zehatza",
+              "Tarteko behaketen batezbestekoa",
+              "Ibilgailu bakoitzaren abiadura"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q22",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "trafico-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-14, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-14ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "334",
+              "351",
+              "321"
+            ],
+            "eu": [
+              "334",
+              "351",
+              "321"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q23",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "trafico-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 50-80 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 50-80 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "21%",
+              "99%",
+              "79%"
+            ],
+            "eu": [
+              "21%",
+              "99%",
+              "79%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q24",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "trafico-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "La franja horaria de la medición",
+              "Que el mismo patrón se repita toda la semana",
+              "El número registrado de vehículos"
+            ],
+            "eu": [
+              "Neurketaren ordu-tartea",
+              "Eredu bera aste osoan errepikatzen dela",
+              "Erregistratutako ibilgailu kopurua"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q25",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "trafico-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-10, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-10ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "292",
+              "309",
+              "279"
+            ],
+            "eu": [
+              "292",
+              "309",
+              "279"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q26",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "trafico-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 50-80 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 50-80 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "9%",
+              "100%",
+              "90%"
+            ],
+            "eu": [
+              "9%",
+              "100%",
+              "90%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q27",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "trafico-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: El municipio quiere estudiar la movilidad en este tramo. ¿Qué decisión es responsable con estos datos?",
+            "eu": "Ane: Udalak tarte honetako mugikortasuna aztertu nahi du. Zein erabaki da arduratsua datu hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Suponer que todas las carreteras tienen la misma situación",
+              "Comparar más días y franjas antes de decidir medidas",
+              "Atribuir el tráfico a una única causa sin más datos"
+            ],
+            "eu": [
+              "Errepide guztietan egoera bera dela pentsatzea",
+              "Egun eta ordu-tarte gehiago alderatzea neurriak erabaki aurretik",
+              "Datu gehiagorik gabe trafikoa kausa bakarrari egoztea"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": true,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "trafico-g3-q28",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "trafico-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-11, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-11ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "347",
+              "364",
+              "334"
+            ],
+            "eu": [
+              "347",
+              "364",
+              "334"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q29",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "trafico-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 50-80 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 50-80 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "11%",
+              "97%",
+              "87%"
+            ],
+            "eu": [
+              "11%",
+              "97%",
+              "87%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q30",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "trafico-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "El tiempo exacto de todos los trayectos",
+              "Una media de las observaciones del intervalo",
+              "La velocidad de cada vehículo por separado"
+            ],
+            "eu": [
+              "Bidaia guztien iraupen zehatza",
+              "Tarteko behaketen batezbestekoa",
+              "Ibilgailu bakoitzaren abiadura"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q31",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "trafico-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-13, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-13ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "277",
+              "294",
+              "264"
+            ],
+            "eu": [
+              "277",
+              "294",
+              "264"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q32",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "trafico-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 50-80 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 50-80 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "6%",
+              "99%",
+              "93%"
+            ],
+            "eu": [
+              "6%",
+              "99%",
+              "93%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q33",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "trafico-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "La franja horaria de la medición",
+              "Que el mismo patrón se repita toda la semana",
+              "El número registrado de vehículos"
+            ],
+            "eu": [
+              "Neurketaren ordu-tartea",
+              "Eredu bera aste osoan errepikatzen dela",
+              "Erregistratutako ibilgailu kopurua"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q34",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "trafico-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-14, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-14ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "334",
+              "351",
+              "321"
+            ],
+            "eu": [
+              "334",
+              "351",
+              "321"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q35",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "trafico-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 50-80 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 50-80 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "21%",
+              "99%",
+              "79%"
+            ],
+            "eu": [
+              "21%",
+              "99%",
+              "79%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g3-q36",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "trafico-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución hay que tomar al comparar detectores?",
+            "eu": "Ane: Zer kontuan hartu behar da detektagailuak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Suponer que miden exactamente lo mismo",
+              "Comprobar sentido, carril y franja temporal",
+              "Sumar velocidades medias sin contexto"
+            ],
+            "eu": [
+              "Gauza bera neurtzen dutela pentsatzea",
+              "Noranzkoa, erreia eta ordu-tartea egiaztatzea",
+              "Batez besteko abiadurak testuingururik gabe batzea"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "trafico-g3-q27"
+      }
+    },
+    "4": {
+      "diagnostico": [
+        {
+          "id": "trafico-g4-q01",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "trafico-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-10, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-10ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "466",
+              "436",
+              "449"
+            ],
+            "eu": [
+              "466",
+              "436",
+              "449"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q02",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "trafico-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 80-120 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 80-120 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "99%",
+              "16%",
+              "82%"
+            ],
+            "eu": [
+              "99%",
+              "16%",
+              "82%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q03",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "trafico-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "Una media de las observaciones del intervalo",
+              "La velocidad de cada vehículo por separado",
+              "El tiempo exacto de todos los trayectos"
+            ],
+            "eu": [
+              "Tarteko behaketen batezbestekoa",
+              "Ibilgailu bakoitzaren abiadura",
+              "Bidaia guztien iraupen zehatza"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q04",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "trafico-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-12, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-12ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "299",
+              "269",
+              "282"
+            ],
+            "eu": [
+              "299",
+              "269",
+              "282"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q05",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "trafico-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 80-120 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 80-120 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "99%",
+              "3%",
+              "96%"
+            ],
+            "eu": [
+              "99%",
+              "3%",
+              "96%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q06",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "trafico-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "Que el mismo patrón se repita toda la semana",
+              "El número registrado de vehículos",
+              "La franja horaria de la medición"
+            ],
+            "eu": [
+              "Eredu bera aste osoan errepikatzen dela",
+              "Erregistratutako ibilgailu kopurua",
+              "Neurketaren ordu-tartea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q07",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "trafico-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-13, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-13ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "426",
+              "396",
+              "409"
+            ],
+            "eu": [
+              "426",
+              "396",
+              "409"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q08",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "trafico-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 80-120 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 80-120 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "97%",
+              "18%",
+              "79%"
+            ],
+            "eu": [
+              "97%",
+              "18%",
+              "79%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q09",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "trafico-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución hay que tomar al comparar detectores?",
+            "eu": "Ane: Zer kontuan hartu behar da detektagailuak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Comprobar sentido, carril y franja temporal",
+              "Sumar velocidades medias sin contexto",
+              "Suponer que miden exactamente lo mismo"
+            ],
+            "eu": [
+              "Noranzkoa, erreia eta ordu-tartea egiaztatzea",
+              "Batez besteko abiadurak testuingururik gabe batzea",
+              "Gauza bera neurtzen dutela pentsatzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "trafico-g4-q10",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "trafico-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-09, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-09ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "308",
+              "278",
+              "291"
+            ],
+            "eu": [
+              "308",
+              "278",
+              "291"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q11",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "trafico-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 80-120 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 80-120 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "99%",
+              "9%",
+              "90%"
+            ],
+            "eu": [
+              "99%",
+              "9%",
+              "90%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q12",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "trafico-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "Una media de las observaciones del intervalo",
+              "La velocidad de cada vehículo por separado",
+              "El tiempo exacto de todos los trayectos"
+            ],
+            "eu": [
+              "Tarteko behaketen batezbestekoa",
+              "Ibilgailu bakoitzaren abiadura",
+              "Bidaia guztien iraupen zehatza"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q13",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "trafico-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-10, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-10ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "466",
+              "436",
+              "449"
+            ],
+            "eu": [
+              "466",
+              "436",
+              "449"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q14",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "trafico-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 80-120 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 80-120 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "99%",
+              "16%",
+              "82%"
+            ],
+            "eu": [
+              "99%",
+              "16%",
+              "82%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q15",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "trafico-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "Que el mismo patrón se repita toda la semana",
+              "El número registrado de vehículos",
+              "La franja horaria de la medición"
+            ],
+            "eu": [
+              "Eredu bera aste osoan errepikatzen dela",
+              "Erregistratutako ibilgailu kopurua",
+              "Neurketaren ordu-tartea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q16",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "trafico-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-12, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-12ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "299",
+              "269",
+              "282"
+            ],
+            "eu": [
+              "299",
+              "269",
+              "282"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q17",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "trafico-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 80-120 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 80-120 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "99%",
+              "3%",
+              "96%"
+            ],
+            "eu": [
+              "99%",
+              "3%",
+              "96%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q18",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "trafico-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución hay que tomar al comparar detectores?",
+            "eu": "Ane: Zer kontuan hartu behar da detektagailuak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Comprobar sentido, carril y franja temporal",
+              "Sumar velocidades medias sin contexto",
+              "Suponer que miden exactamente lo mismo"
+            ],
+            "eu": [
+              "Noranzkoa, erreia eta ordu-tartea egiaztatzea",
+              "Batez besteko abiadurak testuingururik gabe batzea",
+              "Gauza bera neurtzen dutela pentsatzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q19",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "trafico-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-13, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-13ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "426",
+              "396",
+              "409"
+            ],
+            "eu": [
+              "426",
+              "396",
+              "409"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q20",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "trafico-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 80-120 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 80-120 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "97%",
+              "18%",
+              "79%"
+            ],
+            "eu": [
+              "97%",
+              "18%",
+              "79%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q21",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "trafico-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "Una media de las observaciones del intervalo",
+              "La velocidad de cada vehículo por separado",
+              "El tiempo exacto de todos los trayectos"
+            ],
+            "eu": [
+              "Tarteko behaketen batezbestekoa",
+              "Ibilgailu bakoitzaren abiadura",
+              "Bidaia guztien iraupen zehatza"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q22",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "trafico-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-09, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-09ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "308",
+              "278",
+              "291"
+            ],
+            "eu": [
+              "308",
+              "278",
+              "291"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q23",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "trafico-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 80-120 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 80-120 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "99%",
+              "9%",
+              "90%"
+            ],
+            "eu": [
+              "99%",
+              "9%",
+              "90%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q24",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "trafico-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "Que el mismo patrón se repita toda la semana",
+              "El número registrado de vehículos",
+              "La franja horaria de la medición"
+            ],
+            "eu": [
+              "Eredu bera aste osoan errepikatzen dela",
+              "Erregistratutako ibilgailu kopurua",
+              "Neurketaren ordu-tartea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q25",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "trafico-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-10, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-10ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "466",
+              "436",
+              "449"
+            ],
+            "eu": [
+              "466",
+              "436",
+              "449"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q26",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "trafico-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 80-120 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 80-120 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "99%",
+              "16%",
+              "82%"
+            ],
+            "eu": [
+              "99%",
+              "16%",
+              "82%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q27",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "trafico-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: El municipio quiere estudiar la movilidad en este tramo. ¿Qué decisión es responsable con estos datos?",
+            "eu": "Ane: Udalak tarte honetako mugikortasuna aztertu nahi du. Zein erabaki da arduratsua datu hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Comparar más días y franjas antes de decidir medidas",
+              "Atribuir el tráfico a una única causa sin más datos",
+              "Suponer que todas las carreteras tienen la misma situación"
+            ],
+            "eu": [
+              "Egun eta ordu-tarte gehiago alderatzea neurriak erabaki aurretik",
+              "Datu gehiagorik gabe trafikoa kausa bakarrari egoztea",
+              "Errepide guztietan egoera bera dela pentsatzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": true,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "trafico-g4-q28",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "trafico-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-12, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-12ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "299",
+              "269",
+              "282"
+            ],
+            "eu": [
+              "299",
+              "269",
+              "282"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q29",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "trafico-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 80-120 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 80-120 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "99%",
+              "3%",
+              "96%"
+            ],
+            "eu": [
+              "99%",
+              "3%",
+              "96%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q30",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "trafico-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué describe una velocidad media registrada por un detector?",
+            "eu": "Ane: Zer deskribatzen du detektagailu batek jasotako batez besteko abiadurak?"
+          },
+          "opciones": {
+            "es": [
+              "Una media de las observaciones del intervalo",
+              "La velocidad de cada vehículo por separado",
+              "El tiempo exacto de todos los trayectos"
+            ],
+            "eu": [
+              "Tarteko behaketen batezbestekoa",
+              "Ibilgailu bakoitzaren abiadura",
+              "Bidaia guztien iraupen zehatza"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q31",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "trafico-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-13, ¿cuántos vehículos detectó «Lento ROTONDA GARBERA» entre 17:00:00 - 17:30:00?",
+            "eu": "Mikel: 2026-11-13ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento ROTONDA GARBERA» detektagailuak 17:00:00 - 17:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "426",
+              "396",
+              "409"
+            ],
+            "eu": [
+              "426",
+              "396",
+              "409"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q32",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "trafico-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 80-120 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 80-120 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "97%",
+              "18%",
+              "79%"
+            ],
+            "eu": [
+              "97%",
+              "18%",
+              "79%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q33",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "trafico-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué no podemos asegurar con esta sola franja?",
+            "eu": "Ane: Zer ezin dugu ziurtatu ordu-tarte bakar honekin?"
+          },
+          "opciones": {
+            "es": [
+              "Que el mismo patrón se repita toda la semana",
+              "El número registrado de vehículos",
+              "La franja horaria de la medición"
+            ],
+            "eu": [
+              "Eredu bera aste osoan errepikatzen dela",
+              "Erregistratutako ibilgailu kopurua",
+              "Neurketaren ordu-tartea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q34",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "trafico-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En el registro del 2026-11-09, ¿cuántos vehículos detectó «Lento A LA GI-41» entre 08:00:00 - 08:30:00?",
+            "eu": "Mikel: 2026-11-09ko erregistroan, zenbat ibilgailu zenbatu zituen «Lento A LA GI-41» detektagailuak 08:00:00 - 08:30:00 tartean?"
+          },
+          "opciones": {
+            "es": [
+              "308",
+              "278",
+              "291"
+            ],
+            "eu": [
+              "308",
+              "278",
+              "291"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q35",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "trafico-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje del total está en el intervalo 80-120 km/h?",
+            "eu": "Mikel: Gutxi gorabehera, guztizkoaren zer ehuneko dago 80-120 km/h tartean?"
+          },
+          "opciones": {
+            "es": [
+              "99%",
+              "9%",
+              "90%"
+            ],
+            "eu": [
+              "99%",
+              "9%",
+              "90%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        },
+        {
+          "id": "trafico-g4-q36",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "trafico-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución hay que tomar al comparar detectores?",
+            "eu": "Ane: Zer kontuan hartu behar da detektagailuak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Comprobar sentido, carril y franja temporal",
+              "Sumar velocidades medias sin contexto",
+              "Suponer que miden exactamente lo mismo"
+            ],
+            "eu": [
+              "Noranzkoa, erreia eta ordu-tartea egiaztatzea",
+              "Batez besteko abiadurak testuingururik gabe batzea",
+              "Gauza bera neurtzen dutela pentsatzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta la franja, el detector y los rangos de velocidad; una observación no demuestra causas ni tiempos de viaje.",
+            "eu": "Begiratu ordu-tartea, detektagailua eta abiadura-tarteak; behaketa batek ez ditu kausak edo bidaia-denborak frogatzen."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "trafico-g4-q27"
+      }
+    }
+  }
+}

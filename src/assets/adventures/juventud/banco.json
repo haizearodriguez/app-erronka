@@ -1,0 +1,4572 @@
+{
+  "schema": "erronka.question-bank.v1",
+  "estado": "BORRADOR_REVISAR_UNIDADES_DIDACTICA_EUSKERA",
+  "aventura": "juventud",
+  "titulo": {
+    "es": "El mapa del ocio juvenil",
+    "eu": "Gazteen aisialdiaren mapa"
+  },
+  "fuente": {
+    "archivo_original": "iovj-general.json",
+    "organismo": "Observatorio Vasco de la Juventud",
+    "ficha": "https://opendata.euskadi.eus/catalogo/-/indicadores-del-observatorio-vasco-de-la-juventud/"
+  },
+  "advertencias": [
+    "Las unidades y definiciones de cada indicador deben verificarse con la ficha metodológica antes de evaluar respuestas.",
+    "15-19 años no equivale a 12-16 años.",
+    "Los cortes por sexo, territorio y edad no implican cruces simultáneos.",
+    "Los valores no son necesariamente porcentajes.",
+    "Las observaciones no prueban causas.",
+    "Solo se emplean comparaciones dentro del mismo indicador, año y grupo.",
+    "Las diferencias numéricas no se etiquetan como puntos porcentuales.",
+    "La decisión ciudadana debe ocupar el sexto reto de investigación."
+  ],
+  "casos": {
+    "juventud-c01": {
+      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
+      "anio": 2022,
+      "grupo": "15-19 años",
+      "dimension": "Sexo, edad y TTHH",
+      "valores": {
+        "Cine": 55.3,
+        "Conciertos": 60.9,
+        "Museos": 43.9,
+        "Teatro": 12.5
+      },
+      "unidad": "SIN_VERIFICAR",
+      "interpretacion": "Valores del indicador; no asumir porcentajes"
+    },
+    "juventud-c02": {
+      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
+      "anio": 2022,
+      "grupo": "Álava",
+      "dimension": "Sexo, edad y TTHH",
+      "valores": {
+        "Cine": 51.2,
+        "Conciertos": 67.7,
+        "Museos": 40.6,
+        "Teatro": 13.3
+      },
+      "unidad": "SIN_VERIFICAR",
+      "interpretacion": "Valores del indicador; no asumir porcentajes"
+    },
+    "juventud-c03": {
+      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
+      "anio": 2022,
+      "grupo": "Gipuzkoa",
+      "dimension": "Sexo, edad y TTHH",
+      "valores": {
+        "Cine": 53.7,
+        "Conciertos": 65.7,
+        "Museos": 39.9,
+        "Teatro": 18.1
+      },
+      "unidad": "SIN_VERIFICAR",
+      "interpretacion": "Valores del indicador; no asumir porcentajes"
+    },
+    "juventud-c04": {
+      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
+      "anio": 2022,
+      "grupo": "Total",
+      "dimension": "Sexo, edad y TTHH",
+      "valores": {
+        "Cine": 52.8,
+        "Conciertos": 64.5,
+        "Museos": 41.2,
+        "Teatro": 16.5
+      },
+      "unidad": "SIN_VERIFICAR",
+      "interpretacion": "Valores del indicador; no asumir porcentajes"
+    },
+    "juventud-c05": {
+      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
+      "anio": 2024,
+      "grupo": "15-19 años",
+      "dimension": "Sexo, edad y TTHH",
+      "valores": {
+        "Cine": 67.1,
+        "Conciertos": 49.4,
+        "Museos": 47.3,
+        "Teatro": 20.6
+      },
+      "unidad": "SIN_VERIFICAR",
+      "interpretacion": "Valores del indicador; no asumir porcentajes"
+    },
+    "juventud-c06": {
+      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
+      "anio": 2024,
+      "grupo": "Álava",
+      "dimension": "Sexo, edad y TTHH",
+      "valores": {
+        "Cine": 67.3,
+        "Conciertos": 53.0,
+        "Museos": 45.8,
+        "Teatro": 27.5
+      },
+      "unidad": "SIN_VERIFICAR",
+      "interpretacion": "Valores del indicador; no asumir porcentajes"
+    },
+    "juventud-c07": {
+      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
+      "anio": 2024,
+      "grupo": "Gipuzkoa",
+      "dimension": "Sexo, edad y TTHH",
+      "valores": {
+        "Cine": 65.7,
+        "Conciertos": 54.6,
+        "Museos": 44.1,
+        "Teatro": 21.5
+      },
+      "unidad": "SIN_VERIFICAR",
+      "interpretacion": "Valores del indicador; no asumir porcentajes"
+    },
+    "juventud-c08": {
+      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
+      "anio": 2024,
+      "grupo": "Total",
+      "dimension": "Sexo, edad y TTHH",
+      "valores": {
+        "Cine": 67.8,
+        "Conciertos": 53.2,
+        "Museos": 44.3,
+        "Teatro": 23.8
+      },
+      "unidad": "SIN_VERIFICAR",
+      "interpretacion": "Valores del indicador; no asumir porcentajes"
+    },
+    "juventud-c09": {
+      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
+      "anio": 2026,
+      "grupo": "15-19 años",
+      "dimension": "Sexo, edad y TTHH",
+      "valores": {
+        "Cine": 66.4,
+        "Conciertos": 57.4,
+        "Museos": 40.8,
+        "Teatro": 20.5
+      },
+      "unidad": "SIN_VERIFICAR",
+      "interpretacion": "Valores del indicador; no asumir porcentajes"
+    },
+    "juventud-c10": {
+      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
+      "anio": 2026,
+      "grupo": "Álava",
+      "dimension": "Sexo, edad y TTHH",
+      "valores": {
+        "Cine": 70.2,
+        "Conciertos": 60.7,
+        "Museos": 44.6,
+        "Teatro": 20.3
+      },
+      "unidad": "SIN_VERIFICAR",
+      "interpretacion": "Valores del indicador; no asumir porcentajes"
+    },
+    "juventud-c11": {
+      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
+      "anio": 2026,
+      "grupo": "Gipuzkoa",
+      "dimension": "Sexo, edad y TTHH",
+      "valores": {
+        "Cine": 63.2,
+        "Conciertos": 61.3,
+        "Museos": 44.6,
+        "Teatro": 22.8
+      },
+      "unidad": "SIN_VERIFICAR",
+      "interpretacion": "Valores del indicador; no asumir porcentajes"
+    },
+    "juventud-c12": {
+      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
+      "anio": 2026,
+      "grupo": "Total",
+      "dimension": "Sexo, edad y TTHH",
+      "valores": {
+        "Cine": 67.2,
+        "Conciertos": 60.2,
+        "Museos": 44.9,
+        "Teatro": 23.9
+      },
+      "unidad": "SIN_VERIFICAR",
+      "interpretacion": "Valores del indicador; no asumir porcentajes"
+    }
+  },
+  "cursos": {
+    "1": {
+      "diagnostico": [
+        {
+          "id": "juventud-g1-q01",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "juventud-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «15-19 años», ¿qué valor registra «Cine»?",
+            "eu": "Mikel: 2022ean, «15-19 años» taldearentzat, zer balio du «Cine» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "63,6",
+              "48,2",
+              "55,3"
+            ],
+            "eu": [
+              "63,6",
+              "48,2",
+              "55,3"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q02",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "juventud-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Conciertos» y «Museos» en este grupo y año?",
+            "eu": "Mikel: Zein da «Conciertos» eta «Museos» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "22,4",
+              "27,1",
+              "33,5"
+            ],
+            "eu": [
+              "22,4",
+              "27,1",
+              "33,5"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q03",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "juventud-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "La unidad en la ficha metodológica",
+              "Solo el año del registro",
+              "El color de las barras"
+            ],
+            "eu": [
+              "Unitatea fitxa metodologikoan",
+              "Erregistroaren urtea soilik",
+              "Barren kolorea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q04",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "juventud-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «Total», ¿qué valor registra «Teatro»?",
+            "eu": "Mikel: 2022ean, «Total» taldearentzat, zer balio du «Teatro» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "24,8",
+              "9,4",
+              "16,5"
+            ],
+            "eu": [
+              "24,8",
+              "9,4",
+              "16,5"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q05",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "juventud-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Cine» y «Conciertos» en este grupo y año?",
+            "eu": "Mikel: Zein da «Cine» eta «Conciertos» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "13,0",
+              "17,7",
+              "24,1"
+            ],
+            "eu": [
+              "13,0",
+              "17,7",
+              "24,1"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q06",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "juventud-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "Las preferencias de todas las personas de 12 a 16 años",
+              "El valor registrado para el grupo indicado",
+              "El año al que corresponde el dato"
+            ],
+            "eu": [
+              "12-16 urteko pertsona guztien lehentasunak",
+              "Adierazitako taldearen erregistratutako balioa",
+              "Datuaren urtea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q07",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "juventud-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «Gipuzkoa», ¿qué valor registra «Museos»?",
+            "eu": "Mikel: 2024ean, «Gipuzkoa» taldearentzat, zer balio du «Museos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "52,4",
+              "37,0",
+              "44,1"
+            ],
+            "eu": [
+              "52,4",
+              "37,0",
+              "44,1"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q08",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "juventud-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Teatro» y «Cine» en este grupo y año?",
+            "eu": "Mikel: Zein da «Teatro» eta «Cine» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "39,3",
+              "44,0",
+              "50,4"
+            ],
+            "eu": [
+              "39,3",
+              "44,0",
+              "50,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q09",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "juventud-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución es correcta al comparar grupos?",
+            "eu": "Ane: Zein kontu hartu behar da taldeak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "No confundir territorio, sexo y edad como si fueran un cruce",
+              "Suponer que todos los grupos son idénticos",
+              "Sumar grupos solapados como si fueran personas distintas"
+            ],
+            "eu": [
+              "Lurraldea, sexua eta adina gurutzaketa bera balira bezala ez nahastea",
+              "Talde guztiak berdinak direla pentsatzea",
+              "Gainjarritako taldeak pertsona desberdinak balira bezala batzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "juventud-g1-q10",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "juventud-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «Álava», ¿qué valor registra «Conciertos»?",
+            "eu": "Mikel: 2026ean, «Álava» taldearentzat, zer balio du «Conciertos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "69,0",
+              "53,6",
+              "60,7"
+            ],
+            "eu": [
+              "69,0",
+              "53,6",
+              "60,7"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q11",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "juventud-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Museos» y «Teatro» en este grupo y año?",
+            "eu": "Mikel: Zein da «Museos» eta «Teatro» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "17,1",
+              "21,8",
+              "28,2"
+            ],
+            "eu": [
+              "17,1",
+              "21,8",
+              "28,2"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q12",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "juventud-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "La unidad en la ficha metodológica",
+              "Solo el año del registro",
+              "El color de las barras"
+            ],
+            "eu": [
+              "Unitatea fitxa metodologikoan",
+              "Erregistroaren urtea soilik",
+              "Barren kolorea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q13",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "juventud-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «15-19 años», ¿qué valor registra «Cine»?",
+            "eu": "Mikel: 2022ean, «15-19 años» taldearentzat, zer balio du «Cine» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "63,6",
+              "48,2",
+              "55,3"
+            ],
+            "eu": [
+              "63,6",
+              "48,2",
+              "55,3"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q14",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "juventud-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Conciertos» y «Museos» en este grupo y año?",
+            "eu": "Mikel: Zein da «Conciertos» eta «Museos» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "22,4",
+              "27,1",
+              "33,5"
+            ],
+            "eu": [
+              "22,4",
+              "27,1",
+              "33,5"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q15",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "juventud-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "Las preferencias de todas las personas de 12 a 16 años",
+              "El valor registrado para el grupo indicado",
+              "El año al que corresponde el dato"
+            ],
+            "eu": [
+              "12-16 urteko pertsona guztien lehentasunak",
+              "Adierazitako taldearen erregistratutako balioa",
+              "Datuaren urtea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q16",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "juventud-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «Total», ¿qué valor registra «Teatro»?",
+            "eu": "Mikel: 2022ean, «Total» taldearentzat, zer balio du «Teatro» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "24,8",
+              "9,4",
+              "16,5"
+            ],
+            "eu": [
+              "24,8",
+              "9,4",
+              "16,5"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q17",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "juventud-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Cine» y «Conciertos» en este grupo y año?",
+            "eu": "Mikel: Zein da «Cine» eta «Conciertos» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "13,0",
+              "17,7",
+              "24,1"
+            ],
+            "eu": [
+              "13,0",
+              "17,7",
+              "24,1"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q18",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "juventud-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución es correcta al comparar grupos?",
+            "eu": "Ane: Zein kontu hartu behar da taldeak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "No confundir territorio, sexo y edad como si fueran un cruce",
+              "Suponer que todos los grupos son idénticos",
+              "Sumar grupos solapados como si fueran personas distintas"
+            ],
+            "eu": [
+              "Lurraldea, sexua eta adina gurutzaketa bera balira bezala ez nahastea",
+              "Talde guztiak berdinak direla pentsatzea",
+              "Gainjarritako taldeak pertsona desberdinak balira bezala batzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q19",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "juventud-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «Gipuzkoa», ¿qué valor registra «Museos»?",
+            "eu": "Mikel: 2024ean, «Gipuzkoa» taldearentzat, zer balio du «Museos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "52,4",
+              "37,0",
+              "44,1"
+            ],
+            "eu": [
+              "52,4",
+              "37,0",
+              "44,1"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q20",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "juventud-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Teatro» y «Cine» en este grupo y año?",
+            "eu": "Mikel: Zein da «Teatro» eta «Cine» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "39,3",
+              "44,0",
+              "50,4"
+            ],
+            "eu": [
+              "39,3",
+              "44,0",
+              "50,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q21",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "juventud-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "La unidad en la ficha metodológica",
+              "Solo el año del registro",
+              "El color de las barras"
+            ],
+            "eu": [
+              "Unitatea fitxa metodologikoan",
+              "Erregistroaren urtea soilik",
+              "Barren kolorea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q22",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "juventud-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «Álava», ¿qué valor registra «Conciertos»?",
+            "eu": "Mikel: 2026ean, «Álava» taldearentzat, zer balio du «Conciertos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "69,0",
+              "53,6",
+              "60,7"
+            ],
+            "eu": [
+              "69,0",
+              "53,6",
+              "60,7"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q23",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "juventud-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Museos» y «Teatro» en este grupo y año?",
+            "eu": "Mikel: Zein da «Museos» eta «Teatro» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "17,1",
+              "21,8",
+              "28,2"
+            ],
+            "eu": [
+              "17,1",
+              "21,8",
+              "28,2"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q24",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "juventud-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "Las preferencias de todas las personas de 12 a 16 años",
+              "El valor registrado para el grupo indicado",
+              "El año al que corresponde el dato"
+            ],
+            "eu": [
+              "12-16 urteko pertsona guztien lehentasunak",
+              "Adierazitako taldearen erregistratutako balioa",
+              "Datuaren urtea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q25",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "juventud-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «15-19 años», ¿qué valor registra «Cine»?",
+            "eu": "Mikel: 2022ean, «15-19 años» taldearentzat, zer balio du «Cine» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "63,6",
+              "48,2",
+              "55,3"
+            ],
+            "eu": [
+              "63,6",
+              "48,2",
+              "55,3"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q26",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "juventud-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Conciertos» y «Museos» en este grupo y año?",
+            "eu": "Mikel: Zein da «Conciertos» eta «Museos» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "22,4",
+              "27,1",
+              "33,5"
+            ],
+            "eu": [
+              "22,4",
+              "27,1",
+              "33,5"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q27",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "juventud-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: Queremos proponer actividades culturales para jóvenes. ¿Qué decisión respetaría los límites de estos datos?",
+            "eu": "Ane: Gazteentzako kultur jarduerak proposatu nahi ditugu. Zein erabakik errespetatzen ditu datu hauen mugak?"
+          },
+          "opciones": {
+            "es": [
+              "Consultar más información y escuchar a los jóvenes antes de decidir",
+              "Afirmar que todos los jóvenes prefieren lo mismo",
+              "Eliminar actividades basándose solo en una cifra"
+            ],
+            "eu": [
+              "Informazio gehiago aztertzea eta gazteei entzutea erabaki aurretik",
+              "Gazte guztiek gauza bera nahi dutela esatea",
+              "Jarduerak kentzea datu bakar batean oinarrituta"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": true,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "juventud-g1-q28",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "juventud-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «Total», ¿qué valor registra «Teatro»?",
+            "eu": "Mikel: 2022ean, «Total» taldearentzat, zer balio du «Teatro» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "24,8",
+              "9,4",
+              "16,5"
+            ],
+            "eu": [
+              "24,8",
+              "9,4",
+              "16,5"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q29",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "juventud-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Cine» y «Conciertos» en este grupo y año?",
+            "eu": "Mikel: Zein da «Cine» eta «Conciertos» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "13,0",
+              "17,7",
+              "24,1"
+            ],
+            "eu": [
+              "13,0",
+              "17,7",
+              "24,1"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q30",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "juventud-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "La unidad en la ficha metodológica",
+              "Solo el año del registro",
+              "El color de las barras"
+            ],
+            "eu": [
+              "Unitatea fitxa metodologikoan",
+              "Erregistroaren urtea soilik",
+              "Barren kolorea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q31",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "juventud-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «Gipuzkoa», ¿qué valor registra «Museos»?",
+            "eu": "Mikel: 2024ean, «Gipuzkoa» taldearentzat, zer balio du «Museos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "52,4",
+              "37,0",
+              "44,1"
+            ],
+            "eu": [
+              "52,4",
+              "37,0",
+              "44,1"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q32",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "juventud-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Teatro» y «Cine» en este grupo y año?",
+            "eu": "Mikel: Zein da «Teatro» eta «Cine» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "39,3",
+              "44,0",
+              "50,4"
+            ],
+            "eu": [
+              "39,3",
+              "44,0",
+              "50,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q33",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "juventud-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "Las preferencias de todas las personas de 12 a 16 años",
+              "El valor registrado para el grupo indicado",
+              "El año al que corresponde el dato"
+            ],
+            "eu": [
+              "12-16 urteko pertsona guztien lehentasunak",
+              "Adierazitako taldearen erregistratutako balioa",
+              "Datuaren urtea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q34",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "juventud-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «Álava», ¿qué valor registra «Conciertos»?",
+            "eu": "Mikel: 2026ean, «Álava» taldearentzat, zer balio du «Conciertos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "69,0",
+              "53,6",
+              "60,7"
+            ],
+            "eu": [
+              "69,0",
+              "53,6",
+              "60,7"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q35",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "juventud-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Museos» y «Teatro» en este grupo y año?",
+            "eu": "Mikel: Zein da «Museos» eta «Teatro» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "17,1",
+              "21,8",
+              "28,2"
+            ],
+            "eu": [
+              "17,1",
+              "21,8",
+              "28,2"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g1-q36",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "juventud-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución es correcta al comparar grupos?",
+            "eu": "Ane: Zein kontu hartu behar da taldeak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "No confundir territorio, sexo y edad como si fueran un cruce",
+              "Suponer que todos los grupos son idénticos",
+              "Sumar grupos solapados como si fueran personas distintas"
+            ],
+            "eu": [
+              "Lurraldea, sexua eta adina gurutzaketa bera balira bezala ez nahastea",
+              "Talde guztiak berdinak direla pentsatzea",
+              "Gainjarritako taldeak pertsona desberdinak balira bezala batzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "juventud-g1-q27"
+      }
+    },
+    "2": {
+      "diagnostico": [
+        {
+          "id": "juventud-g2-q01",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "juventud-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «Álava», ¿qué valor registra «Cine»?",
+            "eu": "Mikel: 2022ean, «Álava» taldearentzat, zer balio du «Cine» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "44,1",
+              "51,2",
+              "59,5"
+            ],
+            "eu": [
+              "44,1",
+              "51,2",
+              "59,5"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q02",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "juventud-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Conciertos» y «Museos» en este grupo y año?",
+            "eu": "Mikel: Zein da «Conciertos» eta «Museos» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "25,8",
+              "32,2",
+              "21,1"
+            ],
+            "eu": [
+              "25,8",
+              "32,2",
+              "21,1"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q03",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "juventud-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "Solo el año del registro",
+              "El color de las barras",
+              "La unidad en la ficha metodológica"
+            ],
+            "eu": [
+              "Erregistroaren urtea soilik",
+              "Barren kolorea",
+              "Unitatea fitxa metodologikoan"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q04",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "juventud-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «15-19 años», ¿qué valor registra «Teatro»?",
+            "eu": "Mikel: 2024ean, «15-19 años» taldearentzat, zer balio du «Teatro» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "13,5",
+              "20,6",
+              "28,9"
+            ],
+            "eu": [
+              "13,5",
+              "20,6",
+              "28,9"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q05",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "juventud-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Cine» y «Conciertos» en este grupo y año?",
+            "eu": "Mikel: Zein da «Cine» eta «Conciertos» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "14,3",
+              "20,7",
+              "9,6"
+            ],
+            "eu": [
+              "14,3",
+              "20,7",
+              "9,6"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q06",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "juventud-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "El valor registrado para el grupo indicado",
+              "El año al que corresponde el dato",
+              "Las preferencias de todas las personas de 12 a 16 años"
+            ],
+            "eu": [
+              "Adierazitako taldearen erregistratutako balioa",
+              "Datuaren urtea",
+              "12-16 urteko pertsona guztien lehentasunak"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q07",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "juventud-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «Total», ¿qué valor registra «Museos»?",
+            "eu": "Mikel: 2024ean, «Total» taldearentzat, zer balio du «Museos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "37,2",
+              "44,3",
+              "52,6"
+            ],
+            "eu": [
+              "37,2",
+              "44,3",
+              "52,6"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q08",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "juventud-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Teatro» y «Cine» en este grupo y año?",
+            "eu": "Mikel: Zein da «Teatro» eta «Cine» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "45,9",
+              "52,3",
+              "41,2"
+            ],
+            "eu": [
+              "45,9",
+              "52,3",
+              "41,2"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q09",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "juventud-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución es correcta al comparar grupos?",
+            "eu": "Ane: Zein kontu hartu behar da taldeak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Suponer que todos los grupos son idénticos",
+              "Sumar grupos solapados como si fueran personas distintas",
+              "No confundir territorio, sexo y edad como si fueran un cruce"
+            ],
+            "eu": [
+              "Talde guztiak berdinak direla pentsatzea",
+              "Gainjarritako taldeak pertsona desberdinak balira bezala batzea",
+              "Lurraldea, sexua eta adina gurutzaketa bera balira bezala ez nahastea"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "juventud-g2-q10",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "juventud-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «Gipuzkoa», ¿qué valor registra «Conciertos»?",
+            "eu": "Mikel: 2026ean, «Gipuzkoa» taldearentzat, zer balio du «Conciertos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "54,2",
+              "61,3",
+              "69,6"
+            ],
+            "eu": [
+              "54,2",
+              "61,3",
+              "69,6"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q11",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "juventud-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Museos» y «Teatro» en este grupo y año?",
+            "eu": "Mikel: Zein da «Museos» eta «Teatro» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "21,0",
+              "27,4",
+              "16,3"
+            ],
+            "eu": [
+              "21,0",
+              "27,4",
+              "16,3"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q12",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "juventud-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "Solo el año del registro",
+              "El color de las barras",
+              "La unidad en la ficha metodológica"
+            ],
+            "eu": [
+              "Erregistroaren urtea soilik",
+              "Barren kolorea",
+              "Unitatea fitxa metodologikoan"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q13",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "juventud-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «Álava», ¿qué valor registra «Cine»?",
+            "eu": "Mikel: 2022ean, «Álava» taldearentzat, zer balio du «Cine» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "44,1",
+              "51,2",
+              "59,5"
+            ],
+            "eu": [
+              "44,1",
+              "51,2",
+              "59,5"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q14",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "juventud-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Conciertos» y «Museos» en este grupo y año?",
+            "eu": "Mikel: Zein da «Conciertos» eta «Museos» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "25,8",
+              "32,2",
+              "21,1"
+            ],
+            "eu": [
+              "25,8",
+              "32,2",
+              "21,1"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q15",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "juventud-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "El valor registrado para el grupo indicado",
+              "El año al que corresponde el dato",
+              "Las preferencias de todas las personas de 12 a 16 años"
+            ],
+            "eu": [
+              "Adierazitako taldearen erregistratutako balioa",
+              "Datuaren urtea",
+              "12-16 urteko pertsona guztien lehentasunak"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q16",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "juventud-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «15-19 años», ¿qué valor registra «Teatro»?",
+            "eu": "Mikel: 2024ean, «15-19 años» taldearentzat, zer balio du «Teatro» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "13,5",
+              "20,6",
+              "28,9"
+            ],
+            "eu": [
+              "13,5",
+              "20,6",
+              "28,9"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q17",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "juventud-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Cine» y «Conciertos» en este grupo y año?",
+            "eu": "Mikel: Zein da «Cine» eta «Conciertos» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "14,3",
+              "20,7",
+              "9,6"
+            ],
+            "eu": [
+              "14,3",
+              "20,7",
+              "9,6"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q18",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "juventud-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución es correcta al comparar grupos?",
+            "eu": "Ane: Zein kontu hartu behar da taldeak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Suponer que todos los grupos son idénticos",
+              "Sumar grupos solapados como si fueran personas distintas",
+              "No confundir territorio, sexo y edad como si fueran un cruce"
+            ],
+            "eu": [
+              "Talde guztiak berdinak direla pentsatzea",
+              "Gainjarritako taldeak pertsona desberdinak balira bezala batzea",
+              "Lurraldea, sexua eta adina gurutzaketa bera balira bezala ez nahastea"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q19",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "juventud-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «Total», ¿qué valor registra «Museos»?",
+            "eu": "Mikel: 2024ean, «Total» taldearentzat, zer balio du «Museos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "37,2",
+              "44,3",
+              "52,6"
+            ],
+            "eu": [
+              "37,2",
+              "44,3",
+              "52,6"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q20",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "juventud-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Teatro» y «Cine» en este grupo y año?",
+            "eu": "Mikel: Zein da «Teatro» eta «Cine» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "45,9",
+              "52,3",
+              "41,2"
+            ],
+            "eu": [
+              "45,9",
+              "52,3",
+              "41,2"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q21",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "juventud-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "Solo el año del registro",
+              "El color de las barras",
+              "La unidad en la ficha metodológica"
+            ],
+            "eu": [
+              "Erregistroaren urtea soilik",
+              "Barren kolorea",
+              "Unitatea fitxa metodologikoan"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q22",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "juventud-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «Gipuzkoa», ¿qué valor registra «Conciertos»?",
+            "eu": "Mikel: 2026ean, «Gipuzkoa» taldearentzat, zer balio du «Conciertos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "54,2",
+              "61,3",
+              "69,6"
+            ],
+            "eu": [
+              "54,2",
+              "61,3",
+              "69,6"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q23",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "juventud-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Museos» y «Teatro» en este grupo y año?",
+            "eu": "Mikel: Zein da «Museos» eta «Teatro» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "21,0",
+              "27,4",
+              "16,3"
+            ],
+            "eu": [
+              "21,0",
+              "27,4",
+              "16,3"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q24",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "juventud-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "El valor registrado para el grupo indicado",
+              "El año al que corresponde el dato",
+              "Las preferencias de todas las personas de 12 a 16 años"
+            ],
+            "eu": [
+              "Adierazitako taldearen erregistratutako balioa",
+              "Datuaren urtea",
+              "12-16 urteko pertsona guztien lehentasunak"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q25",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "juventud-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «Álava», ¿qué valor registra «Cine»?",
+            "eu": "Mikel: 2022ean, «Álava» taldearentzat, zer balio du «Cine» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "44,1",
+              "51,2",
+              "59,5"
+            ],
+            "eu": [
+              "44,1",
+              "51,2",
+              "59,5"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q26",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "juventud-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Conciertos» y «Museos» en este grupo y año?",
+            "eu": "Mikel: Zein da «Conciertos» eta «Museos» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "25,8",
+              "32,2",
+              "21,1"
+            ],
+            "eu": [
+              "25,8",
+              "32,2",
+              "21,1"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q27",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "juventud-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: Queremos proponer actividades culturales para jóvenes. ¿Qué decisión respetaría los límites de estos datos?",
+            "eu": "Ane: Gazteentzako kultur jarduerak proposatu nahi ditugu. Zein erabakik errespetatzen ditu datu hauen mugak?"
+          },
+          "opciones": {
+            "es": [
+              "Afirmar que todos los jóvenes prefieren lo mismo",
+              "Eliminar actividades basándose solo en una cifra",
+              "Consultar más información y escuchar a los jóvenes antes de decidir"
+            ],
+            "eu": [
+              "Gazte guztiek gauza bera nahi dutela esatea",
+              "Jarduerak kentzea datu bakar batean oinarrituta",
+              "Informazio gehiago aztertzea eta gazteei entzutea erabaki aurretik"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": true,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "juventud-g2-q28",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "juventud-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «15-19 años», ¿qué valor registra «Teatro»?",
+            "eu": "Mikel: 2024ean, «15-19 años» taldearentzat, zer balio du «Teatro» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "13,5",
+              "20,6",
+              "28,9"
+            ],
+            "eu": [
+              "13,5",
+              "20,6",
+              "28,9"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q29",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "juventud-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Cine» y «Conciertos» en este grupo y año?",
+            "eu": "Mikel: Zein da «Cine» eta «Conciertos» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "14,3",
+              "20,7",
+              "9,6"
+            ],
+            "eu": [
+              "14,3",
+              "20,7",
+              "9,6"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q30",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "juventud-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "Solo el año del registro",
+              "El color de las barras",
+              "La unidad en la ficha metodológica"
+            ],
+            "eu": [
+              "Erregistroaren urtea soilik",
+              "Barren kolorea",
+              "Unitatea fitxa metodologikoan"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q31",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "juventud-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «Total», ¿qué valor registra «Museos»?",
+            "eu": "Mikel: 2024ean, «Total» taldearentzat, zer balio du «Museos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "37,2",
+              "44,3",
+              "52,6"
+            ],
+            "eu": [
+              "37,2",
+              "44,3",
+              "52,6"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q32",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "juventud-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Teatro» y «Cine» en este grupo y año?",
+            "eu": "Mikel: Zein da «Teatro» eta «Cine» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "45,9",
+              "52,3",
+              "41,2"
+            ],
+            "eu": [
+              "45,9",
+              "52,3",
+              "41,2"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q33",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "juventud-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "El valor registrado para el grupo indicado",
+              "El año al que corresponde el dato",
+              "Las preferencias de todas las personas de 12 a 16 años"
+            ],
+            "eu": [
+              "Adierazitako taldearen erregistratutako balioa",
+              "Datuaren urtea",
+              "12-16 urteko pertsona guztien lehentasunak"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q34",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "juventud-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «Gipuzkoa», ¿qué valor registra «Conciertos»?",
+            "eu": "Mikel: 2026ean, «Gipuzkoa» taldearentzat, zer balio du «Conciertos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "54,2",
+              "61,3",
+              "69,6"
+            ],
+            "eu": [
+              "54,2",
+              "61,3",
+              "69,6"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q35",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "juventud-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la diferencia numérica entre «Museos» y «Teatro» en este grupo y año?",
+            "eu": "Mikel: Zein da «Museos» eta «Teatro» jardueren arteko zenbakizko aldea talde eta urte honetan?"
+          },
+          "opciones": {
+            "es": [
+              "21,0",
+              "27,4",
+              "16,3"
+            ],
+            "eu": [
+              "21,0",
+              "27,4",
+              "16,3"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g2-q36",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "juventud-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución es correcta al comparar grupos?",
+            "eu": "Ane: Zein kontu hartu behar da taldeak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Suponer que todos los grupos son idénticos",
+              "Sumar grupos solapados como si fueran personas distintas",
+              "No confundir territorio, sexo y edad como si fueran un cruce"
+            ],
+            "eu": [
+              "Talde guztiak berdinak direla pentsatzea",
+              "Gainjarritako taldeak pertsona desberdinak balira bezala batzea",
+              "Lurraldea, sexua eta adina gurutzaketa bera balira bezala ez nahastea"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "juventud-g2-q27"
+      }
+    },
+    "3": {
+      "diagnostico": [
+        {
+          "id": "juventud-g3-q01",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "juventud-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «Gipuzkoa», ¿qué valor registra «Cine»?",
+            "eu": "Mikel: 2022ean, «Gipuzkoa» taldearentzat, zer balio du «Cine» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "53,7",
+              "62,0",
+              "46,6"
+            ],
+            "eu": [
+              "53,7",
+              "62,0",
+              "46,6"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q02",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "juventud-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la media aritmética de los valores de «Conciertos» y «Museos»?",
+            "eu": "Mikel: Zein da «Conciertos» eta «Museos» jardueren balioen batezbesteko aritmetikoa?"
+          },
+          "opciones": {
+            "es": [
+              "59,3",
+              "48,2",
+              "52,9"
+            ],
+            "eu": [
+              "59,3",
+              "48,2",
+              "52,9"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q03",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "juventud-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "El color de las barras",
+              "La unidad en la ficha metodológica",
+              "Solo el año del registro"
+            ],
+            "eu": [
+              "Barren kolorea",
+              "Unitatea fitxa metodologikoan",
+              "Erregistroaren urtea soilik"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q04",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "juventud-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «Álava», ¿qué valor registra «Teatro»?",
+            "eu": "Mikel: 2024ean, «Álava» taldearentzat, zer balio du «Teatro» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "27,5",
+              "35,8",
+              "20,4"
+            ],
+            "eu": [
+              "27,5",
+              "35,8",
+              "20,4"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q05",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "juventud-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la media aritmética de los valores de «Cine» y «Conciertos»?",
+            "eu": "Mikel: Zein da «Cine» eta «Conciertos» jardueren balioen batezbesteko aritmetikoa?"
+          },
+          "opciones": {
+            "es": [
+              "66,6",
+              "55,5",
+              "60,2"
+            ],
+            "eu": [
+              "66,6",
+              "55,5",
+              "60,2"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q06",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "juventud-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "El año al que corresponde el dato",
+              "Las preferencias de todas las personas de 12 a 16 años",
+              "El valor registrado para el grupo indicado"
+            ],
+            "eu": [
+              "Datuaren urtea",
+              "12-16 urteko pertsona guztien lehentasunak",
+              "Adierazitako taldearen erregistratutako balioa"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q07",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "juventud-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «15-19 años», ¿qué valor registra «Museos»?",
+            "eu": "Mikel: 2026ean, «15-19 años» taldearentzat, zer balio du «Museos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "40,8",
+              "49,1",
+              "33,7"
+            ],
+            "eu": [
+              "40,8",
+              "49,1",
+              "33,7"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q08",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "juventud-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la media aritmética de los valores de «Teatro» y «Cine»?",
+            "eu": "Mikel: Zein da «Teatro» eta «Cine» jardueren balioen batezbesteko aritmetikoa?"
+          },
+          "opciones": {
+            "es": [
+              "51,6",
+              "40,5",
+              "45,2"
+            ],
+            "eu": [
+              "51,6",
+              "40,5",
+              "45,2"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q09",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "juventud-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución es correcta al comparar grupos?",
+            "eu": "Ane: Zein kontu hartu behar da taldeak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Sumar grupos solapados como si fueran personas distintas",
+              "No confundir territorio, sexo y edad como si fueran un cruce",
+              "Suponer que todos los grupos son idénticos"
+            ],
+            "eu": [
+              "Gainjarritako taldeak pertsona desberdinak balira bezala batzea",
+              "Lurraldea, sexua eta adina gurutzaketa bera balira bezala ez nahastea",
+              "Talde guztiak berdinak direla pentsatzea"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "juventud-g3-q10",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "juventud-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «Total», ¿qué valor registra «Conciertos»?",
+            "eu": "Mikel: 2026ean, «Total» taldearentzat, zer balio du «Conciertos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "60,2",
+              "68,5",
+              "53,1"
+            ],
+            "eu": [
+              "60,2",
+              "68,5",
+              "53,1"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q11",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "juventud-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la media aritmética de los valores de «Museos» y «Teatro»?",
+            "eu": "Mikel: Zein da «Museos» eta «Teatro» jardueren balioen batezbesteko aritmetikoa?"
+          },
+          "opciones": {
+            "es": [
+              "34,6",
+              "23,5",
+              "28,2"
+            ],
+            "eu": [
+              "34,6",
+              "23,5",
+              "28,2"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q12",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "juventud-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "El color de las barras",
+              "La unidad en la ficha metodológica",
+              "Solo el año del registro"
+            ],
+            "eu": [
+              "Barren kolorea",
+              "Unitatea fitxa metodologikoan",
+              "Erregistroaren urtea soilik"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q13",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "juventud-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «Gipuzkoa», ¿qué valor registra «Cine»?",
+            "eu": "Mikel: 2022ean, «Gipuzkoa» taldearentzat, zer balio du «Cine» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "53,7",
+              "62,0",
+              "46,6"
+            ],
+            "eu": [
+              "53,7",
+              "62,0",
+              "46,6"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q14",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "juventud-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la media aritmética de los valores de «Conciertos» y «Museos»?",
+            "eu": "Mikel: Zein da «Conciertos» eta «Museos» jardueren balioen batezbesteko aritmetikoa?"
+          },
+          "opciones": {
+            "es": [
+              "59,3",
+              "48,2",
+              "52,9"
+            ],
+            "eu": [
+              "59,3",
+              "48,2",
+              "52,9"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q15",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "juventud-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "El año al que corresponde el dato",
+              "Las preferencias de todas las personas de 12 a 16 años",
+              "El valor registrado para el grupo indicado"
+            ],
+            "eu": [
+              "Datuaren urtea",
+              "12-16 urteko pertsona guztien lehentasunak",
+              "Adierazitako taldearen erregistratutako balioa"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q16",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "juventud-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «Álava», ¿qué valor registra «Teatro»?",
+            "eu": "Mikel: 2024ean, «Álava» taldearentzat, zer balio du «Teatro» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "27,5",
+              "35,8",
+              "20,4"
+            ],
+            "eu": [
+              "27,5",
+              "35,8",
+              "20,4"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q17",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "juventud-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la media aritmética de los valores de «Cine» y «Conciertos»?",
+            "eu": "Mikel: Zein da «Cine» eta «Conciertos» jardueren balioen batezbesteko aritmetikoa?"
+          },
+          "opciones": {
+            "es": [
+              "66,6",
+              "55,5",
+              "60,2"
+            ],
+            "eu": [
+              "66,6",
+              "55,5",
+              "60,2"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q18",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "juventud-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución es correcta al comparar grupos?",
+            "eu": "Ane: Zein kontu hartu behar da taldeak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Sumar grupos solapados como si fueran personas distintas",
+              "No confundir territorio, sexo y edad como si fueran un cruce",
+              "Suponer que todos los grupos son idénticos"
+            ],
+            "eu": [
+              "Gainjarritako taldeak pertsona desberdinak balira bezala batzea",
+              "Lurraldea, sexua eta adina gurutzaketa bera balira bezala ez nahastea",
+              "Talde guztiak berdinak direla pentsatzea"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q19",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "juventud-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «15-19 años», ¿qué valor registra «Museos»?",
+            "eu": "Mikel: 2026ean, «15-19 años» taldearentzat, zer balio du «Museos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "40,8",
+              "49,1",
+              "33,7"
+            ],
+            "eu": [
+              "40,8",
+              "49,1",
+              "33,7"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q20",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "juventud-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la media aritmética de los valores de «Teatro» y «Cine»?",
+            "eu": "Mikel: Zein da «Teatro» eta «Cine» jardueren balioen batezbesteko aritmetikoa?"
+          },
+          "opciones": {
+            "es": [
+              "51,6",
+              "40,5",
+              "45,2"
+            ],
+            "eu": [
+              "51,6",
+              "40,5",
+              "45,2"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q21",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "juventud-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "El color de las barras",
+              "La unidad en la ficha metodológica",
+              "Solo el año del registro"
+            ],
+            "eu": [
+              "Barren kolorea",
+              "Unitatea fitxa metodologikoan",
+              "Erregistroaren urtea soilik"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q22",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "juventud-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «Total», ¿qué valor registra «Conciertos»?",
+            "eu": "Mikel: 2026ean, «Total» taldearentzat, zer balio du «Conciertos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "60,2",
+              "68,5",
+              "53,1"
+            ],
+            "eu": [
+              "60,2",
+              "68,5",
+              "53,1"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q23",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "juventud-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la media aritmética de los valores de «Museos» y «Teatro»?",
+            "eu": "Mikel: Zein da «Museos» eta «Teatro» jardueren balioen batezbesteko aritmetikoa?"
+          },
+          "opciones": {
+            "es": [
+              "34,6",
+              "23,5",
+              "28,2"
+            ],
+            "eu": [
+              "34,6",
+              "23,5",
+              "28,2"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q24",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "juventud-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "El año al que corresponde el dato",
+              "Las preferencias de todas las personas de 12 a 16 años",
+              "El valor registrado para el grupo indicado"
+            ],
+            "eu": [
+              "Datuaren urtea",
+              "12-16 urteko pertsona guztien lehentasunak",
+              "Adierazitako taldearen erregistratutako balioa"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q25",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "juventud-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «Gipuzkoa», ¿qué valor registra «Cine»?",
+            "eu": "Mikel: 2022ean, «Gipuzkoa» taldearentzat, zer balio du «Cine» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "53,7",
+              "62,0",
+              "46,6"
+            ],
+            "eu": [
+              "53,7",
+              "62,0",
+              "46,6"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q26",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "juventud-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la media aritmética de los valores de «Conciertos» y «Museos»?",
+            "eu": "Mikel: Zein da «Conciertos» eta «Museos» jardueren balioen batezbesteko aritmetikoa?"
+          },
+          "opciones": {
+            "es": [
+              "59,3",
+              "48,2",
+              "52,9"
+            ],
+            "eu": [
+              "59,3",
+              "48,2",
+              "52,9"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q27",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "juventud-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: Queremos proponer actividades culturales para jóvenes. ¿Qué decisión respetaría los límites de estos datos?",
+            "eu": "Ane: Gazteentzako kultur jarduerak proposatu nahi ditugu. Zein erabakik errespetatzen ditu datu hauen mugak?"
+          },
+          "opciones": {
+            "es": [
+              "Eliminar actividades basándose solo en una cifra",
+              "Consultar más información y escuchar a los jóvenes antes de decidir",
+              "Afirmar que todos los jóvenes prefieren lo mismo"
+            ],
+            "eu": [
+              "Jarduerak kentzea datu bakar batean oinarrituta",
+              "Informazio gehiago aztertzea eta gazteei entzutea erabaki aurretik",
+              "Gazte guztiek gauza bera nahi dutela esatea"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": true,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "juventud-g3-q28",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "juventud-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «Álava», ¿qué valor registra «Teatro»?",
+            "eu": "Mikel: 2024ean, «Álava» taldearentzat, zer balio du «Teatro» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "27,5",
+              "35,8",
+              "20,4"
+            ],
+            "eu": [
+              "27,5",
+              "35,8",
+              "20,4"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q29",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "juventud-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la media aritmética de los valores de «Cine» y «Conciertos»?",
+            "eu": "Mikel: Zein da «Cine» eta «Conciertos» jardueren balioen batezbesteko aritmetikoa?"
+          },
+          "opciones": {
+            "es": [
+              "66,6",
+              "55,5",
+              "60,2"
+            ],
+            "eu": [
+              "66,6",
+              "55,5",
+              "60,2"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q30",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "juventud-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "El color de las barras",
+              "La unidad en la ficha metodológica",
+              "Solo el año del registro"
+            ],
+            "eu": [
+              "Barren kolorea",
+              "Unitatea fitxa metodologikoan",
+              "Erregistroaren urtea soilik"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q31",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "juventud-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «15-19 años», ¿qué valor registra «Museos»?",
+            "eu": "Mikel: 2026ean, «15-19 años» taldearentzat, zer balio du «Museos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "40,8",
+              "49,1",
+              "33,7"
+            ],
+            "eu": [
+              "40,8",
+              "49,1",
+              "33,7"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q32",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "juventud-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la media aritmética de los valores de «Teatro» y «Cine»?",
+            "eu": "Mikel: Zein da «Teatro» eta «Cine» jardueren balioen batezbesteko aritmetikoa?"
+          },
+          "opciones": {
+            "es": [
+              "51,6",
+              "40,5",
+              "45,2"
+            ],
+            "eu": [
+              "51,6",
+              "40,5",
+              "45,2"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q33",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "juventud-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "El año al que corresponde el dato",
+              "Las preferencias de todas las personas de 12 a 16 años",
+              "El valor registrado para el grupo indicado"
+            ],
+            "eu": [
+              "Datuaren urtea",
+              "12-16 urteko pertsona guztien lehentasunak",
+              "Adierazitako taldearen erregistratutako balioa"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q34",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "juventud-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «Total», ¿qué valor registra «Conciertos»?",
+            "eu": "Mikel: 2026ean, «Total» taldearentzat, zer balio du «Conciertos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "60,2",
+              "68,5",
+              "53,1"
+            ],
+            "eu": [
+              "60,2",
+              "68,5",
+              "53,1"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q35",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "juventud-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuál es la media aritmética de los valores de «Museos» y «Teatro»?",
+            "eu": "Mikel: Zein da «Museos» eta «Teatro» jardueren balioen batezbesteko aritmetikoa?"
+          },
+          "opciones": {
+            "es": [
+              "34,6",
+              "23,5",
+              "28,2"
+            ],
+            "eu": [
+              "34,6",
+              "23,5",
+              "28,2"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g3-q36",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "juventud-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución es correcta al comparar grupos?",
+            "eu": "Ane: Zein kontu hartu behar da taldeak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "Sumar grupos solapados como si fueran personas distintas",
+              "No confundir territorio, sexo y edad como si fueran un cruce",
+              "Suponer que todos los grupos son idénticos"
+            ],
+            "eu": [
+              "Gainjarritako taldeak pertsona desberdinak balira bezala batzea",
+              "Lurraldea, sexua eta adina gurutzaketa bera balira bezala ez nahastea",
+              "Talde guztiak berdinak direla pentsatzea"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "juventud-g3-q27"
+      }
+    },
+    "4": {
+      "diagnostico": [
+        {
+          "id": "juventud-g4-q01",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "juventud-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «Total», ¿qué valor registra «Cine»?",
+            "eu": "Mikel: 2022ean, «Total» taldearentzat, zer balio du «Cine» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "61,1",
+              "45,7",
+              "52,8"
+            ],
+            "eu": [
+              "61,1",
+              "45,7",
+              "52,8"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q02",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "juventud-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuánto supera el valor mayor al menor entre «Conciertos» y «Museos», expresado en relación con el menor? (aproximación porcentual matemática, no unidad del indicador)",
+            "eu": "Mikel: Zenbat gainditzen du balio handienak txikiena, txikienarekiko? (ehuneko matematiko hurbildua, ez adierazlearen unitatea)"
+          },
+          "opciones": {
+            "es": [
+              "0",
+              "4",
+              "10,4"
+            ],
+            "eu": [
+              "0",
+              "4",
+              "10,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q03",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "juventud-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "La unidad en la ficha metodológica",
+              "Solo el año del registro",
+              "El color de las barras"
+            ],
+            "eu": [
+              "Unitatea fitxa metodologikoan",
+              "Erregistroaren urtea soilik",
+              "Barren kolorea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q04",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "juventud-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «Gipuzkoa», ¿qué valor registra «Teatro»?",
+            "eu": "Mikel: 2024ean, «Gipuzkoa» taldearentzat, zer balio du «Teatro» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "29,8",
+              "14,4",
+              "21,5"
+            ],
+            "eu": [
+              "29,8",
+              "14,4",
+              "21,5"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q05",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "juventud-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuánto supera el valor mayor al menor entre «Cine» y «Conciertos», expresado en relación con el menor? (aproximación porcentual matemática, no unidad del indicador)",
+            "eu": "Mikel: Zenbat gainditzen du balio handienak txikiena, txikienarekiko? (ehuneko matematiko hurbildua, ez adierazlearen unitatea)"
+          },
+          "opciones": {
+            "es": [
+              "22,3",
+              "27",
+              "33,4"
+            ],
+            "eu": [
+              "22,3",
+              "27",
+              "33,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q06",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "juventud-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "Las preferencias de todas las personas de 12 a 16 años",
+              "El valor registrado para el grupo indicado",
+              "El año al que corresponde el dato"
+            ],
+            "eu": [
+              "12-16 urteko pertsona guztien lehentasunak",
+              "Adierazitako taldearen erregistratutako balioa",
+              "Datuaren urtea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q07",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "juventud-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «Álava», ¿qué valor registra «Museos»?",
+            "eu": "Mikel: 2026ean, «Álava» taldearentzat, zer balio du «Museos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "52,9",
+              "37,5",
+              "44,6"
+            ],
+            "eu": [
+              "52,9",
+              "37,5",
+              "44,6"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q08",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "juventud-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuánto supera el valor mayor al menor entre «Teatro» y «Cine», expresado en relación con el menor? (aproximación porcentual matemática, no unidad del indicador)",
+            "eu": "Mikel: Zenbat gainditzen du balio handienak txikiena, txikienarekiko? (ehuneko matematiko hurbildua, ez adierazlearen unitatea)"
+          },
+          "opciones": {
+            "es": [
+              "172,3",
+              "177",
+              "183,4"
+            ],
+            "eu": [
+              "172,3",
+              "177",
+              "183,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q09",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "juventud-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución es correcta al comparar grupos?",
+            "eu": "Ane: Zein kontu hartu behar da taldeak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "No confundir territorio, sexo y edad como si fueran un cruce",
+              "Suponer que todos los grupos son idénticos",
+              "Sumar grupos solapados como si fueran personas distintas"
+            ],
+            "eu": [
+              "Lurraldea, sexua eta adina gurutzaketa bera balira bezala ez nahastea",
+              "Talde guztiak berdinak direla pentsatzea",
+              "Gainjarritako taldeak pertsona desberdinak balira bezala batzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "juventud-g4-q10",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "juventud-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «15-19 años», ¿qué valor registra «Conciertos»?",
+            "eu": "Mikel: 2022ean, «15-19 años» taldearentzat, zer balio du «Conciertos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "69,2",
+              "53,8",
+              "60,9"
+            ],
+            "eu": [
+              "69,2",
+              "53,8",
+              "60,9"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q11",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "juventud-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuánto supera el valor mayor al menor entre «Museos» y «Teatro», expresado en relación con el menor? (aproximación porcentual matemática, no unidad del indicador)",
+            "eu": "Mikel: Zenbat gainditzen du balio handienak txikiena, txikienarekiko? (ehuneko matematiko hurbildua, ez adierazlearen unitatea)"
+          },
+          "opciones": {
+            "es": [
+              "200,3",
+              "205",
+              "211,4"
+            ],
+            "eu": [
+              "200,3",
+              "205",
+              "211,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q12",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "juventud-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "La unidad en la ficha metodológica",
+              "Solo el año del registro",
+              "El color de las barras"
+            ],
+            "eu": [
+              "Unitatea fitxa metodologikoan",
+              "Erregistroaren urtea soilik",
+              "Barren kolorea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q13",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "juventud-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «Total», ¿qué valor registra «Cine»?",
+            "eu": "Mikel: 2022ean, «Total» taldearentzat, zer balio du «Cine» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "61,1",
+              "45,7",
+              "52,8"
+            ],
+            "eu": [
+              "61,1",
+              "45,7",
+              "52,8"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q14",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "juventud-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuánto supera el valor mayor al menor entre «Conciertos» y «Museos», expresado en relación con el menor? (aproximación porcentual matemática, no unidad del indicador)",
+            "eu": "Mikel: Zenbat gainditzen du balio handienak txikiena, txikienarekiko? (ehuneko matematiko hurbildua, ez adierazlearen unitatea)"
+          },
+          "opciones": {
+            "es": [
+              "0",
+              "4",
+              "10,4"
+            ],
+            "eu": [
+              "0",
+              "4",
+              "10,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q15",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "juventud-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "Las preferencias de todas las personas de 12 a 16 años",
+              "El valor registrado para el grupo indicado",
+              "El año al que corresponde el dato"
+            ],
+            "eu": [
+              "12-16 urteko pertsona guztien lehentasunak",
+              "Adierazitako taldearen erregistratutako balioa",
+              "Datuaren urtea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q16",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "juventud-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «Gipuzkoa», ¿qué valor registra «Teatro»?",
+            "eu": "Mikel: 2024ean, «Gipuzkoa» taldearentzat, zer balio du «Teatro» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "29,8",
+              "14,4",
+              "21,5"
+            ],
+            "eu": [
+              "29,8",
+              "14,4",
+              "21,5"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q17",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "juventud-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuánto supera el valor mayor al menor entre «Cine» y «Conciertos», expresado en relación con el menor? (aproximación porcentual matemática, no unidad del indicador)",
+            "eu": "Mikel: Zenbat gainditzen du balio handienak txikiena, txikienarekiko? (ehuneko matematiko hurbildua, ez adierazlearen unitatea)"
+          },
+          "opciones": {
+            "es": [
+              "22,3",
+              "27",
+              "33,4"
+            ],
+            "eu": [
+              "22,3",
+              "27",
+              "33,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q18",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "juventud-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución es correcta al comparar grupos?",
+            "eu": "Ane: Zein kontu hartu behar da taldeak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "No confundir territorio, sexo y edad como si fueran un cruce",
+              "Suponer que todos los grupos son idénticos",
+              "Sumar grupos solapados como si fueran personas distintas"
+            ],
+            "eu": [
+              "Lurraldea, sexua eta adina gurutzaketa bera balira bezala ez nahastea",
+              "Talde guztiak berdinak direla pentsatzea",
+              "Gainjarritako taldeak pertsona desberdinak balira bezala batzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q19",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "juventud-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «Álava», ¿qué valor registra «Museos»?",
+            "eu": "Mikel: 2026ean, «Álava» taldearentzat, zer balio du «Museos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "52,9",
+              "37,5",
+              "44,6"
+            ],
+            "eu": [
+              "52,9",
+              "37,5",
+              "44,6"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q20",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "juventud-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuánto supera el valor mayor al menor entre «Teatro» y «Cine», expresado en relación con el menor? (aproximación porcentual matemática, no unidad del indicador)",
+            "eu": "Mikel: Zenbat gainditzen du balio handienak txikiena, txikienarekiko? (ehuneko matematiko hurbildua, ez adierazlearen unitatea)"
+          },
+          "opciones": {
+            "es": [
+              "172,3",
+              "177",
+              "183,4"
+            ],
+            "eu": [
+              "172,3",
+              "177",
+              "183,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q21",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "juventud-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "La unidad en la ficha metodológica",
+              "Solo el año del registro",
+              "El color de las barras"
+            ],
+            "eu": [
+              "Unitatea fitxa metodologikoan",
+              "Erregistroaren urtea soilik",
+              "Barren kolorea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q22",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "juventud-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «15-19 años», ¿qué valor registra «Conciertos»?",
+            "eu": "Mikel: 2022ean, «15-19 años» taldearentzat, zer balio du «Conciertos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "69,2",
+              "53,8",
+              "60,9"
+            ],
+            "eu": [
+              "69,2",
+              "53,8",
+              "60,9"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q23",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "juventud-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuánto supera el valor mayor al menor entre «Museos» y «Teatro», expresado en relación con el menor? (aproximación porcentual matemática, no unidad del indicador)",
+            "eu": "Mikel: Zenbat gainditzen du balio handienak txikiena, txikienarekiko? (ehuneko matematiko hurbildua, ez adierazlearen unitatea)"
+          },
+          "opciones": {
+            "es": [
+              "200,3",
+              "205",
+              "211,4"
+            ],
+            "eu": [
+              "200,3",
+              "205",
+              "211,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q24",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "juventud-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "Las preferencias de todas las personas de 12 a 16 años",
+              "El valor registrado para el grupo indicado",
+              "El año al que corresponde el dato"
+            ],
+            "eu": [
+              "12-16 urteko pertsona guztien lehentasunak",
+              "Adierazitako taldearen erregistratutako balioa",
+              "Datuaren urtea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q25",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "juventud-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «Total», ¿qué valor registra «Cine»?",
+            "eu": "Mikel: 2022ean, «Total» taldearentzat, zer balio du «Cine» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "61,1",
+              "45,7",
+              "52,8"
+            ],
+            "eu": [
+              "61,1",
+              "45,7",
+              "52,8"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q26",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "juventud-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuánto supera el valor mayor al menor entre «Conciertos» y «Museos», expresado en relación con el menor? (aproximación porcentual matemática, no unidad del indicador)",
+            "eu": "Mikel: Zenbat gainditzen du balio handienak txikiena, txikienarekiko? (ehuneko matematiko hurbildua, ez adierazlearen unitatea)"
+          },
+          "opciones": {
+            "es": [
+              "0",
+              "4",
+              "10,4"
+            ],
+            "eu": [
+              "0",
+              "4",
+              "10,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q27",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "juventud-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: Queremos proponer actividades culturales para jóvenes. ¿Qué decisión respetaría los límites de estos datos?",
+            "eu": "Ane: Gazteentzako kultur jarduerak proposatu nahi ditugu. Zein erabakik errespetatzen ditu datu hauen mugak?"
+          },
+          "opciones": {
+            "es": [
+              "Consultar más información y escuchar a los jóvenes antes de decidir",
+              "Afirmar que todos los jóvenes prefieren lo mismo",
+              "Eliminar actividades basándose solo en una cifra"
+            ],
+            "eu": [
+              "Informazio gehiago aztertzea eta gazteei entzutea erabaki aurretik",
+              "Gazte guztiek gauza bera nahi dutela esatea",
+              "Jarduerak kentzea datu bakar batean oinarrituta"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": true,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "juventud-g4-q28",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "juventud-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2024, para el grupo «Gipuzkoa», ¿qué valor registra «Teatro»?",
+            "eu": "Mikel: 2024ean, «Gipuzkoa» taldearentzat, zer balio du «Teatro» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "29,8",
+              "14,4",
+              "21,5"
+            ],
+            "eu": [
+              "29,8",
+              "14,4",
+              "21,5"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q29",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "juventud-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuánto supera el valor mayor al menor entre «Cine» y «Conciertos», expresado en relación con el menor? (aproximación porcentual matemática, no unidad del indicador)",
+            "eu": "Mikel: Zenbat gainditzen du balio handienak txikiena, txikienarekiko? (ehuneko matematiko hurbildua, ez adierazlearen unitatea)"
+          },
+          "opciones": {
+            "es": [
+              "22,3",
+              "27",
+              "33,4"
+            ],
+            "eu": [
+              "22,3",
+              "27",
+              "33,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q30",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "juventud-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué debemos comprobar antes de llamar «porcentaje» a estos valores?",
+            "eu": "Ane: Zer egiaztatu behar dugu balio hauei «ehuneko» deitu aurretik?"
+          },
+          "opciones": {
+            "es": [
+              "La unidad en la ficha metodológica",
+              "Solo el año del registro",
+              "El color de las barras"
+            ],
+            "eu": [
+              "Unitatea fitxa metodologikoan",
+              "Erregistroaren urtea soilik",
+              "Barren kolorea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q31",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "juventud-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2026, para el grupo «Álava», ¿qué valor registra «Museos»?",
+            "eu": "Mikel: 2026ean, «Álava» taldearentzat, zer balio du «Museos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "52,9",
+              "37,5",
+              "44,6"
+            ],
+            "eu": [
+              "52,9",
+              "37,5",
+              "44,6"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q32",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "juventud-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Cuánto supera el valor mayor al menor entre «Teatro» y «Cine», expresado en relación con el menor? (aproximación porcentual matemática, no unidad del indicador)",
+            "eu": "Mikel: Zenbat gainditzen du balio handienak txikiena, txikienarekiko? (ehuneko matematiko hurbildua, ez adierazlearen unitatea)"
+          },
+          "opciones": {
+            "es": [
+              "172,3",
+              "177",
+              "183,4"
+            ],
+            "eu": [
+              "172,3",
+              "177",
+              "183,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q33",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "juventud-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué NO permite concluir esta ficha?",
+            "eu": "Ane: Zer EZ du ondorioztatzen uzten fitxa honek?"
+          },
+          "opciones": {
+            "es": [
+              "Las preferencias de todas las personas de 12 a 16 años",
+              "El valor registrado para el grupo indicado",
+              "El año al que corresponde el dato"
+            ],
+            "eu": [
+              "12-16 urteko pertsona guztien lehentasunak",
+              "Adierazitako taldearen erregistratutako balioa",
+              "Datuaren urtea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q34",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "juventud-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2022, para el grupo «15-19 años», ¿qué valor registra «Conciertos»?",
+            "eu": "Mikel: 2022ean, «15-19 años» taldearentzat, zer balio du «Conciertos» jarduerak?"
+          },
+          "opciones": {
+            "es": [
+              "69,2",
+              "53,8",
+              "60,9"
+            ],
+            "eu": [
+              "69,2",
+              "53,8",
+              "60,9"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q35",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "juventud-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Cuánto supera el valor mayor al menor entre «Museos» y «Teatro», expresado en relación con el menor? (aproximación porcentual matemática, no unidad del indicador)",
+            "eu": "Mikel: Zenbat gainditzen du balio handienak txikiena, txikienarekiko? (ehuneko matematiko hurbildua, ez adierazlearen unitatea)"
+          },
+          "opciones": {
+            "es": [
+              "200,3",
+              "205",
+              "211,4"
+            ],
+            "eu": [
+              "200,3",
+              "205",
+              "211,4"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        },
+        {
+          "id": "juventud-g4-q36",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "juventud-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué precaución es correcta al comparar grupos?",
+            "eu": "Ane: Zein kontu hartu behar da taldeak alderatzean?"
+          },
+          "opciones": {
+            "es": [
+              "No confundir territorio, sexo y edad como si fueran un cruce",
+              "Suponer que todos los grupos son idénticos",
+              "Sumar grupos solapados como si fueran personas distintas"
+            ],
+            "eu": [
+              "Lurraldea, sexua eta adina gurutzaketa bera balira bezala ez nahastea",
+              "Talde guztiak berdinak direla pentsatzea",
+              "Gainjarritako taldeak pertsona desberdinak balira bezala batzea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Compara únicamente categorías del mismo indicador, año y grupo. La unidad y la población deben comprobarse antes de interpretar los valores.",
+            "eu": "Alderatu adierazle, urte eta talde bereko kategoriak soilik. Unitatea eta biztanleria egiaztatu behar dira balioak interpretatu aurretik."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "juventud-g4-q27"
+      }
+    }
+  }
+}

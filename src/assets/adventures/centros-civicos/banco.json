@@ -1,0 +1,4604 @@
+{
+  "schema": "erronka.question-bank.v1",
+  "estado": "BORRADOR_REVISAR_DIDACTICA_EUSKERA",
+  "aventura": "plazas",
+  "titulo": {
+    "es": "El misterio de las plazas",
+    "eu": "Plazen misterioa"
+  },
+  "fuente": "Modelo inscripciones_centros_civicos.json",
+  "advertencias": [
+    "No hay observaciones de 2026 en el archivo.",
+    "El año 2020 no contiene cifras y se excluye de los registros.",
+    "En 2024 no constan plazas pagadas ni libres.",
+    "Las plazas solicitadas no equivalen al número de personas solicitantes.",
+    "Las plazas libres no equivalen necesariamente a plazas nunca adjudicadas.",
+    "Datos agregados: no permiten identificar actividades concretas ni explicar las causas de plazas libres.",
+    "Una decisión ciudadana debe ocupar el sexto reto de investigación.",
+    "Los datos son agregados y no identifican actividades concretas."
+  ],
+  "casos": {
+    "centros-2005": {
+      "anio": 2005,
+      "datos": {
+        "anio": 2005,
+        "solicitantes": 25335,
+        "inscripciones_web": 10004,
+        "inscripciones_telefono": 2199,
+        "inscripciones_presenciales": 13132,
+        "plazas_ofertadas": 24814,
+        "solicitudes_plaza": 88177,
+        "personas_adjudicatarias": 17126,
+        "plazas_adjudicadas": 20406,
+        "plazas_pagadas": 14278,
+        "plazas_libres": 10536
+      },
+      "fuente": "Modelo inscripciones_centros_civicos.json"
+    },
+    "centros-2007": {
+      "anio": 2007,
+      "datos": {
+        "anio": 2007,
+        "solicitantes": 25258,
+        "inscripciones_web": 12481,
+        "inscripciones_telefono": 2587,
+        "inscripciones_presenciales": 10190,
+        "plazas_ofertadas": 25770,
+        "solicitudes_plaza": 83380,
+        "personas_adjudicatarias": 17260,
+        "plazas_adjudicadas": 21830,
+        "plazas_pagadas": 15300,
+        "plazas_libres": 10470
+      },
+      "fuente": "Modelo inscripciones_centros_civicos.json"
+    },
+    "centros-2009": {
+      "anio": 2009,
+      "datos": {
+        "anio": 2009,
+        "solicitantes": 25654,
+        "inscripciones_web": 12408,
+        "inscripciones_telefono": 2065,
+        "inscripciones_presenciales": 11181,
+        "plazas_ofertadas": 25725,
+        "solicitudes_plaza": 85996,
+        "personas_adjudicatarias": 17427,
+        "plazas_adjudicadas": 22036,
+        "plazas_pagadas": 15590,
+        "plazas_libres": 10135
+      },
+      "fuente": "Modelo inscripciones_centros_civicos.json"
+    },
+    "centros-2011": {
+      "anio": 2011,
+      "datos": {
+        "anio": 2011,
+        "solicitantes": 27738,
+        "inscripciones_web": 14450,
+        "inscripciones_telefono": 2120,
+        "inscripciones_presenciales": 11168,
+        "plazas_ofertadas": 30572,
+        "solicitudes_plaza": 99529,
+        "personas_adjudicatarias": 20042,
+        "plazas_adjudicadas": 26055,
+        "plazas_pagadas": 18540,
+        "plazas_libres": 12032
+      },
+      "fuente": "Modelo inscripciones_centros_civicos.json"
+    },
+    "centros-2013": {
+      "anio": 2013,
+      "datos": {
+        "anio": 2013,
+        "solicitantes": 27046,
+        "inscripciones_web": 15298,
+        "inscripciones_telefono": 1672,
+        "inscripciones_presenciales": 10076,
+        "plazas_ofertadas": 33162,
+        "solicitudes_plaza": 94724,
+        "personas_adjudicatarias": 20649,
+        "plazas_adjudicadas": 28002,
+        "plazas_pagadas": 20833,
+        "plazas_libres": 12329
+      },
+      "fuente": "Modelo inscripciones_centros_civicos.json"
+    },
+    "centros-2015": {
+      "anio": 2015,
+      "datos": {
+        "anio": 2015,
+        "solicitantes": 28701,
+        "inscripciones_web": 15740,
+        "inscripciones_telefono": 1727,
+        "inscripciones_presenciales": 11234,
+        "plazas_ofertadas": 35188,
+        "solicitudes_plaza": 99122,
+        "personas_adjudicatarias": 22295,
+        "plazas_adjudicadas": 30058,
+        "plazas_pagadas": 24417,
+        "plazas_libres": 10771
+      },
+      "fuente": "Modelo inscripciones_centros_civicos.json"
+    },
+    "centros-2016": {
+      "anio": 2016,
+      "datos": {
+        "anio": 2016,
+        "solicitantes": 28613,
+        "inscripciones_web": 16129,
+        "inscripciones_telefono": 1632,
+        "inscripciones_presenciales": 10852,
+        "plazas_ofertadas": 34720,
+        "solicitudes_plaza": 97190,
+        "personas_adjudicatarias": 22324,
+        "plazas_adjudicadas": 29966,
+        "plazas_pagadas": 22368,
+        "plazas_libres": 12352
+      },
+      "fuente": "Modelo inscripciones_centros_civicos.json"
+    },
+    "centros-2017": {
+      "anio": 2017,
+      "datos": {
+        "anio": 2017,
+        "solicitantes": 29662,
+        "inscripciones_web": 17068,
+        "inscripciones_telefono": 1921,
+        "inscripciones_presenciales": 10673,
+        "plazas_ofertadas": 37266,
+        "solicitudes_plaza": 102504,
+        "personas_adjudicatarias": 23391,
+        "plazas_adjudicadas": 31933,
+        "plazas_pagadas": 26166,
+        "plazas_libres": 11100
+      },
+      "fuente": "Modelo inscripciones_centros_civicos.json"
+    },
+    "centros-2018": {
+      "anio": 2018,
+      "datos": {
+        "anio": 2018,
+        "solicitantes": 30077,
+        "inscripciones_web": 18074,
+        "inscripciones_telefono": 1429,
+        "inscripciones_presenciales": 10574,
+        "plazas_ofertadas": 37605,
+        "solicitudes_plaza": 103588,
+        "personas_adjudicatarias": 23195,
+        "plazas_adjudicadas": 31772,
+        "plazas_pagadas": 25881,
+        "plazas_libres": 11724
+      },
+      "fuente": "Modelo inscripciones_centros_civicos.json"
+    },
+    "centros-2019": {
+      "anio": 2019,
+      "datos": {
+        "anio": 2019,
+        "solicitantes": 30559,
+        "inscripciones_web": 18324,
+        "inscripciones_telefono": 1354,
+        "inscripciones_presenciales": 10881,
+        "plazas_ofertadas": 37718,
+        "solicitudes_plaza": 105741,
+        "personas_adjudicatarias": 23401,
+        "plazas_adjudicadas": 32621,
+        "plazas_pagadas": 26323,
+        "plazas_libres": 11395
+      },
+      "fuente": "Modelo inscripciones_centros_civicos.json"
+    },
+    "centros-2023": {
+      "anio": 2023,
+      "datos": {
+        "anio": 2023,
+        "solicitantes": 27121,
+        "inscripciones_web": 18925,
+        "inscripciones_telefono": 690,
+        "inscripciones_presenciales": 7506,
+        "plazas_ofertadas": 33782,
+        "solicitudes_plaza": 91855,
+        "personas_adjudicatarias": 21503,
+        "plazas_adjudicadas": 29231,
+        "plazas_pagadas": 22207,
+        "plazas_libres": 11575
+      },
+      "fuente": "Modelo inscripciones_centros_civicos.json"
+    },
+    "centros-2025": {
+      "anio": 2025,
+      "datos": {
+        "anio": 2025,
+        "solicitantes": 29689,
+        "inscripciones_web": 21482,
+        "inscripciones_telefono": 570,
+        "inscripciones_presenciales": 7637,
+        "plazas_ofertadas": 38795,
+        "solicitudes_plaza": 105721,
+        "personas_adjudicatarias": 22376,
+        "plazas_adjudicadas": 30300,
+        "plazas_pagadas": 23620,
+        "plazas_libres": 15175
+      },
+      "fuente": "Modelo inscripciones_centros_civicos.json"
+    }
+  },
+  "cursos": {
+    "1": {
+      "diagnostico": [
+        {
+          "id": "centros-g1-q01",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "centros-2005",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2005, ¿cuántas plazas ofertadas aparecen?",
+            "eu": "Ane: 2005eko fitxan, zenbat eskainitako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "26.799",
+              "23.325",
+              "24.814"
+            ],
+            "eu": [
+              "26.799",
+              "23.325",
+              "24.814"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q02",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "centros-2007",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2007, ¿cuántas plazas ofertadas no figuran como pagadas?",
+            "eu": "Mikel: 2007ean, zenbat plaza eskaini ziren baina ez dira ordainduta ageri?"
+          },
+          "opciones": {
+            "es": [
+              "6530",
+              "10470",
+              "3940"
+            ],
+            "eu": [
+              "6530",
+              "10470",
+              "3940"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q03",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "centros-2009",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas ofertadas menos plazas pagadas",
+              "Plazas nunca solicitadas necesariamente",
+              "Personas que no recibieron plaza"
+            ],
+            "eu": [
+              "Eskainitako plazak ken ordaindutako plazak",
+              "Nahitaez inoiz eskatu ez diren plazak",
+              "Plazarik jaso ez duten pertsonak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q04",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "centros-2011",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2011, ¿cuántas plazas adjudicadas aparecen?",
+            "eu": "Mikel: 2011eko fitxan, zenbat esleitutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "28.139",
+              "24.492",
+              "26.055"
+            ],
+            "eu": [
+              "28.139",
+              "24.492",
+              "26.055"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q05",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "centros-2013",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2013, ¿cuántas plazas ofertadas no figuran como pagadas?",
+            "eu": "Mikel: 2013ean, zenbat plaza eskaini ziren baina ez dira ordainduta ageri?"
+          },
+          "opciones": {
+            "es": [
+              "7169",
+              "12329",
+              "5160"
+            ],
+            "eu": [
+              "7169",
+              "12329",
+              "5160"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q06",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "centros-2015",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "La causa concreta de que queden plazas libres",
+              "Cuántas plazas se ofertaron ese año",
+              "Cuántas plazas se pagaron ese año"
+            ],
+            "eu": [
+              "Plaza libreak geratzearen arrazoi zehatza",
+              "Urte horretan zenbat plaza eskaini ziren",
+              "Urte horretan zenbat plaza ordaindu ziren"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q07",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "centros-2016",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2016, ¿cuántas plazas pagadas aparecen?",
+            "eu": "Ane: 2016eko fitxan, zenbat ordaindutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "24.157",
+              "21.026",
+              "22.368"
+            ],
+            "eu": [
+              "24.157",
+              "21.026",
+              "22.368"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q08",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "centros-2017",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2017, ¿cuántas plazas ofertadas no figuran como pagadas?",
+            "eu": "Mikel: 2017ean, zenbat plaza eskaini ziren baina ez dira ordainduta ageri?"
+          },
+          "opciones": {
+            "es": [
+              "5767",
+              "11100",
+              "5333"
+            ],
+            "eu": [
+              "5767",
+              "11100",
+              "5333"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q09",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "centros-2018",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué comparación requiere distinguir personas y solicitudes?",
+            "eu": "Ane: Zein alderaketatan bereizi behar dira pertsonak eta eskaerak?"
+          },
+          "opciones": {
+            "es": [
+              "Solicitantes frente a solicitudes de plaza",
+              "Plazas ofertadas frente a pagadas",
+              "Plazas adjudicadas frente a pagadas"
+            ],
+            "eu": [
+              "Eskatzaileak eta plaza-eskaerak",
+              "Eskainitako eta ordaindutako plazak",
+              "Esleitutako eta ordaindutako plazak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "centros-g1-q10",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "centros-2019",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2019, ¿cuántas plazas libres aparecen?",
+            "eu": "Mikel: 2019eko fitxan, zenbat plaza libreak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "12.307",
+              "10.711",
+              "11.395"
+            ],
+            "eu": [
+              "12.307",
+              "10.711",
+              "11.395"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q11",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "centros-2023",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2023, ¿cuántas plazas ofertadas no figuran como pagadas?",
+            "eu": "Mikel: 2023ean, zenbat plaza eskaini ziren baina ez dira ordainduta ageri?"
+          },
+          "opciones": {
+            "es": [
+              "7024",
+              "11575",
+              "4551"
+            ],
+            "eu": [
+              "7024",
+              "11575",
+              "4551"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q12",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "centros-2025",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas ofertadas menos plazas pagadas",
+              "Plazas nunca solicitadas necesariamente",
+              "Personas que no recibieron plaza"
+            ],
+            "eu": [
+              "Eskainitako plazak ken ordaindutako plazak",
+              "Nahitaez inoiz eskatu ez diren plazak",
+              "Plazarik jaso ez duten pertsonak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q13",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "centros-2005",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2005, ¿cuántas solicitudes de plaza aparecen?",
+            "eu": "Ane: 2005eko fitxan, zenbat plaza-eskaerak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "95.231",
+              "82.886",
+              "88.177"
+            ],
+            "eu": [
+              "95.231",
+              "82.886",
+              "88.177"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q14",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "centros-2007",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2007, ¿cuántas plazas ofertadas no figuran como pagadas?",
+            "eu": "Mikel: 2007ean, zenbat plaza eskaini ziren baina ez dira ordainduta ageri?"
+          },
+          "opciones": {
+            "es": [
+              "6530",
+              "10470",
+              "3940"
+            ],
+            "eu": [
+              "6530",
+              "10470",
+              "3940"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q15",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "centros-2009",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "La causa concreta de que queden plazas libres",
+              "Cuántas plazas se ofertaron ese año",
+              "Cuántas plazas se pagaron ese año"
+            ],
+            "eu": [
+              "Plaza libreak geratzearen arrazoi zehatza",
+              "Urte horretan zenbat plaza eskaini ziren",
+              "Urte horretan zenbat plaza ordaindu ziren"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q16",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "centros-2011",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2011, ¿cuántas personas solicitantes aparecen?",
+            "eu": "Mikel: 2011eko fitxan, zenbat eskatzaileak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "29.957",
+              "26.074",
+              "27.738"
+            ],
+            "eu": [
+              "29.957",
+              "26.074",
+              "27.738"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q17",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "centros-2013",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2013, ¿cuántas plazas ofertadas no figuran como pagadas?",
+            "eu": "Mikel: 2013ean, zenbat plaza eskaini ziren baina ez dira ordainduta ageri?"
+          },
+          "opciones": {
+            "es": [
+              "7169",
+              "12329",
+              "5160"
+            ],
+            "eu": [
+              "7169",
+              "12329",
+              "5160"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q18",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "centros-2015",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué comparación requiere distinguir personas y solicitudes?",
+            "eu": "Ane: Zein alderaketatan bereizi behar dira pertsonak eta eskaerak?"
+          },
+          "opciones": {
+            "es": [
+              "Solicitantes frente a solicitudes de plaza",
+              "Plazas ofertadas frente a pagadas",
+              "Plazas adjudicadas frente a pagadas"
+            ],
+            "eu": [
+              "Eskatzaileak eta plaza-eskaerak",
+              "Eskainitako eta ordaindutako plazak",
+              "Esleitutako eta ordaindutako plazak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q19",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "centros-2016",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2016, ¿cuántas plazas ofertadas aparecen?",
+            "eu": "Ane: 2016eko fitxan, zenbat eskainitako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "37.498",
+              "32.637",
+              "34.720"
+            ],
+            "eu": [
+              "37.498",
+              "32.637",
+              "34.720"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q20",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "centros-2017",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2017, ¿cuántas plazas ofertadas no figuran como pagadas?",
+            "eu": "Mikel: 2017ean, zenbat plaza eskaini ziren baina ez dira ordainduta ageri?"
+          },
+          "opciones": {
+            "es": [
+              "5767",
+              "11100",
+              "5333"
+            ],
+            "eu": [
+              "5767",
+              "11100",
+              "5333"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q21",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "centros-2018",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas ofertadas menos plazas pagadas",
+              "Plazas nunca solicitadas necesariamente",
+              "Personas que no recibieron plaza"
+            ],
+            "eu": [
+              "Eskainitako plazak ken ordaindutako plazak",
+              "Nahitaez inoiz eskatu ez diren plazak",
+              "Plazarik jaso ez duten pertsonak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q22",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "centros-2019",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2019, ¿cuántas plazas adjudicadas aparecen?",
+            "eu": "Mikel: 2019eko fitxan, zenbat esleitutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "35.231",
+              "30.664",
+              "32.621"
+            ],
+            "eu": [
+              "35.231",
+              "30.664",
+              "32.621"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q23",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "centros-2023",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2023, ¿cuántas plazas ofertadas no figuran como pagadas?",
+            "eu": "Mikel: 2023ean, zenbat plaza eskaini ziren baina ez dira ordainduta ageri?"
+          },
+          "opciones": {
+            "es": [
+              "7024",
+              "11575",
+              "4551"
+            ],
+            "eu": [
+              "7024",
+              "11575",
+              "4551"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q24",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "centros-2025",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "La causa concreta de que queden plazas libres",
+              "Cuántas plazas se ofertaron ese año",
+              "Cuántas plazas se pagaron ese año"
+            ],
+            "eu": [
+              "Plaza libreak geratzearen arrazoi zehatza",
+              "Urte horretan zenbat plaza eskaini ziren",
+              "Urte horretan zenbat plaza ordaindu ziren"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q25",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "centros-2005",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2005, ¿cuántas plazas pagadas aparecen?",
+            "eu": "Ane: 2005eko fitxan, zenbat ordaindutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "15.420",
+              "13.421",
+              "14.278"
+            ],
+            "eu": [
+              "15.420",
+              "13.421",
+              "14.278"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q26",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "centros-2007",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2007, ¿cuántas plazas ofertadas no figuran como pagadas?",
+            "eu": "Mikel: 2007ean, zenbat plaza eskaini ziren baina ez dira ordainduta ageri?"
+          },
+          "opciones": {
+            "es": [
+              "6530",
+              "10470",
+              "3940"
+            ],
+            "eu": [
+              "6530",
+              "10470",
+              "3940"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q27",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "centros-2009",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: El ayuntamiento quiere comprender las plazas libres. ¿Qué decisión está mejor respaldada por estos registros?",
+            "eu": "Ane: Udalak plaza libreak ulertu nahi ditu. Zein erabaki dago hobekien babestuta erregistro hauetan?"
+          },
+          "opciones": {
+            "es": [
+              "Analizar más años y actividades antes de proponer cambios",
+              "Eliminar todas las actividades sin investigar",
+              "Afirmar que todas las plazas libres nunca se adjudicaron"
+            ],
+            "eu": [
+              "Urte eta jarduera gehiago aztertzea aldaketak proposatu aurretik",
+              "Jarduera guztiak kentzea ikertu gabe",
+              "Plaza libre guztiak inoiz esleitu ez zirela esatea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": true,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "centros-g1-q28",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "centros-2011",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2011, ¿cuántas plazas libres aparecen?",
+            "eu": "Mikel: 2011eko fitxan, zenbat plaza libreak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "12.995",
+              "11.310",
+              "12.032"
+            ],
+            "eu": [
+              "12.995",
+              "11.310",
+              "12.032"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q29",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "centros-2013",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2013, ¿cuántas plazas ofertadas no figuran como pagadas?",
+            "eu": "Mikel: 2013ean, zenbat plaza eskaini ziren baina ez dira ordainduta ageri?"
+          },
+          "opciones": {
+            "es": [
+              "7169",
+              "12329",
+              "5160"
+            ],
+            "eu": [
+              "7169",
+              "12329",
+              "5160"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q30",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "centros-2015",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas ofertadas menos plazas pagadas",
+              "Plazas nunca solicitadas necesariamente",
+              "Personas que no recibieron plaza"
+            ],
+            "eu": [
+              "Eskainitako plazak ken ordaindutako plazak",
+              "Nahitaez inoiz eskatu ez diren plazak",
+              "Plazarik jaso ez duten pertsonak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q31",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "centros-2016",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2016, ¿cuántas solicitudes de plaza aparecen?",
+            "eu": "Ane: 2016eko fitxan, zenbat plaza-eskaerak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "104.965",
+              "91.359",
+              "97.190"
+            ],
+            "eu": [
+              "104.965",
+              "91.359",
+              "97.190"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q32",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "centros-2017",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2017, ¿cuántas plazas ofertadas no figuran como pagadas?",
+            "eu": "Mikel: 2017ean, zenbat plaza eskaini ziren baina ez dira ordainduta ageri?"
+          },
+          "opciones": {
+            "es": [
+              "5767",
+              "11100",
+              "5333"
+            ],
+            "eu": [
+              "5767",
+              "11100",
+              "5333"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q33",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "centros-2018",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "La causa concreta de que queden plazas libres",
+              "Cuántas plazas se ofertaron ese año",
+              "Cuántas plazas se pagaron ese año"
+            ],
+            "eu": [
+              "Plaza libreak geratzearen arrazoi zehatza",
+              "Urte horretan zenbat plaza eskaini ziren",
+              "Urte horretan zenbat plaza ordaindu ziren"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q34",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "centros-2019",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2019, ¿cuántas personas solicitantes aparecen?",
+            "eu": "Mikel: 2019eko fitxan, zenbat eskatzaileak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "33.004",
+              "28.725",
+              "30.559"
+            ],
+            "eu": [
+              "33.004",
+              "28.725",
+              "30.559"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q35",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "centros-2023",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2023, ¿cuántas plazas ofertadas no figuran como pagadas?",
+            "eu": "Mikel: 2023ean, zenbat plaza eskaini ziren baina ez dira ordainduta ageri?"
+          },
+          "opciones": {
+            "es": [
+              "7024",
+              "11575",
+              "4551"
+            ],
+            "eu": [
+              "7024",
+              "11575",
+              "4551"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g1-q36",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "centros-2025",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué comparación requiere distinguir personas y solicitudes?",
+            "eu": "Ane: Zein alderaketatan bereizi behar dira pertsonak eta eskaerak?"
+          },
+          "opciones": {
+            "es": [
+              "Solicitantes frente a solicitudes de plaza",
+              "Plazas ofertadas frente a pagadas",
+              "Plazas adjudicadas frente a pagadas"
+            ],
+            "eu": [
+              "Eskatzaileak eta plaza-eskaerak",
+              "Eskainitako eta ordaindutako plazak",
+              "Esleitutako eta ordaindutako plazak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "centros-g1-q27"
+      }
+    },
+    "2": {
+      "diagnostico": [
+        {
+          "id": "centros-g2-q01",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "centros-2007",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2007, ¿cuántas plazas adjudicadas aparecen?",
+            "eu": "Ane: 2007eko fitxan, zenbat esleitutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "20.520",
+              "21.830",
+              "23.576"
+            ],
+            "eu": [
+              "20.520",
+              "21.830",
+              "23.576"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q02",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "centros-2009",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2009, ¿cuál es la diferencia entre plazas ofertadas y pagadas?",
+            "eu": "Mikel: 2009ean, zein da eskainitako eta ordaindutako plazen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "10135",
+              "3689",
+              "6446"
+            ],
+            "eu": [
+              "10135",
+              "3689",
+              "6446"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q03",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "centros-2011",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas nunca solicitadas necesariamente",
+              "Personas que no recibieron plaza",
+              "Plazas ofertadas menos plazas pagadas"
+            ],
+            "eu": [
+              "Nahitaez inoiz eskatu ez diren plazak",
+              "Plazarik jaso ez duten pertsonak",
+              "Eskainitako plazak ken ordaindutako plazak"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q04",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "centros-2013",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2013, ¿cuántas plazas pagadas aparecen?",
+            "eu": "Mikel: 2013eko fitxan, zenbat ordaindutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "19.583",
+              "20.833",
+              "22.500"
+            ],
+            "eu": [
+              "19.583",
+              "20.833",
+              "22.500"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q05",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "centros-2015",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2015, ¿cuál es la diferencia entre plazas ofertadas y pagadas?",
+            "eu": "Mikel: 2015ean, zein da eskainitako eta ordaindutako plazen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "10771",
+              "5130",
+              "5641"
+            ],
+            "eu": [
+              "10771",
+              "5130",
+              "5641"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q06",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "centros-2016",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "Cuántas plazas se ofertaron ese año",
+              "Cuántas plazas se pagaron ese año",
+              "La causa concreta de que queden plazas libres"
+            ],
+            "eu": [
+              "Urte horretan zenbat plaza eskaini ziren",
+              "Urte horretan zenbat plaza ordaindu ziren",
+              "Plaza libreak geratzearen arrazoi zehatza"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q07",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "centros-2017",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2017, ¿cuántas plazas libres aparecen?",
+            "eu": "Ane: 2017eko fitxan, zenbat plaza libreak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "10.434",
+              "11.100",
+              "11.988"
+            ],
+            "eu": [
+              "10.434",
+              "11.100",
+              "11.988"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q08",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "centros-2018",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2018, ¿cuál es la diferencia entre plazas ofertadas y pagadas?",
+            "eu": "Mikel: 2018ean, zein da eskainitako eta ordaindutako plazen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "11724",
+              "5833",
+              "5891"
+            ],
+            "eu": [
+              "11724",
+              "5833",
+              "5891"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q09",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "centros-2019",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué comparación requiere distinguir personas y solicitudes?",
+            "eu": "Ane: Zein alderaketatan bereizi behar dira pertsonak eta eskaerak?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas ofertadas frente a pagadas",
+              "Plazas adjudicadas frente a pagadas",
+              "Solicitantes frente a solicitudes de plaza"
+            ],
+            "eu": [
+              "Eskainitako eta ordaindutako plazak",
+              "Esleitutako eta ordaindutako plazak",
+              "Eskatzaileak eta plaza-eskaerak"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "centros-g2-q10",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "centros-2023",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2023, ¿cuántas solicitudes de plaza aparecen?",
+            "eu": "Mikel: 2023eko fitxan, zenbat plaza-eskaerak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "86.344",
+              "91.855",
+              "99.203"
+            ],
+            "eu": [
+              "86.344",
+              "91.855",
+              "99.203"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q11",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "centros-2025",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2025, ¿cuál es la diferencia entre plazas ofertadas y pagadas?",
+            "eu": "Mikel: 2025ean, zein da eskainitako eta ordaindutako plazen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "15175",
+              "8495",
+              "6680"
+            ],
+            "eu": [
+              "15175",
+              "8495",
+              "6680"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q12",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "centros-2005",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas nunca solicitadas necesariamente",
+              "Personas que no recibieron plaza",
+              "Plazas ofertadas menos plazas pagadas"
+            ],
+            "eu": [
+              "Nahitaez inoiz eskatu ez diren plazak",
+              "Plazarik jaso ez duten pertsonak",
+              "Eskainitako plazak ken ordaindutako plazak"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q13",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "centros-2007",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2007, ¿cuántas personas solicitantes aparecen?",
+            "eu": "Ane: 2007eko fitxan, zenbat eskatzaileak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "23.743",
+              "25.258",
+              "27.279"
+            ],
+            "eu": [
+              "23.743",
+              "25.258",
+              "27.279"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q14",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "centros-2009",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2009, ¿cuál es la diferencia entre plazas ofertadas y pagadas?",
+            "eu": "Mikel: 2009ean, zein da eskainitako eta ordaindutako plazen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "10135",
+              "3689",
+              "6446"
+            ],
+            "eu": [
+              "10135",
+              "3689",
+              "6446"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q15",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "centros-2011",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "Cuántas plazas se ofertaron ese año",
+              "Cuántas plazas se pagaron ese año",
+              "La causa concreta de que queden plazas libres"
+            ],
+            "eu": [
+              "Urte horretan zenbat plaza eskaini ziren",
+              "Urte horretan zenbat plaza ordaindu ziren",
+              "Plaza libreak geratzearen arrazoi zehatza"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q16",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "centros-2013",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2013, ¿cuántas plazas ofertadas aparecen?",
+            "eu": "Mikel: 2013eko fitxan, zenbat eskainitako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "31.172",
+              "33.162",
+              "35.815"
+            ],
+            "eu": [
+              "31.172",
+              "33.162",
+              "35.815"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q17",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "centros-2015",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2015, ¿cuál es la diferencia entre plazas ofertadas y pagadas?",
+            "eu": "Mikel: 2015ean, zein da eskainitako eta ordaindutako plazen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "10771",
+              "5130",
+              "5641"
+            ],
+            "eu": [
+              "10771",
+              "5130",
+              "5641"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q18",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "centros-2016",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué comparación requiere distinguir personas y solicitudes?",
+            "eu": "Ane: Zein alderaketatan bereizi behar dira pertsonak eta eskaerak?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas ofertadas frente a pagadas",
+              "Plazas adjudicadas frente a pagadas",
+              "Solicitantes frente a solicitudes de plaza"
+            ],
+            "eu": [
+              "Eskainitako eta ordaindutako plazak",
+              "Esleitutako eta ordaindutako plazak",
+              "Eskatzaileak eta plaza-eskaerak"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q19",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "centros-2017",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2017, ¿cuántas plazas adjudicadas aparecen?",
+            "eu": "Ane: 2017eko fitxan, zenbat esleitutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "30.017",
+              "31.933",
+              "34.488"
+            ],
+            "eu": [
+              "30.017",
+              "31.933",
+              "34.488"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q20",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "centros-2018",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2018, ¿cuál es la diferencia entre plazas ofertadas y pagadas?",
+            "eu": "Mikel: 2018ean, zein da eskainitako eta ordaindutako plazen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "11724",
+              "5833",
+              "5891"
+            ],
+            "eu": [
+              "11724",
+              "5833",
+              "5891"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q21",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "centros-2019",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas nunca solicitadas necesariamente",
+              "Personas que no recibieron plaza",
+              "Plazas ofertadas menos plazas pagadas"
+            ],
+            "eu": [
+              "Nahitaez inoiz eskatu ez diren plazak",
+              "Plazarik jaso ez duten pertsonak",
+              "Eskainitako plazak ken ordaindutako plazak"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q22",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "centros-2023",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2023, ¿cuántas plazas pagadas aparecen?",
+            "eu": "Mikel: 2023eko fitxan, zenbat ordaindutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "20.875",
+              "22.207",
+              "23.984"
+            ],
+            "eu": [
+              "20.875",
+              "22.207",
+              "23.984"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q23",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "centros-2025",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2025, ¿cuál es la diferencia entre plazas ofertadas y pagadas?",
+            "eu": "Mikel: 2025ean, zein da eskainitako eta ordaindutako plazen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "15175",
+              "8495",
+              "6680"
+            ],
+            "eu": [
+              "15175",
+              "8495",
+              "6680"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q24",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "centros-2005",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "Cuántas plazas se ofertaron ese año",
+              "Cuántas plazas se pagaron ese año",
+              "La causa concreta de que queden plazas libres"
+            ],
+            "eu": [
+              "Urte horretan zenbat plaza eskaini ziren",
+              "Urte horretan zenbat plaza ordaindu ziren",
+              "Plaza libreak geratzearen arrazoi zehatza"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q25",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "centros-2007",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2007, ¿cuántas plazas libres aparecen?",
+            "eu": "Ane: 2007eko fitxan, zenbat plaza libreak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "9.842",
+              "10.470",
+              "11.308"
+            ],
+            "eu": [
+              "9.842",
+              "10.470",
+              "11.308"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q26",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "centros-2009",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2009, ¿cuál es la diferencia entre plazas ofertadas y pagadas?",
+            "eu": "Mikel: 2009ean, zein da eskainitako eta ordaindutako plazen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "10135",
+              "3689",
+              "6446"
+            ],
+            "eu": [
+              "10135",
+              "3689",
+              "6446"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q27",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "centros-2011",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: El ayuntamiento quiere comprender las plazas libres. ¿Qué decisión está mejor respaldada por estos registros?",
+            "eu": "Ane: Udalak plaza libreak ulertu nahi ditu. Zein erabaki dago hobekien babestuta erregistro hauetan?"
+          },
+          "opciones": {
+            "es": [
+              "Eliminar todas las actividades sin investigar",
+              "Afirmar que todas las plazas libres nunca se adjudicaron",
+              "Analizar más años y actividades antes de proponer cambios"
+            ],
+            "eu": [
+              "Jarduera guztiak kentzea ikertu gabe",
+              "Plaza libre guztiak inoiz esleitu ez zirela esatea",
+              "Urte eta jarduera gehiago aztertzea aldaketak proposatu aurretik"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": true,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "centros-g2-q28",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "centros-2013",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2013, ¿cuántas solicitudes de plaza aparecen?",
+            "eu": "Mikel: 2013eko fitxan, zenbat plaza-eskaerak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "89.041",
+              "94.724",
+              "102.302"
+            ],
+            "eu": [
+              "89.041",
+              "94.724",
+              "102.302"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q29",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "centros-2015",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2015, ¿cuál es la diferencia entre plazas ofertadas y pagadas?",
+            "eu": "Mikel: 2015ean, zein da eskainitako eta ordaindutako plazen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "10771",
+              "5130",
+              "5641"
+            ],
+            "eu": [
+              "10771",
+              "5130",
+              "5641"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q30",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "centros-2016",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas nunca solicitadas necesariamente",
+              "Personas que no recibieron plaza",
+              "Plazas ofertadas menos plazas pagadas"
+            ],
+            "eu": [
+              "Nahitaez inoiz eskatu ez diren plazak",
+              "Plazarik jaso ez duten pertsonak",
+              "Eskainitako plazak ken ordaindutako plazak"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q31",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "centros-2017",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2017, ¿cuántas personas solicitantes aparecen?",
+            "eu": "Ane: 2017eko fitxan, zenbat eskatzaileak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "27.882",
+              "29.662",
+              "32.035"
+            ],
+            "eu": [
+              "27.882",
+              "29.662",
+              "32.035"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q32",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "centros-2018",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En 2018, ¿cuál es la diferencia entre plazas ofertadas y pagadas?",
+            "eu": "Mikel: 2018ean, zein da eskainitako eta ordaindutako plazen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "11724",
+              "5833",
+              "5891"
+            ],
+            "eu": [
+              "11724",
+              "5833",
+              "5891"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q33",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "centros-2019",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "Cuántas plazas se ofertaron ese año",
+              "Cuántas plazas se pagaron ese año",
+              "La causa concreta de que queden plazas libres"
+            ],
+            "eu": [
+              "Urte horretan zenbat plaza eskaini ziren",
+              "Urte horretan zenbat plaza ordaindu ziren",
+              "Plaza libreak geratzearen arrazoi zehatza"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q34",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "centros-2023",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2023, ¿cuántas plazas ofertadas aparecen?",
+            "eu": "Mikel: 2023eko fitxan, zenbat eskainitako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "31.755",
+              "33.782",
+              "36.485"
+            ],
+            "eu": [
+              "31.755",
+              "33.782",
+              "36.485"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q35",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "centros-2025",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: En 2025, ¿cuál es la diferencia entre plazas ofertadas y pagadas?",
+            "eu": "Mikel: 2025ean, zein da eskainitako eta ordaindutako plazen arteko aldea?"
+          },
+          "opciones": {
+            "es": [
+              "15175",
+              "8495",
+              "6680"
+            ],
+            "eu": [
+              "15175",
+              "8495",
+              "6680"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g2-q36",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "centros-2005",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué comparación requiere distinguir personas y solicitudes?",
+            "eu": "Ane: Zein alderaketatan bereizi behar dira pertsonak eta eskaerak?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas ofertadas frente a pagadas",
+              "Plazas adjudicadas frente a pagadas",
+              "Solicitantes frente a solicitudes de plaza"
+            ],
+            "eu": [
+              "Eskainitako eta ordaindutako plazak",
+              "Esleitutako eta ordaindutako plazak",
+              "Eskatzaileak eta plaza-eskaerak"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "centros-g2-q27"
+      }
+    },
+    "3": {
+      "diagnostico": [
+        {
+          "id": "centros-g3-q01",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "centros-2009",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2009, ¿cuántas plazas pagadas aparecen?",
+            "eu": "Ane: 2009eko fitxan, zenbat ordaindutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "15.590",
+              "16.837",
+              "14.655"
+            ],
+            "eu": [
+              "15.590",
+              "16.837",
+              "14.655"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q02",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "centros-2011",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje de las plazas ofertadas en 2011 figura como pagado?",
+            "eu": "Mikel: Gutxi gorabehera, 2011ean eskainitako plazen zer ehuneko ageri da ordainduta?"
+          },
+          "opciones": {
+            "es": [
+              "85%",
+              "39%",
+              "61%"
+            ],
+            "eu": [
+              "85%",
+              "39%",
+              "61%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q03",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "centros-2013",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Personas que no recibieron plaza",
+              "Plazas ofertadas menos plazas pagadas",
+              "Plazas nunca solicitadas necesariamente"
+            ],
+            "eu": [
+              "Plazarik jaso ez duten pertsonak",
+              "Eskainitako plazak ken ordaindutako plazak",
+              "Nahitaez inoiz eskatu ez diren plazak"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q04",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "centros-2015",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2015, ¿cuántas plazas libres aparecen?",
+            "eu": "Mikel: 2015eko fitxan, zenbat plaza libreak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "10.771",
+              "11.633",
+              "10.125"
+            ],
+            "eu": [
+              "10.771",
+              "11.633",
+              "10.125"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q05",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "centros-2016",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje de las plazas ofertadas en 2016 figura como pagado?",
+            "eu": "Mikel: Gutxi gorabehera, 2016ean eskainitako plazen zer ehuneko ageri da ordainduta?"
+          },
+          "opciones": {
+            "es": [
+              "86%",
+              "36%",
+              "64%"
+            ],
+            "eu": [
+              "86%",
+              "36%",
+              "64%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q06",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "centros-2017",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "Cuántas plazas se pagaron ese año",
+              "La causa concreta de que queden plazas libres",
+              "Cuántas plazas se ofertaron ese año"
+            ],
+            "eu": [
+              "Urte horretan zenbat plaza ordaindu ziren",
+              "Plaza libreak geratzearen arrazoi zehatza",
+              "Urte horretan zenbat plaza eskaini ziren"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q07",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "centros-2018",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2018, ¿cuántas solicitudes de plaza aparecen?",
+            "eu": "Ane: 2018eko fitxan, zenbat plaza-eskaerak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "103.588",
+              "111.875",
+              "97.373"
+            ],
+            "eu": [
+              "103.588",
+              "111.875",
+              "97.373"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q08",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "centros-2019",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje de las plazas ofertadas en 2019 figura como pagado?",
+            "eu": "Mikel: Gutxi gorabehera, 2019ean eskainitako plazen zer ehuneko ageri da ordainduta?"
+          },
+          "opciones": {
+            "es": [
+              "86%",
+              "30%",
+              "70%"
+            ],
+            "eu": [
+              "86%",
+              "30%",
+              "70%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q09",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "centros-2023",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué comparación requiere distinguir personas y solicitudes?",
+            "eu": "Ane: Zein alderaketatan bereizi behar dira pertsonak eta eskaerak?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas adjudicadas frente a pagadas",
+              "Solicitantes frente a solicitudes de plaza",
+              "Plazas ofertadas frente a pagadas"
+            ],
+            "eu": [
+              "Esleitutako eta ordaindutako plazak",
+              "Eskatzaileak eta plaza-eskaerak",
+              "Eskainitako eta ordaindutako plazak"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "centros-g3-q10",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "centros-2025",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2025, ¿cuántas personas solicitantes aparecen?",
+            "eu": "Mikel: 2025eko fitxan, zenbat eskatzaileak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "29.689",
+              "32.064",
+              "27.908"
+            ],
+            "eu": [
+              "29.689",
+              "32.064",
+              "27.908"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q11",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "centros-2005",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje de las plazas ofertadas en 2005 figura como pagado?",
+            "eu": "Mikel: Gutxi gorabehera, 2005ean eskainitako plazen zer ehuneko ageri da ordainduta?"
+          },
+          "opciones": {
+            "es": [
+              "82%",
+              "42%",
+              "58%"
+            ],
+            "eu": [
+              "82%",
+              "42%",
+              "58%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q12",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "centros-2007",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Personas que no recibieron plaza",
+              "Plazas ofertadas menos plazas pagadas",
+              "Plazas nunca solicitadas necesariamente"
+            ],
+            "eu": [
+              "Plazarik jaso ez duten pertsonak",
+              "Eskainitako plazak ken ordaindutako plazak",
+              "Nahitaez inoiz eskatu ez diren plazak"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q13",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "centros-2009",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2009, ¿cuántas plazas ofertadas aparecen?",
+            "eu": "Ane: 2009eko fitxan, zenbat eskainitako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "25.725",
+              "27.783",
+              "24.181"
+            ],
+            "eu": [
+              "25.725",
+              "27.783",
+              "24.181"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q14",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "centros-2011",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje de las plazas ofertadas en 2011 figura como pagado?",
+            "eu": "Mikel: Gutxi gorabehera, 2011ean eskainitako plazen zer ehuneko ageri da ordainduta?"
+          },
+          "opciones": {
+            "es": [
+              "85%",
+              "39%",
+              "61%"
+            ],
+            "eu": [
+              "85%",
+              "39%",
+              "61%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q15",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "centros-2013",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "Cuántas plazas se pagaron ese año",
+              "La causa concreta de que queden plazas libres",
+              "Cuántas plazas se ofertaron ese año"
+            ],
+            "eu": [
+              "Urte horretan zenbat plaza ordaindu ziren",
+              "Plaza libreak geratzearen arrazoi zehatza",
+              "Urte horretan zenbat plaza eskaini ziren"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q16",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "centros-2015",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2015, ¿cuántas plazas adjudicadas aparecen?",
+            "eu": "Mikel: 2015eko fitxan, zenbat esleitutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "30.058",
+              "32.463",
+              "28.255"
+            ],
+            "eu": [
+              "30.058",
+              "32.463",
+              "28.255"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q17",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "centros-2016",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje de las plazas ofertadas en 2016 figura como pagado?",
+            "eu": "Mikel: Gutxi gorabehera, 2016ean eskainitako plazen zer ehuneko ageri da ordainduta?"
+          },
+          "opciones": {
+            "es": [
+              "86%",
+              "36%",
+              "64%"
+            ],
+            "eu": [
+              "86%",
+              "36%",
+              "64%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q18",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "centros-2017",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué comparación requiere distinguir personas y solicitudes?",
+            "eu": "Ane: Zein alderaketatan bereizi behar dira pertsonak eta eskaerak?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas adjudicadas frente a pagadas",
+              "Solicitantes frente a solicitudes de plaza",
+              "Plazas ofertadas frente a pagadas"
+            ],
+            "eu": [
+              "Esleitutako eta ordaindutako plazak",
+              "Eskatzaileak eta plaza-eskaerak",
+              "Eskainitako eta ordaindutako plazak"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q19",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "centros-2018",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2018, ¿cuántas plazas pagadas aparecen?",
+            "eu": "Ane: 2018eko fitxan, zenbat ordaindutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "25.881",
+              "27.951",
+              "24.328"
+            ],
+            "eu": [
+              "25.881",
+              "27.951",
+              "24.328"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q20",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "centros-2019",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje de las plazas ofertadas en 2019 figura como pagado?",
+            "eu": "Mikel: Gutxi gorabehera, 2019ean eskainitako plazen zer ehuneko ageri da ordainduta?"
+          },
+          "opciones": {
+            "es": [
+              "86%",
+              "30%",
+              "70%"
+            ],
+            "eu": [
+              "86%",
+              "30%",
+              "70%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q21",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "centros-2023",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Personas que no recibieron plaza",
+              "Plazas ofertadas menos plazas pagadas",
+              "Plazas nunca solicitadas necesariamente"
+            ],
+            "eu": [
+              "Plazarik jaso ez duten pertsonak",
+              "Eskainitako plazak ken ordaindutako plazak",
+              "Nahitaez inoiz eskatu ez diren plazak"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q22",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "centros-2025",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2025, ¿cuántas plazas libres aparecen?",
+            "eu": "Mikel: 2025eko fitxan, zenbat plaza libreak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "15.175",
+              "16.389",
+              "14.265"
+            ],
+            "eu": [
+              "15.175",
+              "16.389",
+              "14.265"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q23",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "centros-2005",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje de las plazas ofertadas en 2005 figura como pagado?",
+            "eu": "Mikel: Gutxi gorabehera, 2005ean eskainitako plazen zer ehuneko ageri da ordainduta?"
+          },
+          "opciones": {
+            "es": [
+              "82%",
+              "42%",
+              "58%"
+            ],
+            "eu": [
+              "82%",
+              "42%",
+              "58%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q24",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "centros-2007",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "Cuántas plazas se pagaron ese año",
+              "La causa concreta de que queden plazas libres",
+              "Cuántas plazas se ofertaron ese año"
+            ],
+            "eu": [
+              "Urte horretan zenbat plaza ordaindu ziren",
+              "Plaza libreak geratzearen arrazoi zehatza",
+              "Urte horretan zenbat plaza eskaini ziren"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q25",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "centros-2009",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2009, ¿cuántas solicitudes de plaza aparecen?",
+            "eu": "Ane: 2009eko fitxan, zenbat plaza-eskaerak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "85.996",
+              "92.876",
+              "80.836"
+            ],
+            "eu": [
+              "85.996",
+              "92.876",
+              "80.836"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q26",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "centros-2011",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje de las plazas ofertadas en 2011 figura como pagado?",
+            "eu": "Mikel: Gutxi gorabehera, 2011ean eskainitako plazen zer ehuneko ageri da ordainduta?"
+          },
+          "opciones": {
+            "es": [
+              "85%",
+              "39%",
+              "61%"
+            ],
+            "eu": [
+              "85%",
+              "39%",
+              "61%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q27",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "centros-2013",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: El ayuntamiento quiere comprender las plazas libres. ¿Qué decisión está mejor respaldada por estos registros?",
+            "eu": "Ane: Udalak plaza libreak ulertu nahi ditu. Zein erabaki dago hobekien babestuta erregistro hauetan?"
+          },
+          "opciones": {
+            "es": [
+              "Afirmar que todas las plazas libres nunca se adjudicaron",
+              "Analizar más años y actividades antes de proponer cambios",
+              "Eliminar todas las actividades sin investigar"
+            ],
+            "eu": [
+              "Plaza libre guztiak inoiz esleitu ez zirela esatea",
+              "Urte eta jarduera gehiago aztertzea aldaketak proposatu aurretik",
+              "Jarduera guztiak kentzea ikertu gabe"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": true,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "centros-g3-q28",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "centros-2015",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2015, ¿cuántas personas solicitantes aparecen?",
+            "eu": "Mikel: 2015eko fitxan, zenbat eskatzaileak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "28.701",
+              "30.997",
+              "26.979"
+            ],
+            "eu": [
+              "28.701",
+              "30.997",
+              "26.979"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q29",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "centros-2016",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje de las plazas ofertadas en 2016 figura como pagado?",
+            "eu": "Mikel: Gutxi gorabehera, 2016ean eskainitako plazen zer ehuneko ageri da ordainduta?"
+          },
+          "opciones": {
+            "es": [
+              "86%",
+              "36%",
+              "64%"
+            ],
+            "eu": [
+              "86%",
+              "36%",
+              "64%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q30",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "centros-2017",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Personas que no recibieron plaza",
+              "Plazas ofertadas menos plazas pagadas",
+              "Plazas nunca solicitadas necesariamente"
+            ],
+            "eu": [
+              "Plazarik jaso ez duten pertsonak",
+              "Eskainitako plazak ken ordaindutako plazak",
+              "Nahitaez inoiz eskatu ez diren plazak"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q31",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "centros-2018",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2018, ¿cuántas plazas ofertadas aparecen?",
+            "eu": "Ane: 2018eko fitxan, zenbat eskainitako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "37.605",
+              "40.613",
+              "35.349"
+            ],
+            "eu": [
+              "37.605",
+              "40.613",
+              "35.349"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q32",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "centros-2019",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje de las plazas ofertadas en 2019 figura como pagado?",
+            "eu": "Mikel: Gutxi gorabehera, 2019ean eskainitako plazen zer ehuneko ageri da ordainduta?"
+          },
+          "opciones": {
+            "es": [
+              "86%",
+              "30%",
+              "70%"
+            ],
+            "eu": [
+              "86%",
+              "30%",
+              "70%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q33",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "centros-2023",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "Cuántas plazas se pagaron ese año",
+              "La causa concreta de que queden plazas libres",
+              "Cuántas plazas se ofertaron ese año"
+            ],
+            "eu": [
+              "Urte horretan zenbat plaza ordaindu ziren",
+              "Plaza libreak geratzearen arrazoi zehatza",
+              "Urte horretan zenbat plaza eskaini ziren"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q34",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "centros-2025",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2025, ¿cuántas plazas adjudicadas aparecen?",
+            "eu": "Mikel: 2025eko fitxan, zenbat esleitutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "30.300",
+              "32.724",
+              "28.482"
+            ],
+            "eu": [
+              "30.300",
+              "32.724",
+              "28.482"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q35",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "centros-2005",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: Aproximadamente, ¿qué porcentaje de las plazas ofertadas en 2005 figura como pagado?",
+            "eu": "Mikel: Gutxi gorabehera, 2005ean eskainitako plazen zer ehuneko ageri da ordainduta?"
+          },
+          "opciones": {
+            "es": [
+              "82%",
+              "42%",
+              "58%"
+            ],
+            "eu": [
+              "82%",
+              "42%",
+              "58%"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g3-q36",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "centros-2007",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué comparación requiere distinguir personas y solicitudes?",
+            "eu": "Ane: Zein alderaketatan bereizi behar dira pertsonak eta eskaerak?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas adjudicadas frente a pagadas",
+              "Solicitantes frente a solicitudes de plaza",
+              "Plazas ofertadas frente a pagadas"
+            ],
+            "eu": [
+              "Esleitutako eta ordaindutako plazak",
+              "Eskatzaileak eta plaza-eskaerak",
+              "Eskainitako eta ordaindutako plazak"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "centros-g3-q27"
+      }
+    },
+    "4": {
+      "diagnostico": [
+        {
+          "id": "centros-g4-q01",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "centros-2011",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2011, ¿cuántas plazas libres aparecen?",
+            "eu": "Ane: 2011eko fitxan, zenbat plaza libreak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "12.995",
+              "11.310",
+              "12.032"
+            ],
+            "eu": [
+              "12.995",
+              "11.310",
+              "12.032"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q02",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "centros-2013",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Qué porcentaje aproximado de plazas ofertadas en 2013 quedó libre según la definición del registro?",
+            "eu": "Mikel: Erregistroaren definizioaren arabera, 2013ean eskainitako plazen zer ehuneko geratu zen libre, gutxi gorabehera?"
+          },
+          "opciones": {
+            "es": [
+              "16%",
+              "37%",
+              "63%"
+            ],
+            "eu": [
+              "16%",
+              "37%",
+              "63%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q03",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "centros-2015",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas ofertadas menos plazas pagadas",
+              "Plazas nunca solicitadas necesariamente",
+              "Personas que no recibieron plaza"
+            ],
+            "eu": [
+              "Eskainitako plazak ken ordaindutako plazak",
+              "Nahitaez inoiz eskatu ez diren plazak",
+              "Plazarik jaso ez duten pertsonak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q04",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "centros-2016",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2016, ¿cuántas solicitudes de plaza aparecen?",
+            "eu": "Mikel: 2016eko fitxan, zenbat plaza-eskaerak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "104.965",
+              "91.359",
+              "97.190"
+            ],
+            "eu": [
+              "104.965",
+              "91.359",
+              "97.190"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q05",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "centros-2017",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Qué porcentaje aproximado de plazas ofertadas en 2017 quedó libre según la definición del registro?",
+            "eu": "Mikel: Erregistroaren definizioaren arabera, 2017ean eskainitako plazen zer ehuneko geratu zen libre, gutxi gorabehera?"
+          },
+          "opciones": {
+            "es": [
+              "14%",
+              "30%",
+              "70%"
+            ],
+            "eu": [
+              "14%",
+              "30%",
+              "70%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q06",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "centros-2018",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "La causa concreta de que queden plazas libres",
+              "Cuántas plazas se ofertaron ese año",
+              "Cuántas plazas se pagaron ese año"
+            ],
+            "eu": [
+              "Plaza libreak geratzearen arrazoi zehatza",
+              "Urte horretan zenbat plaza eskaini ziren",
+              "Urte horretan zenbat plaza ordaindu ziren"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q07",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "centros-2019",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2019, ¿cuántas personas solicitantes aparecen?",
+            "eu": "Ane: 2019eko fitxan, zenbat eskatzaileak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "33.004",
+              "28.725",
+              "30.559"
+            ],
+            "eu": [
+              "33.004",
+              "28.725",
+              "30.559"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q08",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "centros-2023",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Qué porcentaje aproximado de plazas ofertadas en 2023 quedó libre según la definición del registro?",
+            "eu": "Mikel: Erregistroaren definizioaren arabera, 2023ean eskainitako plazen zer ehuneko geratu zen libre, gutxi gorabehera?"
+          },
+          "opciones": {
+            "es": [
+              "13%",
+              "34%",
+              "66%"
+            ],
+            "eu": [
+              "13%",
+              "34%",
+              "66%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q09",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "centros-2025",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué comparación requiere distinguir personas y solicitudes?",
+            "eu": "Ane: Zein alderaketatan bereizi behar dira pertsonak eta eskaerak?"
+          },
+          "opciones": {
+            "es": [
+              "Solicitantes frente a solicitudes de plaza",
+              "Plazas ofertadas frente a pagadas",
+              "Plazas adjudicadas frente a pagadas"
+            ],
+            "eu": [
+              "Eskatzaileak eta plaza-eskaerak",
+              "Eskainitako eta ordaindutako plazak",
+              "Esleitutako eta ordaindutako plazak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "centros-g4-q10",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "centros-2005",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2005, ¿cuántas plazas ofertadas aparecen?",
+            "eu": "Mikel: 2005eko fitxan, zenbat eskainitako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "26.799",
+              "23.325",
+              "24.814"
+            ],
+            "eu": [
+              "26.799",
+              "23.325",
+              "24.814"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q11",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "centros-2007",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Qué porcentaje aproximado de plazas ofertadas en 2007 quedó libre según la definición del registro?",
+            "eu": "Mikel: Erregistroaren definizioaren arabera, 2007ean eskainitako plazen zer ehuneko geratu zen libre, gutxi gorabehera?"
+          },
+          "opciones": {
+            "es": [
+              "15%",
+              "41%",
+              "59%"
+            ],
+            "eu": [
+              "15%",
+              "41%",
+              "59%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q12",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "centros-2009",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas ofertadas menos plazas pagadas",
+              "Plazas nunca solicitadas necesariamente",
+              "Personas que no recibieron plaza"
+            ],
+            "eu": [
+              "Eskainitako plazak ken ordaindutako plazak",
+              "Nahitaez inoiz eskatu ez diren plazak",
+              "Plazarik jaso ez duten pertsonak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q13",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "centros-2011",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2011, ¿cuántas plazas adjudicadas aparecen?",
+            "eu": "Ane: 2011eko fitxan, zenbat esleitutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "28.139",
+              "24.492",
+              "26.055"
+            ],
+            "eu": [
+              "28.139",
+              "24.492",
+              "26.055"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q14",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "centros-2013",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Qué porcentaje aproximado de plazas ofertadas en 2013 quedó libre según la definición del registro?",
+            "eu": "Mikel: Erregistroaren definizioaren arabera, 2013ean eskainitako plazen zer ehuneko geratu zen libre, gutxi gorabehera?"
+          },
+          "opciones": {
+            "es": [
+              "16%",
+              "37%",
+              "63%"
+            ],
+            "eu": [
+              "16%",
+              "37%",
+              "63%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q15",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "centros-2015",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "La causa concreta de que queden plazas libres",
+              "Cuántas plazas se ofertaron ese año",
+              "Cuántas plazas se pagaron ese año"
+            ],
+            "eu": [
+              "Plaza libreak geratzearen arrazoi zehatza",
+              "Urte horretan zenbat plaza eskaini ziren",
+              "Urte horretan zenbat plaza ordaindu ziren"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q16",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "centros-2016",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2016, ¿cuántas plazas pagadas aparecen?",
+            "eu": "Mikel: 2016eko fitxan, zenbat ordaindutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "24.157",
+              "21.026",
+              "22.368"
+            ],
+            "eu": [
+              "24.157",
+              "21.026",
+              "22.368"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q17",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "centros-2017",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Qué porcentaje aproximado de plazas ofertadas en 2017 quedó libre según la definición del registro?",
+            "eu": "Mikel: Erregistroaren definizioaren arabera, 2017ean eskainitako plazen zer ehuneko geratu zen libre, gutxi gorabehera?"
+          },
+          "opciones": {
+            "es": [
+              "14%",
+              "30%",
+              "70%"
+            ],
+            "eu": [
+              "14%",
+              "30%",
+              "70%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q18",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "centros-2018",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué comparación requiere distinguir personas y solicitudes?",
+            "eu": "Ane: Zein alderaketatan bereizi behar dira pertsonak eta eskaerak?"
+          },
+          "opciones": {
+            "es": [
+              "Solicitantes frente a solicitudes de plaza",
+              "Plazas ofertadas frente a pagadas",
+              "Plazas adjudicadas frente a pagadas"
+            ],
+            "eu": [
+              "Eskatzaileak eta plaza-eskaerak",
+              "Eskainitako eta ordaindutako plazak",
+              "Esleitutako eta ordaindutako plazak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q19",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "centros-2019",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2019, ¿cuántas plazas libres aparecen?",
+            "eu": "Ane: 2019eko fitxan, zenbat plaza libreak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "12.307",
+              "10.711",
+              "11.395"
+            ],
+            "eu": [
+              "12.307",
+              "10.711",
+              "11.395"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q20",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "centros-2023",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Qué porcentaje aproximado de plazas ofertadas en 2023 quedó libre según la definición del registro?",
+            "eu": "Mikel: Erregistroaren definizioaren arabera, 2023ean eskainitako plazen zer ehuneko geratu zen libre, gutxi gorabehera?"
+          },
+          "opciones": {
+            "es": [
+              "13%",
+              "34%",
+              "66%"
+            ],
+            "eu": [
+              "13%",
+              "34%",
+              "66%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q21",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "centros-2025",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas ofertadas menos plazas pagadas",
+              "Plazas nunca solicitadas necesariamente",
+              "Personas que no recibieron plaza"
+            ],
+            "eu": [
+              "Eskainitako plazak ken ordaindutako plazak",
+              "Nahitaez inoiz eskatu ez diren plazak",
+              "Plazarik jaso ez duten pertsonak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q22",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "centros-2005",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2005, ¿cuántas solicitudes de plaza aparecen?",
+            "eu": "Mikel: 2005eko fitxan, zenbat plaza-eskaerak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "95.231",
+              "82.886",
+              "88.177"
+            ],
+            "eu": [
+              "95.231",
+              "82.886",
+              "88.177"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q23",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "centros-2007",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Qué porcentaje aproximado de plazas ofertadas en 2007 quedó libre según la definición del registro?",
+            "eu": "Mikel: Erregistroaren definizioaren arabera, 2007ean eskainitako plazen zer ehuneko geratu zen libre, gutxi gorabehera?"
+          },
+          "opciones": {
+            "es": [
+              "15%",
+              "41%",
+              "59%"
+            ],
+            "eu": [
+              "15%",
+              "41%",
+              "59%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q24",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "centros-2009",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "La causa concreta de que queden plazas libres",
+              "Cuántas plazas se ofertaron ese año",
+              "Cuántas plazas se pagaron ese año"
+            ],
+            "eu": [
+              "Plaza libreak geratzearen arrazoi zehatza",
+              "Urte horretan zenbat plaza eskaini ziren",
+              "Urte horretan zenbat plaza ordaindu ziren"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q25",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "centros-2011",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2011, ¿cuántas personas solicitantes aparecen?",
+            "eu": "Ane: 2011eko fitxan, zenbat eskatzaileak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "29.957",
+              "26.074",
+              "27.738"
+            ],
+            "eu": [
+              "29.957",
+              "26.074",
+              "27.738"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q26",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "centros-2013",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Qué porcentaje aproximado de plazas ofertadas en 2013 quedó libre según la definición del registro?",
+            "eu": "Mikel: Erregistroaren definizioaren arabera, 2013ean eskainitako plazen zer ehuneko geratu zen libre, gutxi gorabehera?"
+          },
+          "opciones": {
+            "es": [
+              "16%",
+              "37%",
+              "63%"
+            ],
+            "eu": [
+              "16%",
+              "37%",
+              "63%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q27",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "centros-2015",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: El ayuntamiento quiere comprender las plazas libres. ¿Qué decisión está mejor respaldada por estos registros?",
+            "eu": "Ane: Udalak plaza libreak ulertu nahi ditu. Zein erabaki dago hobekien babestuta erregistro hauetan?"
+          },
+          "opciones": {
+            "es": [
+              "Analizar más años y actividades antes de proponer cambios",
+              "Eliminar todas las actividades sin investigar",
+              "Afirmar que todas las plazas libres nunca se adjudicaron"
+            ],
+            "eu": [
+              "Urte eta jarduera gehiago aztertzea aldaketak proposatu aurretik",
+              "Jarduera guztiak kentzea ikertu gabe",
+              "Plaza libre guztiak inoiz esleitu ez zirela esatea"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": true,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "centros-g4-q28",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "centros-2016",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2016, ¿cuántas plazas ofertadas aparecen?",
+            "eu": "Mikel: 2016eko fitxan, zenbat eskainitako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "37.498",
+              "32.637",
+              "34.720"
+            ],
+            "eu": [
+              "37.498",
+              "32.637",
+              "34.720"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q29",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "centros-2017",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Qué porcentaje aproximado de plazas ofertadas en 2017 quedó libre según la definición del registro?",
+            "eu": "Mikel: Erregistroaren definizioaren arabera, 2017ean eskainitako plazen zer ehuneko geratu zen libre, gutxi gorabehera?"
+          },
+          "opciones": {
+            "es": [
+              "14%",
+              "30%",
+              "70%"
+            ],
+            "eu": [
+              "14%",
+              "30%",
+              "70%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q30",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "centros-2018",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué significa «plazas libres» en esta serie?",
+            "eu": "Ane: Zer esan nahi du «plaza libreak» adierazleak serie honetan?"
+          },
+          "opciones": {
+            "es": [
+              "Plazas ofertadas menos plazas pagadas",
+              "Plazas nunca solicitadas necesariamente",
+              "Personas que no recibieron plaza"
+            ],
+            "eu": [
+              "Eskainitako plazak ken ordaindutako plazak",
+              "Nahitaez inoiz eskatu ez diren plazak",
+              "Plazarik jaso ez duten pertsonak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q31",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "centros-2019",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: En la ficha de 2019, ¿cuántas plazas adjudicadas aparecen?",
+            "eu": "Ane: 2019eko fitxan, zenbat esleitutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "35.231",
+              "30.664",
+              "32.621"
+            ],
+            "eu": [
+              "35.231",
+              "30.664",
+              "32.621"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q32",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "centros-2023",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: ¿Qué porcentaje aproximado de plazas ofertadas en 2023 quedó libre según la definición del registro?",
+            "eu": "Mikel: Erregistroaren definizioaren arabera, 2023ean eskainitako plazen zer ehuneko geratu zen libre, gutxi gorabehera?"
+          },
+          "opciones": {
+            "es": [
+              "13%",
+              "34%",
+              "66%"
+            ],
+            "eu": [
+              "13%",
+              "34%",
+              "66%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q33",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "centros-2025",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane: ¿Qué conclusión NO se puede extraer solo de estos datos anuales?",
+            "eu": "Ane: Zein ondorio EZIN da atera urteko datu hauetatik soilik?"
+          },
+          "opciones": {
+            "es": [
+              "La causa concreta de que queden plazas libres",
+              "Cuántas plazas se ofertaron ese año",
+              "Cuántas plazas se pagaron ese año"
+            ],
+            "eu": [
+              "Plaza libreak geratzearen arrazoi zehatza",
+              "Urte horretan zenbat plaza eskaini ziren",
+              "Urte horretan zenbat plaza ordaindu ziren"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q34",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "centros-2005",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel: En la ficha de 2005, ¿cuántas plazas pagadas aparecen?",
+            "eu": "Mikel: 2005eko fitxan, zenbat ordaindutako plazak ageri dira?"
+          },
+          "opciones": {
+            "es": [
+              "15.420",
+              "13.421",
+              "14.278"
+            ],
+            "eu": [
+              "15.420",
+              "13.421",
+              "14.278"
+            ]
+          },
+          "respuesta": 2,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q35",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "centros-2007",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel: ¿Qué porcentaje aproximado de plazas ofertadas en 2007 quedó libre según la definición del registro?",
+            "eu": "Mikel: Erregistroaren definizioaren arabera, 2007ean eskainitako plazen zer ehuneko geratu zen libre, gutxi gorabehera?"
+          },
+          "opciones": {
+            "es": [
+              "15%",
+              "41%",
+              "59%"
+            ],
+            "eu": [
+              "15%",
+              "41%",
+              "59%"
+            ]
+          },
+          "respuesta": 1,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        },
+        {
+          "id": "centros-g4-q36",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "centros-2009",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Ane: ¿Qué comparación requiere distinguir personas y solicitudes?",
+            "eu": "Ane: Zein alderaketatan bereizi behar dira pertsonak eta eskaerak?"
+          },
+          "opciones": {
+            "es": [
+              "Solicitantes frente a solicitudes de plaza",
+              "Plazas ofertadas frente a pagadas",
+              "Plazas adjudicadas frente a pagadas"
+            ],
+            "eu": [
+              "Eskatzaileak eta plaza-eskaerak",
+              "Eskainitako eta ordaindutako plazak",
+              "Esleitutako eta ordaindutako plazak"
+            ]
+          },
+          "respuesta": 0,
+          "decision_ciudadana": false,
+          "retroalimentacion": {
+            "es": "Consulta los campos y sus definiciones en la tarjeta de datos. No confundas solicitudes con personas ni plazas libres con plazas nunca adjudicadas.",
+            "eu": "Begiratu datu-txarteleko eremuak eta definizioak. Ez nahastu eskaerak eta pertsonak, ezta plaza libreak eta inoiz esleitu gabeko plazak ere."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "centros-g4-q27"
+      }
+    }
+  }
+}

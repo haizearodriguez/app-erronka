@@ -7,12 +7,12 @@ export class ProgressService {
   constructor(private data: AdventureService) {
     try {
       const raw = JSON.parse(
-        localStorage.getItem("erronka-progress-v1") || "{}",
+        localStorage.getItem("erronka-progress-v2") || "{}",
       );
       const valid: Record<string, Save> = {};
       for (const [key, v] of Object.entries(raw || {})) {
         const s = v as Save;
-        const qs = this.data.questions(s?.id, s?.grade);
+        const qs = Array.isArray(s?.ids) ? this.data.byIds(s.id, s.grade, s.ids) : [];
         if (
           key === s?.id + "-" + s?.grade &&
           qs.length === 12 &&
@@ -31,12 +31,13 @@ export class ProgressService {
   get(id: string, g: number) {
     return this.saved()[id + "-" + g];
   }
-  save(id: string, g: number, answers: number[]) {
+  save(id: string, g: number, ids: string[], answers: number[]) {
     this.saved.update((x) => ({
       ...x,
       [id + "-" + g]: {
         id,
         grade: g,
+        ids: [...ids],
         answers: [...answers],
         updated: new Date().toISOString(),
       },
@@ -55,15 +56,16 @@ export class ProgressService {
     return Object.values(this.saved());
   }
   score(s: Save, a: number, b: number) {
+    const qs = this.data.byIds(s.id, s.grade, s.ids);
     return s.answers
       .slice(a, b)
       .filter(
-        (v, i) => v === this.data.questions(s.id, s.grade)[a + i].respuesta,
+        (v, i) => v === qs[a + i].respuesta,
       ).length;
   }
   private persist() {
     try {
-      localStorage.setItem("erronka-progress-v1", JSON.stringify(this.saved()));
+      localStorage.setItem("erronka-progress-v2", JSON.stringify(this.saved()));
     } catch {}
   }
 }

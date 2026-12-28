@@ -1,0 +1,4589 @@
+{
+  "schema": "erronka.question-bank.v1",
+  "estado": "BORRADOR_REVISAR_DIDACTICA_EUSKERA",
+  "aventura": "aire",
+  "titulo": {
+    "es": "El aire bajo la lupa",
+    "eu": "Airea lupapean"
+  },
+  "estacion": "AV_GASTEIZ",
+  "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
+  "advertencias": [
+    "No inferir causas de una serie temporal corta",
+    "No calcular ICA global con PM10 y NOx",
+    "No convertir valores ausentes en cero",
+    "Las preguntas de decisión ciudadana deben aparecer una vez por partida"
+  ],
+  "casos": {
+    "aire-2026-c01": {
+      "estacion": "AV_GASTEIZ",
+      "periodo": [
+        "2026-01-10",
+        "2026-01-11",
+        "2026-01-12"
+      ],
+      "mediciones": [
+        {
+          "fecha": "2026-01-10",
+          "pm10": 7.0,
+          "nox": 14.0
+        },
+        {
+          "fecha": "2026-01-11",
+          "pm10": 8.0,
+          "nox": 27.0
+        },
+        {
+          "fecha": "2026-01-12",
+          "pm10": 8.0,
+          "nox": 29.0
+        }
+      ],
+      "unidad": "µg/m³",
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
+      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+    },
+    "aire-2026-c02": {
+      "estacion": "AV_GASTEIZ",
+      "periodo": [
+        "2026-02-20",
+        "2026-02-21",
+        "2026-02-22"
+      ],
+      "mediciones": [
+        {
+          "fecha": "2026-02-20",
+          "pm10": 14.0,
+          "nox": 25.0
+        },
+        {
+          "fecha": "2026-02-21",
+          "pm10": 19.0,
+          "nox": 65.0
+        },
+        {
+          "fecha": "2026-02-22",
+          "pm10": 17.0,
+          "nox": 57.0
+        }
+      ],
+      "unidad": "µg/m³",
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
+      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+    },
+    "aire-2026-c03": {
+      "estacion": "AV_GASTEIZ",
+      "periodo": [
+        "2026-03-03",
+        "2026-03-04",
+        "2026-03-05"
+      ],
+      "mediciones": [
+        {
+          "fecha": "2026-03-03",
+          "pm10": 25.0,
+          "nox": 27.0
+        },
+        {
+          "fecha": "2026-03-04",
+          "pm10": 34.0,
+          "nox": 32.0
+        },
+        {
+          "fecha": "2026-03-05",
+          "pm10": 48.0,
+          "nox": 30.0
+        }
+      ],
+      "unidad": "µg/m³",
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
+      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+    },
+    "aire-2026-c04": {
+      "estacion": "AV_GASTEIZ",
+      "periodo": [
+        "2026-04-08",
+        "2026-04-09",
+        "2026-04-10"
+      ],
+      "mediciones": [
+        {
+          "fecha": "2026-04-08",
+          "pm10": 31.0,
+          "nox": 21.0
+        },
+        {
+          "fecha": "2026-04-09",
+          "pm10": 39.0,
+          "nox": 34.0
+        },
+        {
+          "fecha": "2026-04-10",
+          "pm10": 36.0,
+          "nox": 35.0
+        }
+      ],
+      "unidad": "µg/m³",
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
+      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+    },
+    "aire-2026-c05": {
+      "estacion": "AV_GASTEIZ",
+      "periodo": [
+        "2026-05-21",
+        "2026-05-22",
+        "2026-05-23"
+      ],
+      "mediciones": [
+        {
+          "fecha": "2026-05-21",
+          "pm10": 25.0,
+          "nox": 26.0
+        },
+        {
+          "fecha": "2026-05-22",
+          "pm10": 27.0,
+          "nox": 29.0
+        },
+        {
+          "fecha": "2026-05-23",
+          "pm10": 31.0,
+          "nox": 12.0
+        }
+      ],
+      "unidad": "µg/m³",
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
+      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+    },
+    "aire-2026-c06": {
+      "estacion": "AV_GASTEIZ",
+      "periodo": [
+        "2026-06-21",
+        "2026-06-22",
+        "2026-06-23"
+      ],
+      "mediciones": [
+        {
+          "fecha": "2026-06-21",
+          "pm10": 29.0,
+          "nox": 13.0
+        },
+        {
+          "fecha": "2026-06-22",
+          "pm10": 45.0,
+          "nox": 19.0
+        },
+        {
+          "fecha": "2026-06-23",
+          "pm10": 56.0,
+          "nox": 29.0
+        }
+      ],
+      "unidad": "µg/m³",
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
+      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+    },
+    "aire-2026-c07": {
+      "estacion": "AV_GASTEIZ",
+      "periodo": [
+        "2026-07-06",
+        "2026-07-07",
+        "2026-07-08"
+      ],
+      "mediciones": [
+        {
+          "fecha": "2026-07-06",
+          "pm10": 22.0,
+          "nox": 29.0
+        },
+        {
+          "fecha": "2026-07-07",
+          "pm10": 34.0,
+          "nox": 31.0
+        },
+        {
+          "fecha": "2026-07-08",
+          "pm10": 43.0,
+          "nox": 17.0
+        }
+      ],
+      "unidad": "µg/m³",
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
+      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+    },
+    "aire-2026-c08": {
+      "estacion": "AV_GASTEIZ",
+      "periodo": [
+        "2026-08-10",
+        "2026-08-11",
+        "2026-08-12"
+      ],
+      "mediciones": [
+        {
+          "fecha": "2026-08-10",
+          "pm10": 19.0,
+          "nox": 9.0
+        },
+        {
+          "fecha": "2026-08-11",
+          "pm10": 21.0,
+          "nox": 9.0
+        },
+        {
+          "fecha": "2026-08-12",
+          "pm10": 25.0,
+          "nox": 9.0
+        }
+      ],
+      "unidad": "µg/m³",
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
+      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+    },
+    "aire-2026-c09": {
+      "estacion": "AV_GASTEIZ",
+      "periodo": [
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24"
+      ],
+      "mediciones": [
+        {
+          "fecha": "2026-09-22",
+          "pm10": 17.0,
+          "nox": 35.0
+        },
+        {
+          "fecha": "2026-09-23",
+          "pm10": 19.0,
+          "nox": 41.0
+        },
+        {
+          "fecha": "2026-09-24",
+          "pm10": 21.0,
+          "nox": 44.0
+        }
+      ],
+      "unidad": "µg/m³",
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
+      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+    },
+    "aire-2026-c10": {
+      "estacion": "AV_GASTEIZ",
+      "periodo": [
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16"
+      ],
+      "mediciones": [
+        {
+          "fecha": "2026-10-14",
+          "pm10": 15.0,
+          "nox": 44.0
+        },
+        {
+          "fecha": "2026-10-15",
+          "pm10": 20.0,
+          "nox": 57.0
+        },
+        {
+          "fecha": "2026-10-16",
+          "pm10": 14.0,
+          "nox": 22.0
+        }
+      ],
+      "unidad": "µg/m³",
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
+      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+    },
+    "aire-2026-c11": {
+      "estacion": "AV_GASTEIZ",
+      "periodo": [
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07"
+      ],
+      "mediciones": [
+        {
+          "fecha": "2026-11-05",
+          "pm10": 20.0,
+          "nox": 71.0
+        },
+        {
+          "fecha": "2026-11-06",
+          "pm10": 27.0,
+          "nox": 104.0
+        },
+        {
+          "fecha": "2026-11-07",
+          "pm10": 22.0,
+          "nox": 72.0
+        }
+      ],
+      "unidad": "µg/m³",
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
+      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+    },
+    "aire-2026-c12": {
+      "estacion": "AV_GASTEIZ",
+      "periodo": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "mediciones": [
+        {
+          "fecha": "2026-12-01",
+          "pm10": 15.0,
+          "nox": 75.0
+        },
+        {
+          "fecha": "2026-12-02",
+          "pm10": 17.0,
+          "nox": 48.0
+        },
+        {
+          "fecha": "2026-12-03",
+          "pm10": 18.0,
+          "nox": 65.0
+        }
+      ],
+      "unidad": "µg/m³",
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
+      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+    }
+  },
+  "cursos": {
+    "1": {
+      "diagnostico": [
+        {
+          "id": "aire-g1-c01-l",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-01-11?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-01-11 datari?"
+          },
+          "opciones": {
+            "es": [
+              "15 µg/m³",
+              "3 µg/m³",
+              "8 µg/m³"
+            ],
+            "eu": [
+              "15 µg/m³",
+              "3 µg/m³",
+              "8 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 8 µg/m³ el 2026-01-11.",
+            "eu": "Fitxak 8 µg/m³ adierazten du 2026-01-11 egunean."
+          }
+        },
+        {
+          "id": "aire-g1-c01-m",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la diferencia absoluta entre 2026-01-10 y 2026-01-12 de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren bi daten arteko alde absolutua kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "6 µg/m³",
+              "1 µg/m³",
+              "11 µg/m³"
+            ],
+            "eu": [
+              "6 µg/m³",
+              "1 µg/m³",
+              "11 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 7, 8, 8 µg/m³. El resultado es 1 µg/m³.",
+            "eu": "7, 8, 8 µg/m³ balioak erabilita, emaitza 1 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g1-c01-c",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Describen estos días en esta estación, no toda la ciudad",
+              "Prueban la causa exacta del cambio",
+              "Demuestran el mismo patrón durante todo el año"
+            ],
+            "eu": [
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa",
+              "Aldaketaren kausa zehatza frogatzen dute",
+              "Urte osoan eredu bera dagoela frogatzen dute"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g1-c02-l",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-02-22?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-02-22 datari?"
+          },
+          "opciones": {
+            "es": [
+              "65 µg/m³",
+              "57 µg/m³",
+              "25 µg/m³"
+            ],
+            "eu": [
+              "65 µg/m³",
+              "57 µg/m³",
+              "25 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 57 µg/m³ el 2026-02-22.",
+            "eu": "Fitxak 57 µg/m³ adierazten du 2026-02-22 egunean."
+          }
+        },
+        {
+          "id": "aire-g1-c02-m",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la diferencia absoluta entre 2026-02-20 y 2026-02-22 de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren bi daten arteko alde absolutua kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "32 µg/m³",
+              "42 µg/m³",
+              "37 µg/m³"
+            ],
+            "eu": [
+              "32 µg/m³",
+              "42 µg/m³",
+              "37 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 25, 65, 57 µg/m³. El resultado es 32 µg/m³.",
+            "eu": "25, 65, 57 µg/m³ balioak erabilita, emaitza 32 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g1-c02-c",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "Solo el color del gráfico",
+              "La opinión de una persona sin fecha",
+              "Meteorología y otras mediciones comparables"
+            ],
+            "eu": [
+              "Grafikoaren kolorea bakarrik",
+              "Datarik gabeko pertsona baten iritzia",
+              "Meteorologia eta beste neurketa alderagarri batzuk"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g1-c03-l",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-03-03?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-03-03 datari?"
+          },
+          "opciones": {
+            "es": [
+              "25 µg/m³",
+              "34 µg/m³",
+              "48 µg/m³"
+            ],
+            "eu": [
+              "25 µg/m³",
+              "34 µg/m³",
+              "48 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 25 µg/m³ el 2026-03-03.",
+            "eu": "Fitxak 25 µg/m³ adierazten du 2026-03-03 egunean."
+          }
+        },
+        {
+          "id": "aire-g1-c03-m",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la diferencia absoluta entre 2026-03-03 y 2026-03-05 de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren bi daten arteko alde absolutua kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "33 µg/m³",
+              "28 µg/m³",
+              "23 µg/m³"
+            ],
+            "eu": [
+              "33 µg/m³",
+              "28 µg/m³",
+              "23 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 25, 34, 48 µg/m³. El resultado es 23 µg/m³.",
+            "eu": "25, 34, 48 µg/m³ balioak erabilita, emaitza 23 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g1-c03-c",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel propone extrapolar estas tres fechas a todo Vitoria-Gasteiz. ¿Qué debemos comprobar antes?",
+            "eu": "Mikelek hiru data hauek Gasteiz osora orokortu nahi ditu. Zer egiaztatu behar dugu lehenago?"
+          },
+          "opciones": {
+            "es": [
+              "Que las tres fechas basten sin más comprobaciones",
+              "La representatividad de la estación y más fechas",
+              "Que el gráfico tenga colores llamativos"
+            ],
+            "eu": [
+              "Hiru datak nahikoak direla egiaztapenik gabe",
+              "Estazioaren adierazgarritasuna eta data gehiago",
+              "Grafikoak kolore deigarriak izatea"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "aire-g1-c04-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-04-09?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-04-09 datari?"
+          },
+          "opciones": {
+            "es": [
+              "35 µg/m³",
+              "21 µg/m³",
+              "34 µg/m³"
+            ],
+            "eu": [
+              "35 µg/m³",
+              "21 µg/m³",
+              "34 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 34 µg/m³ el 2026-04-09.",
+            "eu": "Fitxak 34 µg/m³ adierazten du 2026-04-09 egunean."
+          }
+        },
+        {
+          "id": "aire-g1-c04-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la diferencia absoluta entre 2026-04-08 y 2026-04-10 de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren bi daten arteko alde absolutua kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "19 µg/m³",
+              "14 µg/m³",
+              "24 µg/m³"
+            ],
+            "eu": [
+              "19 µg/m³",
+              "14 µg/m³",
+              "24 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 21, 34, 35 µg/m³. El resultado es 14 µg/m³.",
+            "eu": "21, 34, 35 µg/m³ balioak erabilita, emaitza 14 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g1-c04-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Describen estos días en esta estación, no toda la ciudad",
+              "Prueban la causa exacta del cambio",
+              "Demuestran el mismo patrón durante todo el año"
+            ],
+            "eu": [
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa",
+              "Aldaketaren kausa zehatza frogatzen dute",
+              "Urte osoan eredu bera dagoela frogatzen dute"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g1-c05-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-05-23?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-05-23 datari?"
+          },
+          "opciones": {
+            "es": [
+              "27 µg/m³",
+              "31 µg/m³",
+              "25 µg/m³"
+            ],
+            "eu": [
+              "27 µg/m³",
+              "31 µg/m³",
+              "25 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 31 µg/m³ el 2026-05-23.",
+            "eu": "Fitxak 31 µg/m³ adierazten du 2026-05-23 egunean."
+          }
+        },
+        {
+          "id": "aire-g1-c05-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la diferencia absoluta entre 2026-05-21 y 2026-05-23 de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren bi daten arteko alde absolutua kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "6 µg/m³",
+              "16 µg/m³",
+              "11 µg/m³"
+            ],
+            "eu": [
+              "6 µg/m³",
+              "16 µg/m³",
+              "11 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 25, 27, 31 µg/m³. El resultado es 6 µg/m³.",
+            "eu": "25, 27, 31 µg/m³ balioak erabilita, emaitza 6 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g1-c05-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "Solo el color del gráfico",
+              "La opinión de una persona sin fecha",
+              "Meteorología y otras mediciones comparables"
+            ],
+            "eu": [
+              "Grafikoaren kolorea bakarrik",
+              "Datarik gabeko pertsona baten iritzia",
+              "Meteorologia eta beste neurketa alderagarri batzuk"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g1-c06-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-06-21?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-06-21 datari?"
+          },
+          "opciones": {
+            "es": [
+              "13 µg/m³",
+              "19 µg/m³",
+              "29 µg/m³"
+            ],
+            "eu": [
+              "13 µg/m³",
+              "19 µg/m³",
+              "29 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 13 µg/m³ el 2026-06-21.",
+            "eu": "Fitxak 13 µg/m³ adierazten du 2026-06-21 egunean."
+          }
+        },
+        {
+          "id": "aire-g1-c06-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la diferencia absoluta entre 2026-06-21 y 2026-06-23 de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren bi daten arteko alde absolutua kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "26 µg/m³",
+              "21 µg/m³",
+              "16 µg/m³"
+            ],
+            "eu": [
+              "26 µg/m³",
+              "21 µg/m³",
+              "16 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 13, 19, 29 µg/m³. El resultado es 16 µg/m³.",
+            "eu": "13, 19, 29 µg/m³ balioak erabilita, emaitza 16 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g1-c06-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel propone extrapolar estas tres fechas a todo Vitoria-Gasteiz. ¿Qué debemos comprobar antes?",
+            "eu": "Mikelek hiru data hauek Gasteiz osora orokortu nahi ditu. Zer egiaztatu behar dugu lehenago?"
+          },
+          "opciones": {
+            "es": [
+              "Que las tres fechas basten sin más comprobaciones",
+              "La representatividad de la estación y más fechas",
+              "Que el gráfico tenga colores llamativos"
+            ],
+            "eu": [
+              "Hiru datak nahikoak direla egiaztapenik gabe",
+              "Estazioaren adierazgarritasuna eta data gehiago",
+              "Grafikoak kolore deigarriak izatea"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g1-c07-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-07-07?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-07-07 datari?"
+          },
+          "opciones": {
+            "es": [
+              "43 µg/m³",
+              "22 µg/m³",
+              "34 µg/m³"
+            ],
+            "eu": [
+              "43 µg/m³",
+              "22 µg/m³",
+              "34 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 34 µg/m³ el 2026-07-07.",
+            "eu": "Fitxak 34 µg/m³ adierazten du 2026-07-07 egunean."
+          }
+        },
+        {
+          "id": "aire-g1-c07-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la diferencia absoluta entre 2026-07-06 y 2026-07-08 de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren bi daten arteko alde absolutua kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "26 µg/m³",
+              "21 µg/m³",
+              "31 µg/m³"
+            ],
+            "eu": [
+              "26 µg/m³",
+              "21 µg/m³",
+              "31 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 22, 34, 43 µg/m³. El resultado es 21 µg/m³.",
+            "eu": "22, 34, 43 µg/m³ balioak erabilita, emaitza 21 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g1-c07-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Describen estos días en esta estación, no toda la ciudad",
+              "Prueban la causa exacta del cambio",
+              "Demuestran el mismo patrón durante todo el año"
+            ],
+            "eu": [
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa",
+              "Aldaketaren kausa zehatza frogatzen dute",
+              "Urte osoan eredu bera dagoela frogatzen dute"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g1-c08-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-08-12?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-08-12 datari?"
+          },
+          "opciones": {
+            "es": [
+              "4 µg/m³",
+              "9 µg/m³",
+              "16 µg/m³"
+            ],
+            "eu": [
+              "4 µg/m³",
+              "9 µg/m³",
+              "16 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 9 µg/m³ el 2026-08-12.",
+            "eu": "Fitxak 9 µg/m³ adierazten du 2026-08-12 egunean."
+          }
+        },
+        {
+          "id": "aire-g1-c08-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la diferencia absoluta entre 2026-08-10 y 2026-08-12 de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren bi daten arteko alde absolutua kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "0 µg/m³",
+              "10 µg/m³",
+              "5 µg/m³"
+            ],
+            "eu": [
+              "0 µg/m³",
+              "10 µg/m³",
+              "5 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 9, 9, 9 µg/m³. El resultado es 0 µg/m³.",
+            "eu": "9, 9, 9 µg/m³ balioak erabilita, emaitza 0 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g1-c08-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "Solo el color del gráfico",
+              "La opinión de una persona sin fecha",
+              "Meteorología y otras mediciones comparables"
+            ],
+            "eu": [
+              "Grafikoaren kolorea bakarrik",
+              "Datarik gabeko pertsona baten iritzia",
+              "Meteorologia eta beste neurketa alderagarri batzuk"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g1-c09-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-09-22?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-09-22 datari?"
+          },
+          "opciones": {
+            "es": [
+              "17 µg/m³",
+              "19 µg/m³",
+              "21 µg/m³"
+            ],
+            "eu": [
+              "17 µg/m³",
+              "19 µg/m³",
+              "21 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 17 µg/m³ el 2026-09-22.",
+            "eu": "Fitxak 17 µg/m³ adierazten du 2026-09-22 egunean."
+          }
+        },
+        {
+          "id": "aire-g1-c09-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la diferencia absoluta entre 2026-09-22 y 2026-09-24 de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren bi daten arteko alde absolutua kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "14 µg/m³",
+              "9 µg/m³",
+              "4 µg/m³"
+            ],
+            "eu": [
+              "14 µg/m³",
+              "9 µg/m³",
+              "4 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 17, 19, 21 µg/m³. El resultado es 4 µg/m³.",
+            "eu": "17, 19, 21 µg/m³ balioak erabilita, emaitza 4 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g1-c09-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "El ayuntamiento pide una recomendación. ¿Qué decisión está mejor justificada con estas tres mediciones?",
+            "eu": "Udalak gomendio bat eskatu du. Zein erabaki dago hobekien justifikatuta hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Declarar que el aire de toda la ciudad tuvo idéntico valor",
+              "Investigar más fechas y posibles factores antes de atribuir causas",
+              "Afirmar que una sola fuente causó el cambio"
+            ],
+            "eu": [
+              "Hiri osoko aireak balio bera izan zuela adieraztea",
+              "Data eta faktore gehiago ikertzea kausak egotzi aurretik",
+              "Iturri bakar batek aldaketa eragin zuela baieztatzea"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "aire-g1-c10-l",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-10-15?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-10-15 datari?"
+          },
+          "opciones": {
+            "es": [
+              "22 µg/m³",
+              "44 µg/m³",
+              "57 µg/m³"
+            ],
+            "eu": [
+              "22 µg/m³",
+              "44 µg/m³",
+              "57 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 57 µg/m³ el 2026-10-15.",
+            "eu": "Fitxak 57 µg/m³ adierazten du 2026-10-15 egunean."
+          }
+        },
+        {
+          "id": "aire-g1-c10-m",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la diferencia absoluta entre 2026-10-14 y 2026-10-16 de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren bi daten arteko alde absolutua kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "27 µg/m³",
+              "22 µg/m³",
+              "32 µg/m³"
+            ],
+            "eu": [
+              "27 µg/m³",
+              "22 µg/m³",
+              "32 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 44, 57, 22 µg/m³. El resultado es 22 µg/m³.",
+            "eu": "44, 57, 22 µg/m³ balioak erabilita, emaitza 22 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g1-c10-c",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Describen estos días en esta estación, no toda la ciudad",
+              "Prueban la causa exacta del cambio",
+              "Demuestran el mismo patrón durante todo el año"
+            ],
+            "eu": [
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa",
+              "Aldaketaren kausa zehatza frogatzen dute",
+              "Urte osoan eredu bera dagoela frogatzen dute"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g1-c11-l",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-11-07?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-11-07 datari?"
+          },
+          "opciones": {
+            "es": [
+              "27 µg/m³",
+              "22 µg/m³",
+              "20 µg/m³"
+            ],
+            "eu": [
+              "27 µg/m³",
+              "22 µg/m³",
+              "20 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 22 µg/m³ el 2026-11-07.",
+            "eu": "Fitxak 22 µg/m³ adierazten du 2026-11-07 egunean."
+          }
+        },
+        {
+          "id": "aire-g1-c11-m",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la diferencia absoluta entre 2026-11-05 y 2026-11-07 de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren bi daten arteko alde absolutua kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "2 µg/m³",
+              "12 µg/m³",
+              "7 µg/m³"
+            ],
+            "eu": [
+              "2 µg/m³",
+              "12 µg/m³",
+              "7 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 20, 27, 22 µg/m³. El resultado es 2 µg/m³.",
+            "eu": "20, 27, 22 µg/m³ balioak erabilita, emaitza 2 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g1-c11-c",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "Solo el color del gráfico",
+              "La opinión de una persona sin fecha",
+              "Meteorología y otras mediciones comparables"
+            ],
+            "eu": [
+              "Grafikoaren kolorea bakarrik",
+              "Datarik gabeko pertsona baten iritzia",
+              "Meteorologia eta beste neurketa alderagarri batzuk"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g1-c12-l",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-12-01?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-12-01 datari?"
+          },
+          "opciones": {
+            "es": [
+              "75 µg/m³",
+              "48 µg/m³",
+              "65 µg/m³"
+            ],
+            "eu": [
+              "75 µg/m³",
+              "48 µg/m³",
+              "65 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 75 µg/m³ el 2026-12-01.",
+            "eu": "Fitxak 75 µg/m³ adierazten du 2026-12-01 egunean."
+          }
+        },
+        {
+          "id": "aire-g1-c12-m",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la diferencia absoluta entre 2026-12-01 y 2026-12-03 de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren bi daten arteko alde absolutua kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "20 µg/m³",
+              "15 µg/m³",
+              "10 µg/m³"
+            ],
+            "eu": [
+              "20 µg/m³",
+              "15 µg/m³",
+              "10 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 75, 48, 65 µg/m³. El resultado es 10 µg/m³.",
+            "eu": "75, 48, 65 µg/m³ balioak erabilita, emaitza 10 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g1-c12-c",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 1,
+          "caso_id": "aire-2026-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel propone extrapolar estas tres fechas a todo Vitoria-Gasteiz. ¿Qué debemos comprobar antes?",
+            "eu": "Mikelek hiru data hauek Gasteiz osora orokortu nahi ditu. Zer egiaztatu behar dugu lehenago?"
+          },
+          "opciones": {
+            "es": [
+              "Que las tres fechas basten sin más comprobaciones",
+              "La representatividad de la estación y más fechas",
+              "Que el gráfico tenga colores llamativos"
+            ],
+            "eu": [
+              "Hiru datak nahikoak direla egiaztapenik gabe",
+              "Estazioaren adierazgarritasuna eta data gehiago",
+              "Grafikoak kolore deigarriak izatea"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "aire-g1-c09-c"
+      }
+    },
+    "2": {
+      "diagnostico": [
+        {
+          "id": "aire-g2-c01-l",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-01-12?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-01-12 datari?"
+          },
+          "opciones": {
+            "es": [
+              "3 µg/m³",
+              "8 µg/m³",
+              "15 µg/m³"
+            ],
+            "eu": [
+              "3 µg/m³",
+              "8 µg/m³",
+              "15 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 8 µg/m³ el 2026-01-12.",
+            "eu": "Fitxak 8 µg/m³ adierazten du 2026-01-12 egunean."
+          }
+        },
+        {
+          "id": "aire-g2-c01-m",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la amplitud (máximo menos mínimo) de los tres días de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren hiru egunetako heina (maximoa ken minimoa) kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "1 µg/m³",
+              "11 µg/m³",
+              "6 µg/m³"
+            ],
+            "eu": [
+              "1 µg/m³",
+              "11 µg/m³",
+              "6 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 7, 8, 8 µg/m³. El resultado es 1 µg/m³.",
+            "eu": "7, 8, 8 µg/m³ balioak erabilita, emaitza 1 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g2-c01-c",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Prueban la causa exacta del cambio",
+              "Demuestran el mismo patrón durante todo el año",
+              "Describen estos días en esta estación, no toda la ciudad"
+            ],
+            "eu": [
+              "Aldaketaren kausa zehatza frogatzen dute",
+              "Urte osoan eredu bera dagoela frogatzen dute",
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g2-c02-l",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-02-20?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-02-20 datari?"
+          },
+          "opciones": {
+            "es": [
+              "25 µg/m³",
+              "65 µg/m³",
+              "57 µg/m³"
+            ],
+            "eu": [
+              "25 µg/m³",
+              "65 µg/m³",
+              "57 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 25 µg/m³ el 2026-02-20.",
+            "eu": "Fitxak 25 µg/m³ adierazten du 2026-02-20 egunean."
+          }
+        },
+        {
+          "id": "aire-g2-c02-m",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la amplitud (máximo menos mínimo) de los tres días de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren hiru egunetako heina (maximoa ken minimoa) kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "50 µg/m³",
+              "45 µg/m³",
+              "40 µg/m³"
+            ],
+            "eu": [
+              "50 µg/m³",
+              "45 µg/m³",
+              "40 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 25, 65, 57 µg/m³. El resultado es 40 µg/m³.",
+            "eu": "25, 65, 57 µg/m³ balioak erabilita, emaitza 40 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g2-c02-c",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "La opinión de una persona sin fecha",
+              "Meteorología y otras mediciones comparables",
+              "Solo el color del gráfico"
+            ],
+            "eu": [
+              "Datarik gabeko pertsona baten iritzia",
+              "Meteorologia eta beste neurketa alderagarri batzuk",
+              "Grafikoaren kolorea bakarrik"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g2-c03-l",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-03-04?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-03-04 datari?"
+          },
+          "opciones": {
+            "es": [
+              "48 µg/m³",
+              "25 µg/m³",
+              "34 µg/m³"
+            ],
+            "eu": [
+              "48 µg/m³",
+              "25 µg/m³",
+              "34 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 34 µg/m³ el 2026-03-04.",
+            "eu": "Fitxak 34 µg/m³ adierazten du 2026-03-04 egunean."
+          }
+        },
+        {
+          "id": "aire-g2-c03-m",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la amplitud (máximo menos mínimo) de los tres días de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren hiru egunetako heina (maximoa ken minimoa) kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "28 µg/m³",
+              "23 µg/m³",
+              "33 µg/m³"
+            ],
+            "eu": [
+              "28 µg/m³",
+              "23 µg/m³",
+              "33 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 25, 34, 48 µg/m³. El resultado es 23 µg/m³.",
+            "eu": "25, 34, 48 µg/m³ balioak erabilita, emaitza 23 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g2-c03-c",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel propone extrapolar estas tres fechas a todo Vitoria-Gasteiz. ¿Qué debemos comprobar antes?",
+            "eu": "Mikelek hiru data hauek Gasteiz osora orokortu nahi ditu. Zer egiaztatu behar dugu lehenago?"
+          },
+          "opciones": {
+            "es": [
+              "La representatividad de la estación y más fechas",
+              "Que el gráfico tenga colores llamativos",
+              "Que las tres fechas basten sin más comprobaciones"
+            ],
+            "eu": [
+              "Estazioaren adierazgarritasuna eta data gehiago",
+              "Grafikoak kolore deigarriak izatea",
+              "Hiru datak nahikoak direla egiaztapenik gabe"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "aire-g2-c04-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-04-10?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-04-10 datari?"
+          },
+          "opciones": {
+            "es": [
+              "34 µg/m³",
+              "35 µg/m³",
+              "21 µg/m³"
+            ],
+            "eu": [
+              "34 µg/m³",
+              "35 µg/m³",
+              "21 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 35 µg/m³ el 2026-04-10.",
+            "eu": "Fitxak 35 µg/m³ adierazten du 2026-04-10 egunean."
+          }
+        },
+        {
+          "id": "aire-g2-c04-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la amplitud (máximo menos mínimo) de los tres días de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren hiru egunetako heina (maximoa ken minimoa) kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "14 µg/m³",
+              "24 µg/m³",
+              "19 µg/m³"
+            ],
+            "eu": [
+              "14 µg/m³",
+              "24 µg/m³",
+              "19 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 21, 34, 35 µg/m³. El resultado es 14 µg/m³.",
+            "eu": "21, 34, 35 µg/m³ balioak erabilita, emaitza 14 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g2-c04-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Prueban la causa exacta del cambio",
+              "Demuestran el mismo patrón durante todo el año",
+              "Describen estos días en esta estación, no toda la ciudad"
+            ],
+            "eu": [
+              "Aldaketaren kausa zehatza frogatzen dute",
+              "Urte osoan eredu bera dagoela frogatzen dute",
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g2-c05-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-05-21?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-05-21 datari?"
+          },
+          "opciones": {
+            "es": [
+              "25 µg/m³",
+              "27 µg/m³",
+              "31 µg/m³"
+            ],
+            "eu": [
+              "25 µg/m³",
+              "27 µg/m³",
+              "31 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 25 µg/m³ el 2026-05-21.",
+            "eu": "Fitxak 25 µg/m³ adierazten du 2026-05-21 egunean."
+          }
+        },
+        {
+          "id": "aire-g2-c05-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la amplitud (máximo menos mínimo) de los tres días de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren hiru egunetako heina (maximoa ken minimoa) kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "16 µg/m³",
+              "11 µg/m³",
+              "6 µg/m³"
+            ],
+            "eu": [
+              "16 µg/m³",
+              "11 µg/m³",
+              "6 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 25, 27, 31 µg/m³. El resultado es 6 µg/m³.",
+            "eu": "25, 27, 31 µg/m³ balioak erabilita, emaitza 6 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g2-c05-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "La opinión de una persona sin fecha",
+              "Meteorología y otras mediciones comparables",
+              "Solo el color del gráfico"
+            ],
+            "eu": [
+              "Datarik gabeko pertsona baten iritzia",
+              "Meteorologia eta beste neurketa alderagarri batzuk",
+              "Grafikoaren kolorea bakarrik"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g2-c06-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-06-22?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-06-22 datari?"
+          },
+          "opciones": {
+            "es": [
+              "29 µg/m³",
+              "13 µg/m³",
+              "19 µg/m³"
+            ],
+            "eu": [
+              "29 µg/m³",
+              "13 µg/m³",
+              "19 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 19 µg/m³ el 2026-06-22.",
+            "eu": "Fitxak 19 µg/m³ adierazten du 2026-06-22 egunean."
+          }
+        },
+        {
+          "id": "aire-g2-c06-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la amplitud (máximo menos mínimo) de los tres días de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren hiru egunetako heina (maximoa ken minimoa) kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "21 µg/m³",
+              "16 µg/m³",
+              "26 µg/m³"
+            ],
+            "eu": [
+              "21 µg/m³",
+              "16 µg/m³",
+              "26 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 13, 19, 29 µg/m³. El resultado es 16 µg/m³.",
+            "eu": "13, 19, 29 µg/m³ balioak erabilita, emaitza 16 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g2-c06-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel propone extrapolar estas tres fechas a todo Vitoria-Gasteiz. ¿Qué debemos comprobar antes?",
+            "eu": "Mikelek hiru data hauek Gasteiz osora orokortu nahi ditu. Zer egiaztatu behar dugu lehenago?"
+          },
+          "opciones": {
+            "es": [
+              "La representatividad de la estación y más fechas",
+              "Que el gráfico tenga colores llamativos",
+              "Que las tres fechas basten sin más comprobaciones"
+            ],
+            "eu": [
+              "Estazioaren adierazgarritasuna eta data gehiago",
+              "Grafikoak kolore deigarriak izatea",
+              "Hiru datak nahikoak direla egiaztapenik gabe"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g2-c07-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-07-08?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-07-08 datari?"
+          },
+          "opciones": {
+            "es": [
+              "34 µg/m³",
+              "43 µg/m³",
+              "22 µg/m³"
+            ],
+            "eu": [
+              "34 µg/m³",
+              "43 µg/m³",
+              "22 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 43 µg/m³ el 2026-07-08.",
+            "eu": "Fitxak 43 µg/m³ adierazten du 2026-07-08 egunean."
+          }
+        },
+        {
+          "id": "aire-g2-c07-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la amplitud (máximo menos mínimo) de los tres días de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren hiru egunetako heina (maximoa ken minimoa) kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "21 µg/m³",
+              "31 µg/m³",
+              "26 µg/m³"
+            ],
+            "eu": [
+              "21 µg/m³",
+              "31 µg/m³",
+              "26 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 22, 34, 43 µg/m³. El resultado es 21 µg/m³.",
+            "eu": "22, 34, 43 µg/m³ balioak erabilita, emaitza 21 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g2-c07-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Prueban la causa exacta del cambio",
+              "Demuestran el mismo patrón durante todo el año",
+              "Describen estos días en esta estación, no toda la ciudad"
+            ],
+            "eu": [
+              "Aldaketaren kausa zehatza frogatzen dute",
+              "Urte osoan eredu bera dagoela frogatzen dute",
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g2-c08-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-08-10?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-08-10 datari?"
+          },
+          "opciones": {
+            "es": [
+              "9 µg/m³",
+              "16 µg/m³",
+              "4 µg/m³"
+            ],
+            "eu": [
+              "9 µg/m³",
+              "16 µg/m³",
+              "4 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 9 µg/m³ el 2026-08-10.",
+            "eu": "Fitxak 9 µg/m³ adierazten du 2026-08-10 egunean."
+          }
+        },
+        {
+          "id": "aire-g2-c08-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la amplitud (máximo menos mínimo) de los tres días de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren hiru egunetako heina (maximoa ken minimoa) kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "10 µg/m³",
+              "5 µg/m³",
+              "0 µg/m³"
+            ],
+            "eu": [
+              "10 µg/m³",
+              "5 µg/m³",
+              "0 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 9, 9, 9 µg/m³. El resultado es 0 µg/m³.",
+            "eu": "9, 9, 9 µg/m³ balioak erabilita, emaitza 0 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g2-c08-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "La opinión de una persona sin fecha",
+              "Meteorología y otras mediciones comparables",
+              "Solo el color del gráfico"
+            ],
+            "eu": [
+              "Datarik gabeko pertsona baten iritzia",
+              "Meteorologia eta beste neurketa alderagarri batzuk",
+              "Grafikoaren kolorea bakarrik"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g2-c09-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-09-23?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-09-23 datari?"
+          },
+          "opciones": {
+            "es": [
+              "21 µg/m³",
+              "17 µg/m³",
+              "19 µg/m³"
+            ],
+            "eu": [
+              "21 µg/m³",
+              "17 µg/m³",
+              "19 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 19 µg/m³ el 2026-09-23.",
+            "eu": "Fitxak 19 µg/m³ adierazten du 2026-09-23 egunean."
+          }
+        },
+        {
+          "id": "aire-g2-c09-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la amplitud (máximo menos mínimo) de los tres días de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren hiru egunetako heina (maximoa ken minimoa) kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "9 µg/m³",
+              "4 µg/m³",
+              "14 µg/m³"
+            ],
+            "eu": [
+              "9 µg/m³",
+              "4 µg/m³",
+              "14 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 17, 19, 21 µg/m³. El resultado es 4 µg/m³.",
+            "eu": "17, 19, 21 µg/m³ balioak erabilita, emaitza 4 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g2-c09-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "El ayuntamiento pide una recomendación. ¿Qué decisión está mejor justificada con estas tres mediciones?",
+            "eu": "Udalak gomendio bat eskatu du. Zein erabaki dago hobekien justifikatuta hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Investigar más fechas y posibles factores antes de atribuir causas",
+              "Afirmar que una sola fuente causó el cambio",
+              "Declarar que el aire de toda la ciudad tuvo idéntico valor"
+            ],
+            "eu": [
+              "Data eta faktore gehiago ikertzea kausak egotzi aurretik",
+              "Iturri bakar batek aldaketa eragin zuela baieztatzea",
+              "Hiri osoko aireak balio bera izan zuela adieraztea"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "aire-g2-c10-l",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-10-16?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-10-16 datari?"
+          },
+          "opciones": {
+            "es": [
+              "57 µg/m³",
+              "22 µg/m³",
+              "44 µg/m³"
+            ],
+            "eu": [
+              "57 µg/m³",
+              "22 µg/m³",
+              "44 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 22 µg/m³ el 2026-10-16.",
+            "eu": "Fitxak 22 µg/m³ adierazten du 2026-10-16 egunean."
+          }
+        },
+        {
+          "id": "aire-g2-c10-m",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la amplitud (máximo menos mínimo) de los tres días de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren hiru egunetako heina (maximoa ken minimoa) kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "35 µg/m³",
+              "45 µg/m³",
+              "40 µg/m³"
+            ],
+            "eu": [
+              "35 µg/m³",
+              "45 µg/m³",
+              "40 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 44, 57, 22 µg/m³. El resultado es 35 µg/m³.",
+            "eu": "44, 57, 22 µg/m³ balioak erabilita, emaitza 35 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g2-c10-c",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Prueban la causa exacta del cambio",
+              "Demuestran el mismo patrón durante todo el año",
+              "Describen estos días en esta estación, no toda la ciudad"
+            ],
+            "eu": [
+              "Aldaketaren kausa zehatza frogatzen dute",
+              "Urte osoan eredu bera dagoela frogatzen dute",
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g2-c11-l",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-11-05?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-11-05 datari?"
+          },
+          "opciones": {
+            "es": [
+              "20 µg/m³",
+              "27 µg/m³",
+              "22 µg/m³"
+            ],
+            "eu": [
+              "20 µg/m³",
+              "27 µg/m³",
+              "22 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 20 µg/m³ el 2026-11-05.",
+            "eu": "Fitxak 20 µg/m³ adierazten du 2026-11-05 egunean."
+          }
+        },
+        {
+          "id": "aire-g2-c11-m",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la amplitud (máximo menos mínimo) de los tres días de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren hiru egunetako heina (maximoa ken minimoa) kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "17 µg/m³",
+              "12 µg/m³",
+              "7 µg/m³"
+            ],
+            "eu": [
+              "17 µg/m³",
+              "12 µg/m³",
+              "7 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 20, 27, 22 µg/m³. El resultado es 7 µg/m³.",
+            "eu": "20, 27, 22 µg/m³ balioak erabilita, emaitza 7 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g2-c11-c",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "La opinión de una persona sin fecha",
+              "Meteorología y otras mediciones comparables",
+              "Solo el color del gráfico"
+            ],
+            "eu": [
+              "Datarik gabeko pertsona baten iritzia",
+              "Meteorologia eta beste neurketa alderagarri batzuk",
+              "Grafikoaren kolorea bakarrik"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g2-c12-l",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-12-02?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-12-02 datari?"
+          },
+          "opciones": {
+            "es": [
+              "65 µg/m³",
+              "75 µg/m³",
+              "48 µg/m³"
+            ],
+            "eu": [
+              "65 µg/m³",
+              "75 µg/m³",
+              "48 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 48 µg/m³ el 2026-12-02.",
+            "eu": "Fitxak 48 µg/m³ adierazten du 2026-12-02 egunean."
+          }
+        },
+        {
+          "id": "aire-g2-c12-m",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la amplitud (máximo menos mínimo) de los tres días de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren hiru egunetako heina (maximoa ken minimoa) kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "32 µg/m³",
+              "27 µg/m³",
+              "37 µg/m³"
+            ],
+            "eu": [
+              "32 µg/m³",
+              "27 µg/m³",
+              "37 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 75, 48, 65 µg/m³. El resultado es 27 µg/m³.",
+            "eu": "75, 48, 65 µg/m³ balioak erabilita, emaitza 27 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g2-c12-c",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 2,
+          "caso_id": "aire-2026-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel propone extrapolar estas tres fechas a todo Vitoria-Gasteiz. ¿Qué debemos comprobar antes?",
+            "eu": "Mikelek hiru data hauek Gasteiz osora orokortu nahi ditu. Zer egiaztatu behar dugu lehenago?"
+          },
+          "opciones": {
+            "es": [
+              "La representatividad de la estación y más fechas",
+              "Que el gráfico tenga colores llamativos",
+              "Que las tres fechas basten sin más comprobaciones"
+            ],
+            "eu": [
+              "Estazioaren adierazgarritasuna eta data gehiago",
+              "Grafikoak kolore deigarriak izatea",
+              "Hiru datak nahikoak direla egiaztapenik gabe"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "aire-g2-c09-c"
+      }
+    },
+    "3": {
+      "diagnostico": [
+        {
+          "id": "aire-g3-c01-l",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-01-10?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-01-10 datari?"
+          },
+          "opciones": {
+            "es": [
+              "7 µg/m³",
+              "14 µg/m³",
+              "2 µg/m³"
+            ],
+            "eu": [
+              "7 µg/m³",
+              "14 µg/m³",
+              "2 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 7 µg/m³ el 2026-01-10.",
+            "eu": "Fitxak 7 µg/m³ adierazten du 2026-01-10 egunean."
+          }
+        },
+        {
+          "id": "aire-g3-c01-m",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la media aritmética de los tres días, redondeada a una décima de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren hiru egunetako batezbesteko aritmetikoa, hamarren batera biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "12,7 µg/m³",
+              "17,7 µg/m³",
+              "7,7 µg/m³"
+            ],
+            "eu": [
+              "12,7 µg/m³",
+              "17,7 µg/m³",
+              "7,7 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 7, 8, 8 µg/m³. El resultado es 7,7 µg/m³.",
+            "eu": "7, 8, 8 µg/m³ balioak erabilita, emaitza 7,7 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g3-c01-c",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Demuestran el mismo patrón durante todo el año",
+              "Describen estos días en esta estación, no toda la ciudad",
+              "Prueban la causa exacta del cambio"
+            ],
+            "eu": [
+              "Urte osoan eredu bera dagoela frogatzen dute",
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa",
+              "Aldaketaren kausa zehatza frogatzen dute"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g3-c02-l",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-02-21?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-02-21 datari?"
+          },
+          "opciones": {
+            "es": [
+              "57 µg/m³",
+              "25 µg/m³",
+              "65 µg/m³"
+            ],
+            "eu": [
+              "57 µg/m³",
+              "25 µg/m³",
+              "65 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 65 µg/m³ el 2026-02-21.",
+            "eu": "Fitxak 65 µg/m³ adierazten du 2026-02-21 egunean."
+          }
+        },
+        {
+          "id": "aire-g3-c02-m",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la media aritmética de los tres días, redondeada a una décima de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren hiru egunetako batezbesteko aritmetikoa, hamarren batera biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "59 µg/m³",
+              "49 µg/m³",
+              "54 µg/m³"
+            ],
+            "eu": [
+              "59 µg/m³",
+              "49 µg/m³",
+              "54 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 25, 65, 57 µg/m³. El resultado es 49 µg/m³.",
+            "eu": "25, 65, 57 µg/m³ balioak erabilita, emaitza 49 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g3-c02-c",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "Meteorología y otras mediciones comparables",
+              "Solo el color del gráfico",
+              "La opinión de una persona sin fecha"
+            ],
+            "eu": [
+              "Meteorologia eta beste neurketa alderagarri batzuk",
+              "Grafikoaren kolorea bakarrik",
+              "Datarik gabeko pertsona baten iritzia"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g3-c03-l",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-03-05?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-03-05 datari?"
+          },
+          "opciones": {
+            "es": [
+              "34 µg/m³",
+              "48 µg/m³",
+              "25 µg/m³"
+            ],
+            "eu": [
+              "34 µg/m³",
+              "48 µg/m³",
+              "25 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 48 µg/m³ el 2026-03-05.",
+            "eu": "Fitxak 48 µg/m³ adierazten du 2026-03-05 egunean."
+          }
+        },
+        {
+          "id": "aire-g3-c03-m",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la media aritmética de los tres días, redondeada a una décima de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren hiru egunetako batezbesteko aritmetikoa, hamarren batera biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "35,7 µg/m³",
+              "40,7 µg/m³",
+              "45,7 µg/m³"
+            ],
+            "eu": [
+              "35,7 µg/m³",
+              "40,7 µg/m³",
+              "45,7 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 25, 34, 48 µg/m³. El resultado es 35,7 µg/m³.",
+            "eu": "25, 34, 48 µg/m³ balioak erabilita, emaitza 35,7 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g3-c03-c",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel propone extrapolar estas tres fechas a todo Vitoria-Gasteiz. ¿Qué debemos comprobar antes?",
+            "eu": "Mikelek hiru data hauek Gasteiz osora orokortu nahi ditu. Zer egiaztatu behar dugu lehenago?"
+          },
+          "opciones": {
+            "es": [
+              "Que el gráfico tenga colores llamativos",
+              "Que las tres fechas basten sin más comprobaciones",
+              "La representatividad de la estación y más fechas"
+            ],
+            "eu": [
+              "Grafikoak kolore deigarriak izatea",
+              "Hiru datak nahikoak direla egiaztapenik gabe",
+              "Estazioaren adierazgarritasuna eta data gehiago"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "aire-g3-c04-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-04-08?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-04-08 datari?"
+          },
+          "opciones": {
+            "es": [
+              "21 µg/m³",
+              "34 µg/m³",
+              "35 µg/m³"
+            ],
+            "eu": [
+              "21 µg/m³",
+              "34 µg/m³",
+              "35 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 21 µg/m³ el 2026-04-08.",
+            "eu": "Fitxak 21 µg/m³ adierazten du 2026-04-08 egunean."
+          }
+        },
+        {
+          "id": "aire-g3-c04-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la media aritmética de los tres días, redondeada a una décima de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren hiru egunetako batezbesteko aritmetikoa, hamarren batera biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "35 µg/m³",
+              "40 µg/m³",
+              "30 µg/m³"
+            ],
+            "eu": [
+              "35 µg/m³",
+              "40 µg/m³",
+              "30 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 21, 34, 35 µg/m³. El resultado es 30 µg/m³.",
+            "eu": "21, 34, 35 µg/m³ balioak erabilita, emaitza 30 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g3-c04-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Demuestran el mismo patrón durante todo el año",
+              "Describen estos días en esta estación, no toda la ciudad",
+              "Prueban la causa exacta del cambio"
+            ],
+            "eu": [
+              "Urte osoan eredu bera dagoela frogatzen dute",
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa",
+              "Aldaketaren kausa zehatza frogatzen dute"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g3-c05-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-05-22?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-05-22 datari?"
+          },
+          "opciones": {
+            "es": [
+              "31 µg/m³",
+              "25 µg/m³",
+              "27 µg/m³"
+            ],
+            "eu": [
+              "31 µg/m³",
+              "25 µg/m³",
+              "27 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 27 µg/m³ el 2026-05-22.",
+            "eu": "Fitxak 27 µg/m³ adierazten du 2026-05-22 egunean."
+          }
+        },
+        {
+          "id": "aire-g3-c05-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la media aritmética de los tres días, redondeada a una décima de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren hiru egunetako batezbesteko aritmetikoa, hamarren batera biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "37,7 µg/m³",
+              "27,7 µg/m³",
+              "32,7 µg/m³"
+            ],
+            "eu": [
+              "37,7 µg/m³",
+              "27,7 µg/m³",
+              "32,7 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 25, 27, 31 µg/m³. El resultado es 27,7 µg/m³.",
+            "eu": "25, 27, 31 µg/m³ balioak erabilita, emaitza 27,7 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g3-c05-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "Meteorología y otras mediciones comparables",
+              "Solo el color del gráfico",
+              "La opinión de una persona sin fecha"
+            ],
+            "eu": [
+              "Meteorologia eta beste neurketa alderagarri batzuk",
+              "Grafikoaren kolorea bakarrik",
+              "Datarik gabeko pertsona baten iritzia"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g3-c06-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-06-23?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-06-23 datari?"
+          },
+          "opciones": {
+            "es": [
+              "19 µg/m³",
+              "29 µg/m³",
+              "13 µg/m³"
+            ],
+            "eu": [
+              "19 µg/m³",
+              "29 µg/m³",
+              "13 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 29 µg/m³ el 2026-06-23.",
+            "eu": "Fitxak 29 µg/m³ adierazten du 2026-06-23 egunean."
+          }
+        },
+        {
+          "id": "aire-g3-c06-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la media aritmética de los tres días, redondeada a una décima de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren hiru egunetako batezbesteko aritmetikoa, hamarren batera biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "20,3 µg/m³",
+              "25,3 µg/m³",
+              "30,3 µg/m³"
+            ],
+            "eu": [
+              "20,3 µg/m³",
+              "25,3 µg/m³",
+              "30,3 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 13, 19, 29 µg/m³. El resultado es 20,3 µg/m³.",
+            "eu": "13, 19, 29 µg/m³ balioak erabilita, emaitza 20,3 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g3-c06-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel propone extrapolar estas tres fechas a todo Vitoria-Gasteiz. ¿Qué debemos comprobar antes?",
+            "eu": "Mikelek hiru data hauek Gasteiz osora orokortu nahi ditu. Zer egiaztatu behar dugu lehenago?"
+          },
+          "opciones": {
+            "es": [
+              "Que el gráfico tenga colores llamativos",
+              "Que las tres fechas basten sin más comprobaciones",
+              "La representatividad de la estación y más fechas"
+            ],
+            "eu": [
+              "Grafikoak kolore deigarriak izatea",
+              "Hiru datak nahikoak direla egiaztapenik gabe",
+              "Estazioaren adierazgarritasuna eta data gehiago"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g3-c07-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-07-06?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-07-06 datari?"
+          },
+          "opciones": {
+            "es": [
+              "22 µg/m³",
+              "34 µg/m³",
+              "43 µg/m³"
+            ],
+            "eu": [
+              "22 µg/m³",
+              "34 µg/m³",
+              "43 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 22 µg/m³ el 2026-07-06.",
+            "eu": "Fitxak 22 µg/m³ adierazten du 2026-07-06 egunean."
+          }
+        },
+        {
+          "id": "aire-g3-c07-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la media aritmética de los tres días, redondeada a una décima de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren hiru egunetako batezbesteko aritmetikoa, hamarren batera biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "38 µg/m³",
+              "43 µg/m³",
+              "33 µg/m³"
+            ],
+            "eu": [
+              "38 µg/m³",
+              "43 µg/m³",
+              "33 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 22, 34, 43 µg/m³. El resultado es 33 µg/m³.",
+            "eu": "22, 34, 43 µg/m³ balioak erabilita, emaitza 33 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g3-c07-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Demuestran el mismo patrón durante todo el año",
+              "Describen estos días en esta estación, no toda la ciudad",
+              "Prueban la causa exacta del cambio"
+            ],
+            "eu": [
+              "Urte osoan eredu bera dagoela frogatzen dute",
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa",
+              "Aldaketaren kausa zehatza frogatzen dute"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g3-c08-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-08-11?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-08-11 datari?"
+          },
+          "opciones": {
+            "es": [
+              "16 µg/m³",
+              "4 µg/m³",
+              "9 µg/m³"
+            ],
+            "eu": [
+              "16 µg/m³",
+              "4 µg/m³",
+              "9 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 9 µg/m³ el 2026-08-11.",
+            "eu": "Fitxak 9 µg/m³ adierazten du 2026-08-11 egunean."
+          }
+        },
+        {
+          "id": "aire-g3-c08-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la media aritmética de los tres días, redondeada a una décima de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren hiru egunetako batezbesteko aritmetikoa, hamarren batera biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "19 µg/m³",
+              "9 µg/m³",
+              "14 µg/m³"
+            ],
+            "eu": [
+              "19 µg/m³",
+              "9 µg/m³",
+              "14 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 9, 9, 9 µg/m³. El resultado es 9 µg/m³.",
+            "eu": "9, 9, 9 µg/m³ balioak erabilita, emaitza 9 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g3-c08-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "Meteorología y otras mediciones comparables",
+              "Solo el color del gráfico",
+              "La opinión de una persona sin fecha"
+            ],
+            "eu": [
+              "Meteorologia eta beste neurketa alderagarri batzuk",
+              "Grafikoaren kolorea bakarrik",
+              "Datarik gabeko pertsona baten iritzia"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g3-c09-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-09-24?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-09-24 datari?"
+          },
+          "opciones": {
+            "es": [
+              "19 µg/m³",
+              "21 µg/m³",
+              "17 µg/m³"
+            ],
+            "eu": [
+              "19 µg/m³",
+              "21 µg/m³",
+              "17 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 21 µg/m³ el 2026-09-24.",
+            "eu": "Fitxak 21 µg/m³ adierazten du 2026-09-24 egunean."
+          }
+        },
+        {
+          "id": "aire-g3-c09-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la media aritmética de los tres días, redondeada a una décima de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren hiru egunetako batezbesteko aritmetikoa, hamarren batera biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "19 µg/m³",
+              "24 µg/m³",
+              "29 µg/m³"
+            ],
+            "eu": [
+              "19 µg/m³",
+              "24 µg/m³",
+              "29 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 17, 19, 21 µg/m³. El resultado es 19 µg/m³.",
+            "eu": "17, 19, 21 µg/m³ balioak erabilita, emaitza 19 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g3-c09-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "El ayuntamiento pide una recomendación. ¿Qué decisión está mejor justificada con estas tres mediciones?",
+            "eu": "Udalak gomendio bat eskatu du. Zein erabaki dago hobekien justifikatuta hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Afirmar que una sola fuente causó el cambio",
+              "Declarar que el aire de toda la ciudad tuvo idéntico valor",
+              "Investigar más fechas y posibles factores antes de atribuir causas"
+            ],
+            "eu": [
+              "Iturri bakar batek aldaketa eragin zuela baieztatzea",
+              "Hiri osoko aireak balio bera izan zuela adieraztea",
+              "Data eta faktore gehiago ikertzea kausak egotzi aurretik"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "aire-g3-c10-l",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-10-14?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-10-14 datari?"
+          },
+          "opciones": {
+            "es": [
+              "44 µg/m³",
+              "57 µg/m³",
+              "22 µg/m³"
+            ],
+            "eu": [
+              "44 µg/m³",
+              "57 µg/m³",
+              "22 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 44 µg/m³ el 2026-10-14.",
+            "eu": "Fitxak 44 µg/m³ adierazten du 2026-10-14 egunean."
+          }
+        },
+        {
+          "id": "aire-g3-c10-m",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la media aritmética de los tres días, redondeada a una décima de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren hiru egunetako batezbesteko aritmetikoa, hamarren batera biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "46 µg/m³",
+              "51 µg/m³",
+              "41 µg/m³"
+            ],
+            "eu": [
+              "46 µg/m³",
+              "51 µg/m³",
+              "41 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 44, 57, 22 µg/m³. El resultado es 41 µg/m³.",
+            "eu": "44, 57, 22 µg/m³ balioak erabilita, emaitza 41 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g3-c10-c",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Demuestran el mismo patrón durante todo el año",
+              "Describen estos días en esta estación, no toda la ciudad",
+              "Prueban la causa exacta del cambio"
+            ],
+            "eu": [
+              "Urte osoan eredu bera dagoela frogatzen dute",
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa",
+              "Aldaketaren kausa zehatza frogatzen dute"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g3-c11-l",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-11-06?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-11-06 datari?"
+          },
+          "opciones": {
+            "es": [
+              "22 µg/m³",
+              "20 µg/m³",
+              "27 µg/m³"
+            ],
+            "eu": [
+              "22 µg/m³",
+              "20 µg/m³",
+              "27 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 27 µg/m³ el 2026-11-06.",
+            "eu": "Fitxak 27 µg/m³ adierazten du 2026-11-06 egunean."
+          }
+        },
+        {
+          "id": "aire-g3-c11-m",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la media aritmética de los tres días, redondeada a una décima de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren hiru egunetako batezbesteko aritmetikoa, hamarren batera biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "33 µg/m³",
+              "23 µg/m³",
+              "28 µg/m³"
+            ],
+            "eu": [
+              "33 µg/m³",
+              "23 µg/m³",
+              "28 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 20, 27, 22 µg/m³. El resultado es 23 µg/m³.",
+            "eu": "20, 27, 22 µg/m³ balioak erabilita, emaitza 23 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g3-c11-c",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "Meteorología y otras mediciones comparables",
+              "Solo el color del gráfico",
+              "La opinión de una persona sin fecha"
+            ],
+            "eu": [
+              "Meteorologia eta beste neurketa alderagarri batzuk",
+              "Grafikoaren kolorea bakarrik",
+              "Datarik gabeko pertsona baten iritzia"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g3-c12-l",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-12-03?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-12-03 datari?"
+          },
+          "opciones": {
+            "es": [
+              "48 µg/m³",
+              "65 µg/m³",
+              "75 µg/m³"
+            ],
+            "eu": [
+              "48 µg/m³",
+              "65 µg/m³",
+              "75 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 65 µg/m³ el 2026-12-03.",
+            "eu": "Fitxak 65 µg/m³ adierazten du 2026-12-03 egunean."
+          }
+        },
+        {
+          "id": "aire-g3-c12-m",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la media aritmética de los tres días, redondeada a una décima de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren hiru egunetako batezbesteko aritmetikoa, hamarren batera biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "62,7 µg/m³",
+              "67,7 µg/m³",
+              "72,7 µg/m³"
+            ],
+            "eu": [
+              "62,7 µg/m³",
+              "67,7 µg/m³",
+              "72,7 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 75, 48, 65 µg/m³. El resultado es 62,7 µg/m³.",
+            "eu": "75, 48, 65 µg/m³ balioak erabilita, emaitza 62,7 µg/m³ da."
+          }
+        },
+        {
+          "id": "aire-g3-c12-c",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 3,
+          "caso_id": "aire-2026-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel propone extrapolar estas tres fechas a todo Vitoria-Gasteiz. ¿Qué debemos comprobar antes?",
+            "eu": "Mikelek hiru data hauek Gasteiz osora orokortu nahi ditu. Zer egiaztatu behar dugu lehenago?"
+          },
+          "opciones": {
+            "es": [
+              "Que el gráfico tenga colores llamativos",
+              "Que las tres fechas basten sin más comprobaciones",
+              "La representatividad de la estación y más fechas"
+            ],
+            "eu": [
+              "Grafikoak kolore deigarriak izatea",
+              "Hiru datak nahikoak direla egiaztapenik gabe",
+              "Estazioaren adierazgarritasuna eta data gehiago"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "aire-g3-c09-c"
+      }
+    },
+    "4": {
+      "diagnostico": [
+        {
+          "id": "aire-g4-c01-l",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-01-11?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-01-11 datari?"
+          },
+          "opciones": {
+            "es": [
+              "15 µg/m³",
+              "3 µg/m³",
+              "8 µg/m³"
+            ],
+            "eu": [
+              "15 µg/m³",
+              "3 µg/m³",
+              "8 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 8 µg/m³ el 2026-01-11.",
+            "eu": "Fitxak 8 µg/m³ adierazten du 2026-01-11 egunean."
+          }
+        },
+        {
+          "id": "aire-g4-c01-m",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c01",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la variación porcentual de 2026-01-10 a 2026-01-12, redondeada al entero de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren lehen egunetik hirugarrenera ehuneko-aldaketa, zenbaki osora biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "4 %",
+              "14 %",
+              "24 %"
+            ],
+            "eu": [
+              "4 %",
+              "14 %",
+              "24 %"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 7, 8, 8 µg/m³. El resultado es 14 %.",
+            "eu": "7, 8, 8 µg/m³ balioak erabilita, emaitza 14 % da."
+          }
+        },
+        {
+          "id": "aire-g4-c01-c",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c01",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Describen estos días en esta estación, no toda la ciudad",
+              "Prueban la causa exacta del cambio",
+              "Demuestran el mismo patrón durante todo el año"
+            ],
+            "eu": [
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa",
+              "Aldaketaren kausa zehatza frogatzen dute",
+              "Urte osoan eredu bera dagoela frogatzen dute"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g4-c02-l",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-02-22?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-02-22 datari?"
+          },
+          "opciones": {
+            "es": [
+              "65 µg/m³",
+              "57 µg/m³",
+              "25 µg/m³"
+            ],
+            "eu": [
+              "65 µg/m³",
+              "57 µg/m³",
+              "25 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 57 µg/m³ el 2026-02-22.",
+            "eu": "Fitxak 57 µg/m³ adierazten du 2026-02-22 egunean."
+          }
+        },
+        {
+          "id": "aire-g4-c02-m",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c02",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la variación porcentual de 2026-02-20 a 2026-02-22, redondeada al entero de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren lehen egunetik hirugarrenera ehuneko-aldaketa, zenbaki osora biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "128 %",
+              "138 %",
+              "118 %"
+            ],
+            "eu": [
+              "128 %",
+              "138 %",
+              "118 %"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 25, 65, 57 µg/m³. El resultado es 128 %.",
+            "eu": "25, 65, 57 µg/m³ balioak erabilita, emaitza 128 % da."
+          }
+        },
+        {
+          "id": "aire-g4-c02-c",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c02",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "Solo el color del gráfico",
+              "La opinión de una persona sin fecha",
+              "Meteorología y otras mediciones comparables"
+            ],
+            "eu": [
+              "Grafikoaren kolorea bakarrik",
+              "Datarik gabeko pertsona baten iritzia",
+              "Meteorologia eta beste neurketa alderagarri batzuk"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g4-c03-l",
+          "fase": "diagnostico",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-03-03?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-03-03 datari?"
+          },
+          "opciones": {
+            "es": [
+              "25 µg/m³",
+              "34 µg/m³",
+              "48 µg/m³"
+            ],
+            "eu": [
+              "25 µg/m³",
+              "34 µg/m³",
+              "48 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 25 µg/m³ el 2026-03-03.",
+            "eu": "Fitxak 25 µg/m³ adierazten du 2026-03-03 egunean."
+          }
+        },
+        {
+          "id": "aire-g4-c03-m",
+          "fase": "diagnostico",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c03",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la variación porcentual de 2026-03-03 a 2026-03-05, redondeada al entero de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren lehen egunetik hirugarrenera ehuneko-aldaketa, zenbaki osora biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "102 %",
+              "82 %",
+              "92 %"
+            ],
+            "eu": [
+              "102 %",
+              "82 %",
+              "92 %"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 25, 34, 48 µg/m³. El resultado es 92 %.",
+            "eu": "25, 34, 48 µg/m³ balioak erabilita, emaitza 92 % da."
+          }
+        },
+        {
+          "id": "aire-g4-c03-c",
+          "fase": "diagnostico",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c03",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel propone extrapolar estas tres fechas a todo Vitoria-Gasteiz. ¿Qué debemos comprobar antes?",
+            "eu": "Mikelek hiru data hauek Gasteiz osora orokortu nahi ditu. Zer egiaztatu behar dugu lehenago?"
+          },
+          "opciones": {
+            "es": [
+              "Que las tres fechas basten sin más comprobaciones",
+              "La representatividad de la estación y más fechas",
+              "Que el gráfico tenga colores llamativos"
+            ],
+            "eu": [
+              "Hiru datak nahikoak direla egiaztapenik gabe",
+              "Estazioaren adierazgarritasuna eta data gehiago",
+              "Grafikoak kolore deigarriak izatea"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        }
+      ],
+      "investigacion": [
+        {
+          "id": "aire-g4-c04-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-04-09?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-04-09 datari?"
+          },
+          "opciones": {
+            "es": [
+              "35 µg/m³",
+              "21 µg/m³",
+              "34 µg/m³"
+            ],
+            "eu": [
+              "35 µg/m³",
+              "21 µg/m³",
+              "34 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 34 µg/m³ el 2026-04-09.",
+            "eu": "Fitxak 34 µg/m³ adierazten du 2026-04-09 egunean."
+          }
+        },
+        {
+          "id": "aire-g4-c04-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c04",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la variación porcentual de 2026-04-08 a 2026-04-10, redondeada al entero de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren lehen egunetik hirugarrenera ehuneko-aldaketa, zenbaki osora biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "57 %",
+              "67 %",
+              "77 %"
+            ],
+            "eu": [
+              "57 %",
+              "67 %",
+              "77 %"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 21, 34, 35 µg/m³. El resultado es 67 %.",
+            "eu": "21, 34, 35 µg/m³ balioak erabilita, emaitza 67 % da."
+          }
+        },
+        {
+          "id": "aire-g4-c04-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c04",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Describen estos días en esta estación, no toda la ciudad",
+              "Prueban la causa exacta del cambio",
+              "Demuestran el mismo patrón durante todo el año"
+            ],
+            "eu": [
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa",
+              "Aldaketaren kausa zehatza frogatzen dute",
+              "Urte osoan eredu bera dagoela frogatzen dute"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g4-c05-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-05-23?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-05-23 datari?"
+          },
+          "opciones": {
+            "es": [
+              "27 µg/m³",
+              "31 µg/m³",
+              "25 µg/m³"
+            ],
+            "eu": [
+              "27 µg/m³",
+              "31 µg/m³",
+              "25 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 31 µg/m³ el 2026-05-23.",
+            "eu": "Fitxak 31 µg/m³ adierazten du 2026-05-23 egunean."
+          }
+        },
+        {
+          "id": "aire-g4-c05-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c05",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la variación porcentual de 2026-05-21 a 2026-05-23, redondeada al entero de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren lehen egunetik hirugarrenera ehuneko-aldaketa, zenbaki osora biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "24 %",
+              "34 %",
+              "14 %"
+            ],
+            "eu": [
+              "24 %",
+              "34 %",
+              "14 %"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 25, 27, 31 µg/m³. El resultado es 24 %.",
+            "eu": "25, 27, 31 µg/m³ balioak erabilita, emaitza 24 % da."
+          }
+        },
+        {
+          "id": "aire-g4-c05-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c05",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "Solo el color del gráfico",
+              "La opinión de una persona sin fecha",
+              "Meteorología y otras mediciones comparables"
+            ],
+            "eu": [
+              "Grafikoaren kolorea bakarrik",
+              "Datarik gabeko pertsona baten iritzia",
+              "Meteorologia eta beste neurketa alderagarri batzuk"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g4-c06-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-06-21?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-06-21 datari?"
+          },
+          "opciones": {
+            "es": [
+              "13 µg/m³",
+              "19 µg/m³",
+              "29 µg/m³"
+            ],
+            "eu": [
+              "13 µg/m³",
+              "19 µg/m³",
+              "29 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 13 µg/m³ el 2026-06-21.",
+            "eu": "Fitxak 13 µg/m³ adierazten du 2026-06-21 egunean."
+          }
+        },
+        {
+          "id": "aire-g4-c06-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c06",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la variación porcentual de 2026-06-21 a 2026-06-23, redondeada al entero de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren lehen egunetik hirugarrenera ehuneko-aldaketa, zenbaki osora biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "133 %",
+              "113 %",
+              "123 %"
+            ],
+            "eu": [
+              "133 %",
+              "113 %",
+              "123 %"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 13, 19, 29 µg/m³. El resultado es 123 %.",
+            "eu": "13, 19, 29 µg/m³ balioak erabilita, emaitza 123 % da."
+          }
+        },
+        {
+          "id": "aire-g4-c06-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c06",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel propone extrapolar estas tres fechas a todo Vitoria-Gasteiz. ¿Qué debemos comprobar antes?",
+            "eu": "Mikelek hiru data hauek Gasteiz osora orokortu nahi ditu. Zer egiaztatu behar dugu lehenago?"
+          },
+          "opciones": {
+            "es": [
+              "Que las tres fechas basten sin más comprobaciones",
+              "La representatividad de la estación y más fechas",
+              "Que el gráfico tenga colores llamativos"
+            ],
+            "eu": [
+              "Hiru datak nahikoak direla egiaztapenik gabe",
+              "Estazioaren adierazgarritasuna eta data gehiago",
+              "Grafikoak kolore deigarriak izatea"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g4-c07-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-07-07?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-07-07 datari?"
+          },
+          "opciones": {
+            "es": [
+              "43 µg/m³",
+              "22 µg/m³",
+              "34 µg/m³"
+            ],
+            "eu": [
+              "43 µg/m³",
+              "22 µg/m³",
+              "34 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 34 µg/m³ el 2026-07-07.",
+            "eu": "Fitxak 34 µg/m³ adierazten du 2026-07-07 egunean."
+          }
+        },
+        {
+          "id": "aire-g4-c07-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c07",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la variación porcentual de 2026-07-06 a 2026-07-08, redondeada al entero de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren lehen egunetik hirugarrenera ehuneko-aldaketa, zenbaki osora biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "85 %",
+              "95 %",
+              "105 %"
+            ],
+            "eu": [
+              "85 %",
+              "95 %",
+              "105 %"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 22, 34, 43 µg/m³. El resultado es 95 %.",
+            "eu": "22, 34, 43 µg/m³ balioak erabilita, emaitza 95 % da."
+          }
+        },
+        {
+          "id": "aire-g4-c07-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c07",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Describen estos días en esta estación, no toda la ciudad",
+              "Prueban la causa exacta del cambio",
+              "Demuestran el mismo patrón durante todo el año"
+            ],
+            "eu": [
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa",
+              "Aldaketaren kausa zehatza frogatzen dute",
+              "Urte osoan eredu bera dagoela frogatzen dute"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g4-c08-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-08-12?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-08-12 datari?"
+          },
+          "opciones": {
+            "es": [
+              "4 µg/m³",
+              "9 µg/m³",
+              "16 µg/m³"
+            ],
+            "eu": [
+              "4 µg/m³",
+              "9 µg/m³",
+              "16 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 9 µg/m³ el 2026-08-12.",
+            "eu": "Fitxak 9 µg/m³ adierazten du 2026-08-12 egunean."
+          }
+        },
+        {
+          "id": "aire-g4-c08-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c08",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la variación porcentual de 2026-08-10 a 2026-08-12, redondeada al entero de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren lehen egunetik hirugarrenera ehuneko-aldaketa, zenbaki osora biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "0 %",
+              "10 %",
+              "-10 %"
+            ],
+            "eu": [
+              "0 %",
+              "10 %",
+              "-10 %"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 9, 9, 9 µg/m³. El resultado es 0 %.",
+            "eu": "9, 9, 9 µg/m³ balioak erabilita, emaitza 0 % da."
+          }
+        },
+        {
+          "id": "aire-g4-c08-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c08",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "Solo el color del gráfico",
+              "La opinión de una persona sin fecha",
+              "Meteorología y otras mediciones comparables"
+            ],
+            "eu": [
+              "Grafikoaren kolorea bakarrik",
+              "Datarik gabeko pertsona baten iritzia",
+              "Meteorologia eta beste neurketa alderagarri batzuk"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g4-c09-l",
+          "fase": "investigacion",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-09-22?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-09-22 datari?"
+          },
+          "opciones": {
+            "es": [
+              "17 µg/m³",
+              "19 µg/m³",
+              "21 µg/m³"
+            ],
+            "eu": [
+              "17 µg/m³",
+              "19 µg/m³",
+              "21 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 17 µg/m³ el 2026-09-22.",
+            "eu": "Fitxak 17 µg/m³ adierazten du 2026-09-22 egunean."
+          }
+        },
+        {
+          "id": "aire-g4-c09-m",
+          "fase": "investigacion",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c09",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la variación porcentual de 2026-09-22 a 2026-09-24, redondeada al entero de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren lehen egunetik hirugarrenera ehuneko-aldaketa, zenbaki osora biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "34 %",
+              "14 %",
+              "24 %"
+            ],
+            "eu": [
+              "34 %",
+              "14 %",
+              "24 %"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 17, 19, 21 µg/m³. El resultado es 24 %.",
+            "eu": "17, 19, 21 µg/m³ balioak erabilita, emaitza 24 % da."
+          }
+        },
+        {
+          "id": "aire-g4-c09-c",
+          "fase": "investigacion",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c09",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "El ayuntamiento pide una recomendación. ¿Qué decisión está mejor justificada con estas tres mediciones?",
+            "eu": "Udalak gomendio bat eskatu du. Zein erabaki dago hobekien justifikatuta hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Declarar que el aire de toda la ciudad tuvo idéntico valor",
+              "Investigar más fechas y posibles factores antes de atribuir causas",
+              "Afirmar que una sola fuente causó el cambio"
+            ],
+            "eu": [
+              "Hiri osoko aireak balio bera izan zuela adieraztea",
+              "Data eta faktore gehiago ikertzea kausak egotzi aurretik",
+              "Iturri bakar batek aldaketa eragin zuela baieztatzea"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        }
+      ],
+      "transferencia": [
+        {
+          "id": "aire-g4-c10-l",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-10-15?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-10-15 datari?"
+          },
+          "opciones": {
+            "es": [
+              "22 µg/m³",
+              "44 µg/m³",
+              "57 µg/m³"
+            ],
+            "eu": [
+              "22 µg/m³",
+              "44 µg/m³",
+              "57 µg/m³"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "La ficha indica 57 µg/m³ el 2026-10-15.",
+            "eu": "Fitxak 57 µg/m³ adierazten du 2026-10-15 egunean."
+          }
+        },
+        {
+          "id": "aire-g4-c10-m",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c10",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la variación porcentual de 2026-10-14 a 2026-10-16, redondeada al entero de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren lehen egunetik hirugarrenera ehuneko-aldaketa, zenbaki osora biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "-60 %",
+              "-50 %",
+              "-40 %"
+            ],
+            "eu": [
+              "-60 %",
+              "-50 %",
+              "-40 %"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 44, 57, 22 µg/m³. El resultado es -50 %.",
+            "eu": "44, 57, 22 µg/m³ balioak erabilita, emaitza -50 % da."
+          }
+        },
+        {
+          "id": "aire-g4-c10-c",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c10",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane pregunta: ¿qué conclusión se puede defender con estas tres mediciones?",
+            "eu": "Anek galdetu du: zein ondorio defenda daiteke hiru neurketa hauekin?"
+          },
+          "opciones": {
+            "es": [
+              "Describen estos días en esta estación, no toda la ciudad",
+              "Prueban la causa exacta del cambio",
+              "Demuestran el mismo patrón durante todo el año"
+            ],
+            "eu": [
+              "Estazio honetako egun hauek deskribatzen dituzte, ez hiri osoa",
+              "Aldaketaren kausa zehatza frogatzen dute",
+              "Urte osoan eredu bera dagoela frogatzen dute"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g4-c11-l",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de PM10. ¿Qué valor corresponde al 2026-11-07?",
+            "eu": "Anek PM10ren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-11-07 datari?"
+          },
+          "opciones": {
+            "es": [
+              "27 µg/m³",
+              "22 µg/m³",
+              "20 µg/m³"
+            ],
+            "eu": [
+              "27 µg/m³",
+              "22 µg/m³",
+              "20 µg/m³"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "La ficha indica 22 µg/m³ el 2026-11-07.",
+            "eu": "Fitxak 22 µg/m³ adierazten du 2026-11-07 egunean."
+          }
+        },
+        {
+          "id": "aire-g4-c11-m",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c11",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la variación porcentual de 2026-11-05 a 2026-11-07, redondeada al entero de PM10. ¿Qué resultado obtiene?",
+            "eu": "Mikelek PM10ren lehen egunetik hirugarrenera ehuneko-aldaketa, zenbaki osora biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "10 %",
+              "20 %",
+              "0 %"
+            ],
+            "eu": [
+              "10 %",
+              "20 %",
+              "0 %"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 20, 27, 22 µg/m³. El resultado es 10 %.",
+            "eu": "20, 27, 22 µg/m³ balioak erabilita, emaitza 10 % da."
+          }
+        },
+        {
+          "id": "aire-g4-c11-c",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c11",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel observa diferencias entre días. ¿Qué dato adicional ayudaría a investigar las causas?",
+            "eu": "Mikelek egunen arteko aldeak ikusi ditu. Zer datu osagarrik lagunduko luke kausak ikertzen?"
+          },
+          "opciones": {
+            "es": [
+              "Solo el color del gráfico",
+              "La opinión de una persona sin fecha",
+              "Meteorología y otras mediciones comparables"
+            ],
+            "eu": [
+              "Grafikoaren kolorea bakarrik",
+              "Datarik gabeko pertsona baten iritzia",
+              "Meteorologia eta beste neurketa alderagarri batzuk"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        },
+        {
+          "id": "aire-g4-c12-l",
+          "fase": "transferencia",
+          "competencia": "lectura",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Ane encontró tres registros de NOx. ¿Qué valor corresponde al 2026-12-01?",
+            "eu": "Anek NOxren hiru erregistro aurkitu ditu. Zein balio dagokio 2026-12-01 datari?"
+          },
+          "opciones": {
+            "es": [
+              "75 µg/m³",
+              "48 µg/m³",
+              "65 µg/m³"
+            ],
+            "eu": [
+              "75 µg/m³",
+              "48 µg/m³",
+              "65 µg/m³"
+            ]
+          },
+          "respuesta": 0,
+          "retroalimentacion": {
+            "es": "La ficha indica 75 µg/m³ el 2026-12-01.",
+            "eu": "Fitxak 75 µg/m³ adierazten du 2026-12-01 egunean."
+          }
+        },
+        {
+          "id": "aire-g4-c12-m",
+          "fase": "transferencia",
+          "competencia": "matematicas",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c12",
+          "personaje": "mikel",
+          "pregunta": {
+            "es": "Mikel necesita calcular la variación porcentual de 2026-12-01 a 2026-12-03, redondeada al entero de NOx. ¿Qué resultado obtiene?",
+            "eu": "Mikelek NOxren lehen egunetik hirugarrenera ehuneko-aldaketa, zenbaki osora biribilduta kalkulatu behar du. Zein da emaitza?"
+          },
+          "opciones": {
+            "es": [
+              "-3 %",
+              "-23 %",
+              "-13 %"
+            ],
+            "eu": [
+              "-3 %",
+              "-23 %",
+              "-13 %"
+            ]
+          },
+          "respuesta": 2,
+          "retroalimentacion": {
+            "es": "Se utilizan los valores 75, 48, 65 µg/m³. El resultado es -13 %.",
+            "eu": "75, 48, 65 µg/m³ balioak erabilita, emaitza -13 % da."
+          }
+        },
+        {
+          "id": "aire-g4-c12-c",
+          "fase": "transferencia",
+          "competencia": "ciencias",
+          "dificultad": 4,
+          "caso_id": "aire-2026-c12",
+          "personaje": "ane",
+          "pregunta": {
+            "es": "Mikel propone extrapolar estas tres fechas a todo Vitoria-Gasteiz. ¿Qué debemos comprobar antes?",
+            "eu": "Mikelek hiru data hauek Gasteiz osora orokortu nahi ditu. Zer egiaztatu behar dugu lehenago?"
+          },
+          "opciones": {
+            "es": [
+              "Que las tres fechas basten sin más comprobaciones",
+              "La representatividad de la estación y más fechas",
+              "Que el gráfico tenga colores llamativos"
+            ],
+            "eu": [
+              "Hiru datak nahikoak direla egiaztapenik gabe",
+              "Estazioaren adierazgarritasuna eta data gehiago",
+              "Grafikoak kolore deigarriak izatea"
+            ]
+          },
+          "respuesta": 1,
+          "retroalimentacion": {
+            "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
+            "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
+          }
+        }
+      ],
+      "reglas_partida": {
+        "diagnostico": 3,
+        "investigacion": 6,
+        "transferencia": 3,
+        "decision_ciudadana": "aire-g4-c09-c"
+      }
+    }
+  }
+}
