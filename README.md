@@ -1,4 +1,4 @@
-# ERRONKA.AI · versión modular responsive
+# ERRONKA · versión modular responsive
 
 ## Inicio
 `npm install` y `npm start` (Angular 19, Ionic 8).

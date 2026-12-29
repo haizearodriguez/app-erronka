@@ -5,6 +5,7 @@ import { AdventureService } from "../services/adventure.service";
 import { ProgressService } from "../services/progress.service";
 import { PreferencesService } from "../services/preferences.service";
 import { Save } from "../models/adventure.model";
+import { CourseSelectorComponent } from "../components/course-selector.component";
 
 type Area = "lectura" | "matematicas" | "ciencias";
 
@@ -20,9 +21,14 @@ interface AreaMetric {
 @Component({
   selector: "app-progress",
   standalone: true,
-  imports: [NgFor, NgIf],
+  imports: [NgFor, NgIf, CourseSelectorComponent],
   template: `
     <section class="learning-progress">
+
+      <!-- SELECTOR DE CURSO COMPARTIDO CON INICIO -->
+      <div class="progress-course-selector">
+        <app-course-selector></app-course-selector>
+      </div>
 
       <!-- VISTA GENERAL -->
       <ng-container *ngIf="!selected; else adventureDetail">

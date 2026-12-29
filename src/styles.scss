@@ -196,6 +196,25 @@ ion-content {
   font-size: 13px;
   font-weight: 700;
 }
+.home-catalog .course-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.home-catalog .course-options button {
+  min-height: 30px;
+  padding: 5px 10px;
+  border: 1px solid #111;
+  border-radius: 4px;
+  background: #fff;
+  color: #111;
+  font-size: 12px;
+  font-weight: 600;
+}
+.home-catalog .course-options button.selected {
+  background: #111;
+  color: #fff;
+}
 .home-catalog .cards {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -280,6 +299,11 @@ ion-content {
   line-height: 1.4;
 }
 
+.immersive-card:hover .immersive-action {
+  background: #111;
+  color: #fff;
+}
+
 /* Páginas y componentes genéricos */
 .page {
   width: 100%;
@@ -296,6 +320,36 @@ ion-content {
 .page > p {
   font-size: 19px;
   line-height: 1.6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.choices button,
+.primary {
+  padding: 18px;
+  border: 1.5px solid #111;
+  border-radius: 12px;
+  background: #fff;
+  color: #111;
+  text-align: left;
+  font-size: 17px;
+  line-height: 1.4;
+}
+.choices button:hover,
+.primary {
+  background: var(--erronka-lime);
 }
 
 
@@ -354,19 +408,27 @@ footer {
   line-height: 1.5;
 }
 
+.chat-line-student .chat-message-body {
+  background: #e8f4c9;
+}
 
 
 
 
+
+.resume-card,
 .result-card {
   padding: 24px;
   border-radius: 16px;
   background: #f6f5e8;
 }
+.resume-card h2,
 .result-card h2 {
   font-size: 25px;
 }
-.result-card button {
+.resume-card button,
+.result-card button,
+.conversation > .primary {
   display: inline-block;
   margin: 12px 10px 0 0;
   border: 1px solid #111;
@@ -374,6 +436,9 @@ footer {
   padding: 12px 18px;
   font-size: 16px;
   font-weight: 700;
+}
+.resume-card .secondary {
+  background: #fff;
 }
 
 
@@ -406,6 +471,18 @@ footer {
 }
 .investigation-title span {
   font-size: 13px;
+}
+
+
+
+
+
+
+.phase-node.active .phase-dot {
+  background: #111;
+}
+.phase-node.completed small {
+  font-weight: 700;
 }
 .finish-link {
   background: none;
@@ -509,6 +586,12 @@ footer {
   background: #dff2d9;
 }
 
+
+.investigation-choices .chosen .choice-letter {
+  background: #111;
+  color: #fff;
+}
+
 .investigation-actions {
   display: flex;
   justify-content: flex-end;
@@ -532,6 +615,18 @@ footer {
 }
 .investigation-actions .show-evidence {
   display: none;
+}
+.investigation-actions .next-challenge {
+  min-height: 44px;
+  padding: 12px 20px;
+  background: #111;
+  color: #fff;
+  border-radius: 8px;
+}
+.investigation-actions .next-challenge:disabled {
+  background: #eee;
+  color: #888;
+  cursor: not-allowed;
 }
 
 /* Mi progreso: vista global y detalle de aventura */
@@ -927,6 +1022,19 @@ footer {
     align-items: stretch;
     width: 100%;
     gap: 12px;
+  }
+  .home-catalog .course-options {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: 100%;
+    gap: 6px;
+  }
+  .home-catalog .course-options button {
+    width: 100%;
+    min-width: 0;
+    padding: 9px 3px;
+    font-size: 11px;
+    white-space: nowrap;
   }
   .home-catalog .course-selector > span {
     text-align: left;
@@ -1335,6 +1443,25 @@ footer {
   font-size: 11px;
   font-weight: 400;
 }
+.pdf-home .course-options {
+  gap: 7px;
+}
+.pdf-home .course-options button {
+  min-width: 58px;
+  min-height: 34px;
+  padding: 6px 9px;
+  border: 1px solid #222;
+  border-radius: 0;
+  background: #fff;
+  color: #111;
+  font-size: 10px;
+  font-weight: 500;
+}
+.pdf-home .course-options button.selected {
+  border-width: 2px;
+  background: #fff;
+  color: #111;
+}
 .pdf-home .cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1417,6 +1544,16 @@ footer {
   font-size: 11px;
   line-height: 1.25;
 }
+.pdf-home .immersive-action {
+  min-height: 25px;
+  margin-top: auto;
+  padding: 5px 9px;
+  border-radius: 20px;
+  background: #fff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+}
 
 /* Tarjetas alineadas y uniformes */
 .pdf-home .cards {
@@ -1481,6 +1618,11 @@ footer {
 .pdf-home .immersive-content p {
   font-size: 10px;
   margin: 3px 0 7px;
+}
+
+.pdf-home .immersive-action {
+  min-height: 22px;
+  padding: 4px 9px;
 }
 
 /* Centrar títulos y descripciones de las tarjetas */
@@ -1570,6 +1712,31 @@ footer {
 }
 
 /* Contenido de la tarjeta */
+
+.pdf-home .course-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 17px 19px;
+  text-align: left;
+}
+
+.pdf-home .course-label {
+  font-size: 9px;
+  color: #888;
+  letter-spacing: .07em;
+}
+
+.pdf-home .course-card-content strong {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.pdf-home .course-card-content .adventure-count {
+  font-size: 11px;
+  color: #777;
+}
 
 /* TARJETA PRINCIPAL DE AVENTURAS */
 
@@ -3550,6 +3717,85 @@ footer {
   font-size: 12px !important;
 }
 
+/* ==========================================
+   ERRONKA · SELECTOR DE CURSO EN PROGRESO
+========================================== */
+
+.learning-progress > .progress-course-selector {
+  grid-column: 1 / -1 !important;
+  grid-row: 1 !important;
+
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 auto 38px !important;
+}
+
+.learning-progress > .progress-course-selector .course-selector-card {
+  width: 100% !important;
+  max-width: 650px !important;
+  margin: 0 auto !important;
+}
+
+.learning-progress > .progress-course-selector .course-tabs {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  width: 100% !important;
+}
+
+.learning-progress > .progress-course-selector .course-tabs button {
+  height: 44px !important;
+  font-size: 12px !important;
+}
+
+@media (max-width: 760px) {
+  .learning-progress > .progress-course-selector {
+    margin-bottom: 26px !important;
+  }
+
+  .learning-progress > .progress-course-selector .course-selector-card {
+    max-width: 100% !important;
+  }
+}
+
+/* ERRONKA - Anchura definitiva del selector en Progreso */
+
+.learning-progress > .progress-course-selector {
+  display: flex !important;
+  justify-content: center !important;
+  width: 100% !important;
+}
+
+.learning-progress > .progress-course-selector app-course-selector {
+  display: block !important;
+  flex: 0 1 650px !important;
+  width: 650px !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+}
+
+.learning-progress > .progress-course-selector .course-selector-card {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+}
+
+.learning-progress > .progress-course-selector .course-tabs {
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 700px) {
+  .learning-progress > .progress-course-selector app-course-selector {
+    flex-basis: 100% !important;
+    width: 100% !important;
+  }
+}
+
 /* Página 4 — Recursos: cuatro bloques de texto flotantes y dos plantas */
 .pdf-resources {
   position: relative;
@@ -3746,6 +3992,13 @@ footer {
   .pdf-home .course-selector {
     align-items: stretch;
   }
+  .pdf-home .course-options {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .pdf-home .course-options button {
+    min-width: 0;
+  }
   .pdf-home .cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -3847,5 +4100,227 @@ footer {
   }
   .pdf-steps strong {
     font-size: 15px;
+  }
+}
+
+/* =========================================
+   SELECTOR DE CURSO EN MI PROGRESO
+   Reutiliza el mismo componente y estado que Inicio.
+========================================= */
+
+/* Panel único de Mi Progreso: el selector queda integrado arriba */
+.progress-panel {
+  width: 100%;
+  padding: clamp(18px, 2.2vw, 30px);
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.045);
+}
+
+.progress-course-selector {
+  display: flex;
+  justify-content: stretch;
+  width: 100%;
+  margin: 0 0 38px;
+}
+
+.progress-course-selector .course-selector-card {
+  width: 100%;
+  max-width: none;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 17px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.progress-course-selector .course-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+  padding: 8px;
+  background: #f5f5f5;
+  border: 1px solid #eee;
+  border-radius: 17px;
+}
+
+.progress-course-selector .course-tabs button {
+  position: relative;
+  height: 39px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #777;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.progress-course-selector .course-tabs button.selected {
+  background: #fff;
+  color: #171717;
+  font-weight: 700;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+}
+
+.progress-course-selector .course-tabs button:focus-visible {
+  outline: 2px solid #079f5a;
+  outline-offset: 2px;
+}
+
+@media (max-width: 620px) {
+  .progress-course-selector {
+    margin-bottom: 26px;
+  }
+}
+
+
+/* Corrección de estructura: selector y contenido de progreso */
+.learning-progress {
+  display: grid !important;
+  grid-template-columns: minmax(250px, 0.75fr) minmax(0, 2fr) !important;
+  column-gap: clamp(28px, 4vw, 55px) !important;
+  row-gap: 28px !important;
+  align-items: start !important;
+  width: min(100% - 48px, 1250px) !important;
+  max-width: 1250px !important;
+  margin: 38px auto 60px !important;
+  box-sizing: border-box !important;
+}
+
+.learning-progress > .progress-course-selector {
+  grid-column: 1 / -1 !important;
+  grid-row: 1 !important;
+  width: 100% !important;
+  margin: 0 0 8px !important;
+}
+
+.learning-progress > .progress-course-selector .course-selector-card {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+.learning-progress > .learning-progress-head {
+  grid-column: 1 !important;
+  grid-row: 2 !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+.learning-progress > .learning-section[aria-labelledby="global-competences"] {
+  grid-column: 2 !important;
+  grid-row: 2 !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+.learning-progress > .learning-section[aria-labelledby="my-adventures"] {
+  grid-column: 1 / -1 !important;
+  grid-row: 3 !important;
+  min-width: 0 !important;
+  margin: 28px 0 0 !important;
+}
+
+.learning-progress > .learning-section[aria-labelledby="my-adventures"] .learning-section-heading {
+  display: flex !important;
+}
+
+.learning-progress .global-competence-grid {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  margin: 0 !important;
+  gap: 0 !important;
+}
+
+.learning-progress .global-competence-card {
+  display: grid !important;
+  grid-template-columns: minmax(100px, 0.8fr) minmax(0, 1.8fr) auto !important;
+  align-items: center !important;
+  width: 100% !important;
+  min-height: 78px !important;
+  padding: 12px 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid #e5e5e5 !important;
+  border-radius: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.learning-progress .global-competence-card h3 {
+  font-size: 15px !important;
+}
+
+.learning-progress .global-competence-card p {
+  margin: 0 !important;
+  font-size: 12px !important;
+}
+
+.learning-progress .global-percent {
+  position: static !important;
+  display: block !important;
+  width: auto !important;
+  height: auto !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #111 !important;
+  box-shadow: none !important;
+  font-size: 13px !important;
+}
+
+.learning-progress .global-competence-card .learning-meter {
+  display: none !important;
+}
+
+.learning-progress .learning-adventures {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  width: 100% !important;
+}
+
+.learning-progress .learning-adventure-card {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 88px !important;
+  padding: 14px !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 760px) {
+  .learning-progress {
+    display: block !important;
+    width: min(100% - 32px, 600px) !important;
+    margin: 24px auto 40px !important;
+  }
+
+  .learning-progress > .progress-course-selector {
+    margin-bottom: 28px !important;
+  }
+
+  .learning-progress > .learning-progress-head {
+    margin-bottom: 24px !important;
+  }
+
+  .learning-progress > .learning-section[aria-labelledby="global-competences"] {
+    margin-bottom: 36px !important;
+  }
+
+  .learning-progress .global-competence-grid {
+    margin: 0 !important;
+  }
+
+  .learning-progress .learning-adventures {
+    grid-template-columns: 1fr !important;
+  }
+
+  .learning-progress .global-competence-card {
+    grid-template-columns: minmax(95px, 0.8fr) minmax(0, 1.8fr) auto !important;
   }
 }
