@@ -16,6 +16,7 @@ import { PreferencesService } from "../services/preferences.service";
 import { ProgressService } from "../services/progress.service";
 import { NarrativeService } from "../services/narrative.service";
 import { I18nService } from "../services/i18n.service";
+import { ArabicHintsService } from "../services/arabic-hints.service";
 import { ChatMessageComponent } from "../components/chat-message.component";
 import { ChatLine } from "../models/chat.model";
 import { Question, Save } from "../models/adventure.model";
@@ -207,6 +208,53 @@ import { Question, Save } from "../models/adventure.model";
 
       .question-actions {
         border-top: 1px solid rgba(255, 255, 255, 0.25);
+      }
+
+      .question-actions {
+        justify-content: flex-end;
+      }
+
+      .arabic-hint-panel {
+        margin-top: 12px;
+        padding: 14px 16px;
+        border: 1px solid #d8e6ee;
+        border-radius: 12px;
+        background: #f3f8fb;
+        color: #172b3a;
+      }
+
+      .arabic-hint-item + .arabic-hint-item {
+        margin-top: 12px;
+        padding-top: 12px;
+        border-top: 1px solid #d8e6ee;
+      }
+
+      .arabic-hint-label {
+        margin: 0 0 8px;
+        color: #426174;
+        font-size: 11px;
+        font-weight: 700;
+      }
+
+      .arabic-hint-text {
+        margin: 0;
+        direction: rtl;
+        text-align: right;
+        unicode-bidi: plaintext;
+        font-size: 17px;
+        line-height: 1.8;
+      }
+
+      .arabic-hint-next {
+        margin-top: 10px;
+        border: 0;
+        padding: 0;
+        background: transparent;
+        color: #17658b;
+        font: inherit;
+        font-size: 12px;
+        font-weight: 700;
+        cursor: pointer;
       }
 
       /* =================================
@@ -462,6 +510,20 @@ import { Question, Save } from "../models/adventure.model";
                 *ngIf="!checked"
                 type="button"
                 class="lesson-btn"
+                [disabled]="hintLevel >= 2"
+                [attr.aria-expanded]="hintLevel > 0"
+                aria-controls="arabic-hint-panel"
+                (click)="showArabicHint()"
+              >
+                {{ hintLevel === 0
+                  ? 'التلميح الأول · Pista 1'
+                  : 'التلميح الثاني · Pista 2' }}
+              </button>
+
+              <button
+                *ngIf="!checked"
+                type="button"
+                class="lesson-btn"
                 [disabled]="selected === null"
                 (click)="check()"
               >
@@ -478,6 +540,24 @@ import { Question, Save } from "../models/adventure.model";
               </button>
 
             </div>
+
+            <section
+              *ngIf="hintLevel > 0 && !checked"
+              id="arabic-hint-panel"
+              class="arabic-hint-panel"
+              lang="ar"
+              dir="rtl"
+              aria-live="polite"
+            >
+              <div class="arabic-hint-item">
+                <p class="arabic-hint-label">التلميح الأول · Pista 1</p>
+                <p class="arabic-hint-text">{{ firstArabicHint }}</p>
+              </div>
+              <div class="arabic-hint-item" *ngIf="hintLevel >= 2">
+                <p class="arabic-hint-label">التلميح الثاني · Pista 2</p>
+                <p class="arabic-hint-text">{{ secondArabicHint }}</p>
+              </div>
+            </section>
 
           </article>
 
@@ -653,6 +733,7 @@ export class AdventurePage implements OnChanges {
   readonly progress = inject(ProgressService);
   readonly narrative = inject(NarrativeService);
   readonly i18n = inject(I18nService);
+  readonly arabicHints = inject(ArabicHintsService);
 
   mode: "intro" | "resume" | "playing" | "done" = "intro";
 
@@ -663,6 +744,7 @@ export class AdventurePage implements OnChanges {
 
   selected: number | null = null;
   checked = false;
+  hintLevel = 0;
 
   readonly letters = ["A", "B", "C", "D"];
 
@@ -832,6 +914,22 @@ export class AdventurePage implements OnChanges {
   // COMPROBAR RESPUESTA
   // =================================
 
+  get firstArabicHint(): string {
+    const question = this.questions[this.step];
+    return question ? this.arabicHints.getHints(this.id, question).first : "";
+  }
+
+  get secondArabicHint(): string {
+    const question = this.questions[this.step];
+    return question ? this.arabicHints.getHints(this.id, question).second : "";
+  }
+
+  showArabicHint() {
+    if (this.mode !== "playing" || this.checked || this.hintLevel >= 2) return;
+    this.hintLevel++;
+    this.scrollDown();
+  }
+
   get isCorrect() {
     return this.selected === this.questions[this.step]?.respuesta;
   }
@@ -868,6 +966,7 @@ export class AdventurePage implements OnChanges {
 
     this.selected = null;
     this.checked = false;
+    this.hintLevel = 0;
     this.evidenceOpen = false;
 
     this.answers = [...(saved?.answers || [])];
@@ -911,6 +1010,7 @@ export class AdventurePage implements OnChanges {
       this.mode = "playing";
       this.selected = null;
       this.checked = false;
+      this.hintLevel = 0;
 
     }
 
@@ -1019,6 +1119,7 @@ export class AdventurePage implements OnChanges {
 
     this.selected = null;
     this.checked = false;
+    this.hintLevel = 0;
 
     if (this.step >= this.questions.length) {
       this.mode = "done";
