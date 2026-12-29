@@ -1489,11 +1489,13 @@ footer {
   font-weight: 700;
 }
 .lesson-option:hover:not(:disabled) {
-  background: #f7f7f7;
+  border: none;
+  background: var(--adventure-green-light);
 }
 .lesson-option.selected {
-  border-color: #9dba1f;
-  background: #f3fbd0;
+  border: none;
+  background: var(--adventure-green-light);
+  box-shadow: none;
 }
 .lesson-option.correct {
   border-color: #2e7d45;
@@ -1570,5 +1572,20 @@ footer {
   }
 }
 
+/* Quitar bordes y contornos de las opciones */
+.investigation-chat .lesson-option,
+.investigation-chat .lesson-option:hover,
+.investigation-chat .lesson-option:focus,
+.investigation-chat .lesson-option:focus-visible,
+.investigation-chat .lesson-option.selected {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Mantener el color de selección */
+.investigation-chat .lesson-option.selected {
+  background: #f2f8c9;
+}
 
 @import './erronka-pdf-overrides.scss';

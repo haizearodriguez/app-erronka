@@ -669,6 +669,922 @@ footer {
   color: #777;
 }
 
+
+/* ==========================================
+   ERRONKA · SISTEMA VISUAL DE AVENTURAS
+   ========================================== */
+
+.investigation-screen {
+  --adventure-green: #079f5a;
+  --adventure-green-light: #e5f5e7;
+  --adventure-yellow: #e5f06a;
+  --adventure-cream: #fff9f0;
+  --adventure-ink: #171717;
+  --adventure-muted: #777;
+  --adventure-line: #e5e5e5;
+
+  width: min(100% - 48px, 1320px);
+  max-width: 1320px;
+  min-height: 0;
+  margin: 24px auto 0;
+  color: var(--adventure-ink);
+  font-family: "DM Sans", sans-serif;
+}
+
+/* CABECERA */
+
+.investigation-top {
+  display: grid !important;
+  grid-template-columns: minmax(250px, 1fr)
+    minmax(300px, 1.3fr) auto;
+  align-items: center;
+  gap: 35px;
+  padding: 18px 0 30px;
+}
+
+.investigation-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.investigation-title strong {
+  font-family: "FF Providence Sans", cursive !important;
+  font-size: clamp(25px, 2.4vw, 34px) !important;
+  font-weight: 400 !important;
+  line-height: 1.2;
+}
+
+.investigation-title span {
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  color: var(--adventure-muted);
+}
+
+/* PROGRESO SUPERIOR */
+
+.lesson-progress {
+  display: grid !important;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 8px 12px;
+  width: 100%;
+  max-width: none;
+}
+
+.lesson-progress small {
+  grid-column: 1;
+  grid-row: 1;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+}
+
+.lesson-progress strong {
+  grid-column: 2;
+  grid-row: 1;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.lesson-bar {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  height: 7px !important;
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--adventure-yellow) !important;
+}
+
+.lesson-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 20px;
+  background: var(--adventure-green) !important;
+}
+
+.finish-link {
+  border: 0;
+  background: transparent;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* DISTRIBUCIÓN PRINCIPAL */
+
+.investigation-body {
+  display: grid !important;
+  grid-template-columns: minmax(230px, 0.75fr)
+    minmax(0, 1.8fr);
+  align-items: start;
+  gap: clamp(25px, 3vw, 45px);
+  min-height: 0;
+  overflow: visible;
+}
+
+/* TARJETA DE EVIDENCIAS */
+
+.investigation-evidence {
+  display: block;
+  height: auto;
+  padding: 12px;
+  overflow: visible;
+  border: 0;
+  border-radius: 12px;
+  background: var(--adventure-green);
+}
+
+.evidence-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 3px 12px;
+}
+
+.evidence-head h2 {
+  margin: 0;
+  color: white;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.evidence-close {
+  color: white;
+  border: 0;
+  background: transparent;
+}
+
+.evidence-sheet {
+  padding: 14px;
+  border-radius: 9px;
+  background: white;
+}
+
+.evidence-sheet h3 {
+  margin: 0 0 12px;
+  color: var(--adventure-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.evidence-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  min-height: 31px;
+  margin-bottom: 5px;
+  padding: 7px 9px;
+  border-radius: 5px;
+  background: #f2f2f2;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+}
+
+.evidence-row span {
+  min-width: 0;
+}
+
+.evidence-row strong {
+  flex-shrink: 0;
+  font-weight: 600;
+}
+
+.evidence-sheet a {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--adventure-green);
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+}
+
+/* CONVERSACIÓN */
+
+.investigation-chat {
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  padding: 0;
+  overflow: visible;
+  font-family: "DM Sans", sans-serif;
+}
+
+.investigation-chat .chat-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.investigation-chat .chat-avatar {
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  overflow: hidden;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.investigation-chat .chat-message-body {
+  flex: 1;
+  max-width: 100%;
+  padding: 11px 15px;
+  border-radius: 12px;
+  background: var(--adventure-cream);
+}
+
+.investigation-chat .chat-message-body strong {
+  display: block;
+  margin-bottom: 3px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.investigation-chat .chat-message-body p {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* RESPUESTAS */
+
+.investigation-question {
+  margin: 18px 0 15px 44px;
+  padding: 15px;
+  border-radius: 12px;
+  background: var(--adventure-cream);
+}
+
+.investigation-question h2 {
+  margin: 0 0 15px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* IMPORTANTE: nombres reales del HTML */
+
+.lesson-options {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.lesson-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: white;
+  color: var(--adventure-ink);
+  text-align: left;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background .2s, border-color .2s;
+}
+
+.lesson-option:hover:not(:disabled) {
+  border-color: var(--adventure-green);
+  background: var(--adventure-green-light);
+}
+
+
+.lesson-letter {
+  display: grid;
+  flex: 0 0 23px;
+  width: 23px;
+  height: 23px;
+  place-items: center;
+  border-radius: 5px;
+  background: #171717;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.lesson-option.correct {
+  border-color: var(--adventure-green);
+  background: var(--adventure-green-light);
+}
+
+.lesson-option.wrong {
+  border-color: #e66c6c;
+  background: #fff0f0;
+}
+
+.lesson-option:disabled {
+  cursor: default;
+}
+
+/* FEEDBACK Y RESULTADOS */
+
+.lesson-feedback {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+}
+
+.lesson-feedback:empty {
+  display: none;
+}
+
+.lesson-feedback strong {
+  font-weight: 700;
+}
+
+.result-card {
+  padding: 22px;
+  border-radius: 12px;
+  background: var(--adventure-green-light);
+  font-family: "DM Sans", sans-serif;
+}
+
+/* BOTONES INFERIORES */
+
+.investigation-actions.lesson-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  min-height: 65px;
+  margin-top: 20px;
+  padding: 15px 0;
+  border-top: 1px solid var(--adventure-line);
+  background: white;
+}
+
+.show-evidence {
+  border: 0;
+  background: transparent;
+  color: var(--adventure-ink);
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.investigation-actions .lesson-btn {
+  min-width: 160px;
+  min-height: 43px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 9px;
+  background: #d9f45f;
+  color: #171717;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: none;
+  cursor: pointer;
+}
+
+.investigation-actions .lesson-btn:hover:not(:disabled) {
+  background: #c9e64c;
+}
+
+.investigation-actions .lesson-btn:disabled {
+  border: 0;
+  background: #e9e9e9;
+  color: #999;
+  cursor: not-allowed;
+}
+
+/* MODAL DE CONTINUAR AVENTURA */
+
+.resume-dialog {
+  font-family: "DM Sans", sans-serif;
+}
+
+.resume-dialog h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.resume-dialog p {
+  color: #777;
+  font-size: 13px;
+}
+
+.resume-dialog button {
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+}
+
+.resume-main {
+  background: #d9f45f;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 760px) {
+  .investigation-screen {
+    width: calc(100% - 32px);
+  }
+
+  .investigation-top {
+    grid-template-columns: 1fr auto;
+    gap: 15px;
+  }
+
+  .investigation-title {
+    grid-column: 1 / -1;
+  }
+
+  .lesson-progress {
+    grid-column: 1;
+  }
+
+  .finish-link {
+    grid-column: 2;
+  }
+
+  .investigation-body {
+    display: flex !important;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .investigation-evidence {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .investigation-question {
+    margin-left: 0;
+  }
+
+  .investigation-actions.lesson-footer {
+    flex-wrap: wrap;
+  }
+
+  .lesson-feedback {
+    width: 100%;
+    order: 3;
+  }
+
+  .investigation-actions .lesson-btn {
+    margin-left: auto;
+  }
+}
+
+
+/* =====================================
+   ERRONKA · PANEL DE CONVERSACIÓN
+===================================== */
+
+.investigation-body {
+  align-items: start;
+  min-width: 0;
+}
+
+.investigation-chat {
+  --chat-ane: #ffffff;
+  --chat-mikel: #ffffff;
+  --chat-student: #DFECFF;
+  --chat-text: #171717;
+  --chat-muted: #777777;
+
+  width: 100%;
+  height: min(68vh, 690px);
+  min-height: 420px;
+  max-height: 690px;
+  min-width: 0;
+  padding: 16px;
+  box-sizing: border-box;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+
+  font-family: "DM Sans", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Barra de desplazamiento */
+.investigation-chat::-webkit-scrollbar {
+  width: 7px;
+}
+
+.investigation-chat::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.investigation-chat::-webkit-scrollbar-thumb {
+  background: #d5d5d5;
+  border-radius: 20px;
+}
+
+.investigation-chat::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Mensajes */
+.investigation-chat .chat-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+  min-width: 0;
+
+  
+}
+
+.investigation-chat .chat-message-body {
+  flex: 1;
+  min-width: 0;
+  max-width: 100%;
+  padding: 12px 15px;
+  border-radius: 12px;
+  color: var(--chat-text);
+  overflow-wrap: anywhere;
+
+  border: 1px solid #B3B3B3;
+  border-radius: 12px;
+}
+
+.investigation-chat .chat-message-body strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.investigation-chat .chat-message-body p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Colores por personaje */
+.investigation-chat .chat-line.speaker-ane .chat-message-body {
+  background: var(--chat-ane);
+}
+
+.investigation-chat .chat-line.speaker-mikel .chat-message-body {
+  background: var(--chat-mikel);
+}
+
+/* Respuestas del alumno */
+.investigation-chat .chat-line.speaker-student {
+  justify-content: flex-end;
+}
+
+.investigation-chat .chat-line.speaker-student .chat-message-body {
+  flex: 0 1 82%;
+  background: #E5F0FE;
+  border:none;
+}
+
+/* Pregunta y opciones */
+.investigation-chat .investigation-question {
+  margin: 18px 0 15px;
+  padding: 16px;
+  border-radius: 12px;
+  background: #4B75FF;
+}
+
+.investigation-chat .lesson-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.investigation-chat .lesson-option {
+  min-height: 42px;
+  background: #ffffff;
+}
+
+.investigation-chat .lesson-option:hover:not(:disabled),
+.investigation-chat .lesson-option.selected {
+  background: #f8d2e4;
+}
+
+/* Móvil */
+@media (max-width: 760px) {
+  .investigation-chat {
+    height: 62vh;
+    min-height: 350px;
+    max-height: 560px;
+    padding: 10px;
+  }
+
+  .investigation-chat .chat-line.speaker-student
+  .chat-message-body {
+    flex-basis: 90%;
+  }
+}
+
+/* Acciones dentro de la pregunta */
+.question-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+/* Botón continuar */
+.question-actions .lesson-btn {
+  min-width: 135px;
+  min-height: 42px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 9px;
+  background: #d9f45f;
+  color: #171717;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s, transform .2s;
+}
+
+.question-actions .lesson-btn:hover {
+  background: #c9e64c;
+  transform: translateY(-1px);
+}
+
+/* BOTONES DENTRO DE LA TARJETA DE PREGUNTA */
+
+.investigation-chat .question-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.investigation-chat .question-actions .lesson-btn {
+  min-width: 135px;
+  min-height: 42px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 9px;
+  background: #d9f45f;
+  color: #171717;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.investigation-chat .question-actions .lesson-btn:disabled {
+  background: #e5e5e5;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.investigation-chat .question-actions .lesson-btn:hover:not(:disabled) {
+  background: #c9e64c;
+}
+
+.investigation-chat .question-actions .lesson-btn:disabled {
+  background: #e5e5e5;
+  color: #999;
+  opacity: 1;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.investigation-chat .question-actions .lesson-btn:not(:disabled) {
+  background: #d9f45f;
+  color: #171717;
+  cursor: pointer;
+}
+
+
+/* ==========================================
+   ERRONKA · TARJETA DE RESULTADOS
+========================================== */
+
+.investigation-chat .result-card {
+  padding: 22px;
+  border-radius: 12px;
+  background: #fd67ac !important;
+  color: #171717;
+
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 13px;
+  line-height: 1.55;
+
+  box-shadow: none;
+}
+
+/* Título */
+
+.investigation-chat .result-card h2 {
+  margin: 0 0 16px;
+
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  line-height: 1.3;
+  color: #171717;
+}
+
+/* Resultados y puntuaciones */
+
+.investigation-chat .result-card p {
+  margin: 10px 0;
+
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #171717;
+}
+
+/* Separador */
+
+.investigation-chat .result-actions {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(23, 23, 23, 0.15);
+}
+
+/* Botón repetir */
+
+.investigation-chat .result-actions .lesson-btn {
+  min-width: 150px;
+  min-height: 42px;
+  padding: 0 20px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: #d9f45f;
+  color: #171717;
+
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: none;
+
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.investigation-chat .result-actions .lesson-btn:hover {
+  background: #c9e64c;
+  transform: translateY(-1px);
+}
+
+.investigation-chat .result-actions .lesson-btn:focus-visible {
+  outline: 2px solid #171717;
+  outline-offset: 3px;
+}
+
+
+/* ==========================================
+   ERRONKA · TARJETA DE RESULTADOS
+========================================== */
+
+.investigation-chat .result-card {
+  width: 48%;
+  max-width: 48%;
+  box-sizing: border-box;
+
+  margin: 12px auto;
+  padding: 20px;
+
+  border-radius: 12px;
+  background: #fd67ac !important;
+  color: #171717;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* TÍTULO MANUSCRITO */
+
+.investigation-chat .result-card h2 {
+  margin: 0 0 16px;
+
+  font-family: "FF Providence Sans", cursive !important;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0;
+  color: #171717;
+}
+
+/* PUNTUACIONES */
+
+.investigation-chat .result-card p {
+  margin: 9px 0;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #171717;
+}
+
+/* SEPARADOR Y BOTÓN */
+
+.investigation-chat .result-actions {
+  display: flex;
+  justify-content: flex-end;
+
+  margin-top: 16px;
+  padding-top: 14px;
+
+  border-top: 1px solid rgba(23, 23, 23, 0.15);
+}
+
+.investigation-chat .result-actions .lesson-btn {
+  min-width: 145px;
+  min-height: 40px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: #d9f45f;
+  color: #171717;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: none;
+
+  cursor: pointer;
+}
+
+.investigation-chat .result-actions .lesson-btn:hover {
+  background: #c9e64c;
+}
+
+/* MÓVIL */
+
+@media (max-width: 760px) {
+  .investigation-chat .result-card {
+    width: calc(100% - 44px);
+    max-width: none;
+    margin-left: 44px;
+  }
+}
+
+.investigation-chat .result-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 16px;
+  padding-top: 14px;
+
+  border-top: 1px solid rgba(23, 23, 23, 0.15);
+}
+
+.investigation-chat .result-actions .lesson-btn {
+  min-width: 145px;
+  min-height: 40px;
+  border: none;
+  border-radius: 9px;
+
+  background: #d9f45f;
+  color: #171717;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* CENTRAR REPETIR AVENTURA */
+
+.investigation-chat .result-card .result-actions {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+.investigation-chat .result-card .result-actions button.lesson-btn {
+  display: block !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  float: none !important;
+}
+
+
 /* Página 3 — Progreso: imagen y tres barras horizontales */
 .learning-progress {
   max-width: 1250px;
