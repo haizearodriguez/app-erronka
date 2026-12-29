@@ -681,32 +681,49 @@ export class AdventurePage implements OnChanges {
   // =================================
 
   
-  get evidence(): string[][] {
-    const q = this.questions[
-      Math.min(this.step, this.questions.length - 1)
-    ];
+    get evidence(): string[][] {
+      const q = this.questions[
+        Math.min(this.step, this.questions.length - 1)
+      ];
 
-    if (!q) return [];
+      if (!q) return [];
 
-    return this.data.evidence(this.id, q.caso_id).map(([label, value]) => {
-      const translatedLabel = label
-        .split(" · ")
-        // Eliminamos el prefijo repetido "datos"
-        .filter((part) => part.trim().toLowerCase() !== "datos")
-        .map((part) => {
-          const normalized = part
-            .toLowerCase()
-            .normalize("NFD")
-            .replace(/[\u0300-\u036f]/g, "")
-            .replace(/\s+/g, "_");
+      return this.data.evidence(this.id, q.caso_id).map(([label, value]) => {
+        const translatedLabel = label
+          .split(" · ")
+          .filter((part) => {
+            const clean = part.trim().toLowerCase();
+            return clean !== "datos" && clean !== "";
+          })
+          .map((part) => {
+            const clean = part.trim();
 
-          return this.i18n.t(`evidenceField_${normalized}`);
-        })
-        .join(" · ");
+            // Los números de arrays se muestran como registros.
+            if (/^\d+$/.test(clean)) {
+              return `${this.i18n.t("record")} ${clean}`;
+            }
 
-      return [translatedLabel, value];
-    });
-  }
+            const normalized = clean
+              .toLowerCase()
+              .normalize("NFD")
+              .replace(/[\u0300-\u036f]/g, "")
+              .replace(/[^a-z0-9]+/g, "_")
+              .replace(/^_+|_+$/g, "");
+
+            const key = `evidenceField_${normalized}`;
+            const translated = this.i18n.t(key);
+
+            // Si falta traducción, mostramos un nombre legible,
+            // nunca la clave técnica evidenceField_...
+            return translated !== key
+              ? translated
+              : clean.replace(/_/g, " ");
+          })
+          .join(" · ");
+
+        return [translatedLabel, value];
+      });
+    }
 
 
 

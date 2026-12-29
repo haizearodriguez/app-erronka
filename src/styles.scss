@@ -1,18 +1,7 @@
-/* ERRONKA.AI | Estilos globales consolidados */
 @import "@ionic/angular/css/core.css";
 @import "@ionic/angular/css/normalize.css";
 @import "@ionic/angular/css/structure.css";
 @import "@ionic/angular/css/typography.css";
-
-:root {
-  --erronka-black: #111;
-  --erronka-white: #fff;
-  --erronka-lime: #d9f45f;
-  --erronka-cream: #ece8c9;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
-  color: var(--erronka-black);
-}
 *,
 *::before,
 *::after {
@@ -24,13 +13,6 @@ body {
   min-height: 100%;
   margin: 0;
 }
-body,
-button,
-input,
-textarea,
-select {
-  font-family: Arial, Helvetica, sans-serif;
-}
 button {
   font: inherit;
   cursor: pointer;
@@ -38,19 +20,14 @@ button {
 a {
   color: inherit;
 }
-ion-app {
+ion-app,
+.resume-card .secondary {
   background: #fff;
 }
 ion-content {
   --background: #fff;
   flex: 1 1 auto;
   min-height: 0;
-}
-.site {
-  width: 100%;
-  min-height: 100%;
-  padding-inline: clamp(18px, 3vw, 64px);
-  background: #fff;
 }
 .site main {
   display: block;
@@ -61,94 +38,21 @@ ion-content {
   outline: 3px solid #3566c5;
   outline-offset: 3px;
 }
-
-/* Cabecera */
-.site-header-wrapper {
-  position: relative;
-  z-index: 1000;
-  flex-shrink: 0;
-  width: 100%;
-  background: #fff;
-  border-bottom: 1px solid #e5e5e5;
-}
-.header {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 100%;
-  padding: 8px 30px 10px;
-  background: #fff;
-}
-.header-top {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  min-height: 40px;
-}
-.header .logo {
-  margin: 0;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 30px;
-  font-weight: 400;
-  letter-spacing: 0.15em;
-  line-height: 1.15;
-  white-space: nowrap;
-  color: #111;
-}
-.header-languages {
-  position: absolute;
-  top: 50%;
-  right: 0;
-  transform: translateY(-50%);
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.header-languages button {
-  border: 0;
-  background: transparent;
-  padding: 5px;
-  font-size: 13px;
-  font-weight: 700;
-  color: #111;
-}
 .header-languages button[aria-pressed="true"] {
   text-decoration: underline;
   text-underline-offset: 4px;
-}
-.desktop-nav {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: clamp(16px, 2vw, 32px);
-  margin-top: 5px;
-}
-.desktop-nav button {
-  border: 0;
-  background: transparent;
-  padding: 5px 0;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: #111;
 }
 .desktop-nav button:hover {
   opacity: 0.55;
 }
 .mobile-menu-button,
-.mobile-navigation {
+.mobile-navigation,
+.investigation-actions .show-evidence,
+.lesson-feedback:empty,
+.learning-progress-head h1,
+.learning-progress-head p {
   display: none;
 }
-
-/* Portada */
 .eyebrow {
   font-size: 12px;
   font-weight: 800;
@@ -211,7 +115,9 @@ ion-content {
   font-size: 12px;
   font-weight: 600;
 }
-.home-catalog .course-options button.selected {
+.home-catalog .course-options button.selected,
+.immersive-card:hover .immersive-action,
+.investigation-choices .chosen .choice-letter {
   background: #111;
   color: #fff;
 }
@@ -298,13 +204,6 @@ ion-content {
   font-size: 14px;
   line-height: 1.4;
 }
-
-.immersive-card:hover .immersive-action {
-  background: #111;
-  color: #fff;
-}
-
-/* Páginas y componentes genéricos */
 .page {
   width: 100%;
   max-width: 1300px;
@@ -321,21 +220,6 @@ ion-content {
   font-size: 19px;
   line-height: 1.6;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .choices button,
 .primary {
   padding: 18px;
@@ -351,20 +235,6 @@ ion-content {
 .primary {
   background: var(--erronka-lime);
 }
-
-
-
-
-
-footer {
-  margin-top: 50px;
-  padding: 25px 0;
-  border-top: 1px solid #ddd;
-  font-size: 14px;
-}
-
-/* Conversación y mensajes */
-
 .chat-line {
   display: flex;
   align-items: flex-start;
@@ -388,7 +258,8 @@ footer {
 .avatar-mikel {
   background: #aedaf1;
 }
-.avatar-student {
+.avatar-student,
+.resume-main {
   background: #d9f45f;
 }
 .chat-message-body {
@@ -407,15 +278,9 @@ footer {
   font-size: 16px;
   line-height: 1.5;
 }
-
 .chat-line-student .chat-message-body {
   background: #e8f4c9;
 }
-
-
-
-
-
 .resume-card,
 .result-card {
   padding: 24px;
@@ -437,169 +302,17 @@ footer {
   font-size: 16px;
   font-weight: 700;
 }
-.resume-card .secondary {
-  background: #fff;
-}
-
-
-/* Pantalla de investigación: progreso fijo, chat desplazable */
-.investigation-screen {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  max-width: 1500px;
-  height: calc(100dvh - 115px);
-  min-height: 0;
-  margin: 0 auto;
-  overflow: hidden;
-  font-family: Arial, Helvetica, sans-serif;
-  color: #111;
-}
-.investigation-top {
-  display: grid;
-  grid-template-columns: minmax(190px, 1fr) minmax(330px, 2fr) auto;
-  gap: 28px;
-  align-items: start;
-  flex-shrink: 0;
-  padding: 14px 0;
-}
-.investigation-title {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  font-size: 17px;
-}
-.investigation-title span {
-  font-size: 13px;
-}
-
-
-
-
-
-
 .phase-node.active .phase-dot {
   background: #111;
 }
-.phase-node.completed small {
+.phase-node.completed small,
+.lesson-feedback strong {
   font-weight: 700;
 }
-.finish-link {
-  background: none;
-  border: 0;
-  font-size: 13px;
-  font-weight: 700;
-  padding: 5px;
-}
-.investigation-body {
-  display: grid;
-  grid-template-columns: minmax(240px, 0.75fr) minmax(0, 2.25fr);
-  gap: 30px;
-  flex: 1 1 auto;
-  min-height: 0;
-  overflow: hidden;
-}
-.investigation-evidence {
-  display: flex;
-  flex-direction: column;
-  align-self: start;
-  width: 100%;
-  height: fit-content;
-  max-height: 100%;
-  min-width: 0;
-  min-height: 0;
-  overflow-y: auto;
-  background: #079f5a;
-  border-radius: 16px;
-  padding: 12px;
-  scrollbar-width: thin;
-  scrollbar-color: #b7d9c8 transparent;
-}
-.evidence-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.evidence-head h2 {
-  font-size: 17px;
-  margin: 0 0 14px;
-}
-.evidence-close {
-  display: none;
-}
-.evidence-sheet {
-  background: #eee;
-  border-radius: 12px;
-  padding: 12px;
-}
-.evidence-sheet h3 {
-  font-size: 13px;
-  margin: 0 0 12px;
-}
-.evidence-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  background: #fff;
-  border-radius: 5px;
-  padding: 9px 10px;
-  margin-bottom: 5px;
-  font-size: 13px;
-}
-.evidence-row strong {
-  text-align: right;
-}
-.evidence-sheet a {
-  display: block;
-  margin-top: 14px;
-  font-size: 12px;
-}
-.investigation-chat {
-  min-width: 0;
-  height: 100%;
-  min-height: 0;
-  overflow-y: auto;
-  padding: 10px 12px 25px 0;
-  scroll-behavior: smooth;
-}
-.investigation-chat .chat-line {
-  margin-bottom: 10px;
-}
-.investigation-chat .chat-avatar {
-  width: 32px;
-  height: 32px;
-  flex-basis: 32px;
-  font-size: 13px;
-}
-.investigation-chat .chat-message-body {
-  padding: 9px 13px;
-  border-radius: 11px;
-  max-width: 90%;
-}
-.investigation-chat .chat-message-body p {
-  font-size: 14px;
-}
-.investigation-question {
-  margin: 12px 0 16px 44px;
-}
-.investigation-question h2 {
-  font-size: clamp(18px, 1.7vw, 24px);
-  margin: 10px 0 14px;
-}
-
-
 .investigation-choices button:hover:not(:disabled),
 .investigation-choices button.chosen {
   background: #dff2d9;
 }
-
-
-.investigation-choices .chosen .choice-letter {
-  background: #111;
-  color: #fff;
-}
-
 .investigation-actions {
   display: flex;
   justify-content: flex-end;
@@ -621,9 +334,6 @@ footer {
   font-size: 14px;
   padding: 10px 12px;
 }
-.investigation-actions .show-evidence {
-  display: none;
-}
 .investigation-actions .next-challenge {
   min-height: 44px;
   padding: 12px 20px;
@@ -635,21 +345,6 @@ footer {
   background: #eee;
   color: #888;
   cursor: not-allowed;
-}
-
-/* Mi progreso: vista global y detalle de aventura */
-.learning-progress {
-  max-width: 1450px;
-  margin: 38px auto 75px;
-  color: #111;
-  font-family: Arial, Helvetica, sans-serif;
-}
-.learning-progress-head {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(260px, 360px);
-  align-items: start;
-  gap: 30px;
-  margin-bottom: 44px;
 }
 .learning-progress-head h1,
 .learning-detail-head h1 {
@@ -664,14 +359,6 @@ footer {
   line-height: 1.5;
   max-width: 630px;
   color: #555;
-}
-.learning-journey {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  background: #f4f4f4;
-  border-radius: 16px;
-  padding: 22px;
 }
 .learning-journey strong {
   font-size: 21px;
@@ -702,14 +389,6 @@ footer {
 .learning-section {
   margin: 0 0 45px;
 }
-.learning-section-heading {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 18px;
-  flex-wrap: wrap;
-  margin-bottom: 20px;
-}
 .learning-section h2 {
   font-size: clamp(24px, 2.4vw, 34px);
   margin: 0 0 20px;
@@ -722,82 +401,15 @@ footer {
   color: #666;
   font-size: 14px;
 }
-.global-competence-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-}
-.global-competence-card {
-  border: 1px solid #111;
-  border-radius: 16px;
-  padding: 24px;
-  min-height: 240px;
-  display: flex;
-  flex-direction: column;
-}
-
-.global-competence-card h3 {
-  font-size: 22px;
-  margin: 0 0 8px;
-}
-.global-competence-card p {
-  font-size: 14px;
-  color: #666;
-  line-height: 1.45;
-  margin: 0 0 22px;
-}
-.global-percent {
-  margin-top: auto;
-  font-size: clamp(17px, 1.8vw, 24px);
-}
-.global-competence-card small {
-  font-size: 12px;
-  color: #666;
-  line-height: 1.4;
-}
-.learning-adventures {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px;
-}
-.learning-adventure-card {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  width: 100%;
-  padding: 13px;
-  border: 1px solid #222;
-  border-radius: 14px;
-  background: #fff;
-  text-align: left;
-  color: #111;
-}
 .learning-adventure-card:hover {
   background: #f8f8f8;
 }
-
-
 .learning-adventure-copy {
   flex: 1;
   min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 7px;
-}
-.learning-adventure-copy strong {
-  font-size: 18px;
-}
-.learning-adventure-copy small {
-  font-size: 13px;
-  color: #666;
-}
-.learning-adventure-copy .learning-meter {
-  margin: 3px 0 0;
-}
-.learning-adventure-arrow {
-  font-size: 13px;
-  font-weight: 700;
-  white-space: nowrap;
 }
 .learning-back {
   border: 0;
@@ -813,7 +425,6 @@ footer {
   gap: 22px;
   margin-bottom: 35px;
 }
-
 .learning-detail-head h1 {
   font-size: clamp(30px, 3.4vw, 52px);
   margin: 5px 0;
@@ -821,27 +432,6 @@ footer {
 .learning-detail-head p {
   color: #666;
   margin: 0;
-}
-.learning-phase-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-.learning-phase-card {
-  border: 1px solid #111;
-  border-radius: 13px;
-  padding: 20px;
-}
-.learning-phase-card h3 {
-  font-size: 18px;
-  margin: 0 0 12px;
-}
-.learning-phase-card strong {
-  font-size: 15px;
-}
-.learning-phase-card small {
-  font-size: 12px;
-  color: #666;
 }
 .learning-continue {
   padding: 14px 22px;
@@ -855,8 +445,6 @@ footer {
   font-size: 18px;
   color: #666;
 }
-
-/* Responsive: tablet */
 @media (max-width: 1200px) {
   .home-layout {
     grid-template-columns: 1fr;
@@ -939,64 +527,6 @@ footer {
     font-weight: 700;
     text-transform: uppercase;
   }
-  
-  
-}
-@media (max-width: 800px) {
-  .investigation-screen {
-    height: calc(100dvh - 75px);
-  }
-  .investigation-top {
-    grid-template-columns: 1fr auto;
-    gap: 12px;
-    padding: 10px 0;
-  }
-  
-  .finish-link {
-    grid-column: 2;
-    grid-row: 1;
-  }
-  .investigation-body {
-    display: block;
-    overflow: hidden;
-  }
-  .investigation-evidence {
-    display: none;
-    position: fixed;
-    z-index: 1100;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    height: auto;
-    max-height: 75dvh;
-    overflow: auto;
-    border-radius: 18px 18px 0 0;
-    box-shadow: 0 -12px 40px #0003;
-  }
-  .investigation-evidence.open {
-    display: block;
-  }
-  .evidence-close {
-    display: inline-block;
-    border: 0;
-    background: #fff;
-    border-radius: 6px;
-    padding: 6px 10px;
-  }
-  .investigation-chat {
-    height: 100%;
-    overflow-y: auto;
-    padding-right: 0;
-  }
-  .investigation-question {
-    margin-left: 0;
-  }
-  .investigation-actions {
-    justify-content: space-between;
-  }
-  .investigation-actions .show-evidence {
-    display: inline-block;
-  }
 }
 @media (max-width: 768px) {
   .home-layout {
@@ -1072,7 +602,6 @@ footer {
   .immersive-content p {
     font-size: 15px;
   }
-  
   .chat-avatar {
     width: 36px;
     height: 36px;
@@ -1081,167 +610,14 @@ footer {
   .chat-message-body {
     max-width: calc(100% - 48px);
   }
-  
-  
-  
-}
-@media (max-width: 700px) {
-  .learning-progress {
-    margin: 25px auto;
-  }
-  .learning-progress-head {
-    grid-template-columns: 1fr;
-    gap: 15px;
-    margin-bottom: 35px;
-  }
-  .global-competence-grid,
-  .learning-phase-grid {
-    grid-template-columns: 1fr;
-  }
-  .global-competence-card {
-    min-height: 200px;
-  }
-  
-  .learning-detail-head {
-    gap: 12px;
-  }
-  
-  .learning-adventure-arrow {
-    font-size: 0;
-  }
-  .learning-adventure-arrow::after {
-    content: "→";
-    font-size: 22px;
-  }
-}
-@media (max-width: 620px) {
-  .site {
-    padding-inline: 16px;
-  }
-  .header {
-    padding: 10px 12px;
-  }
-  .header-top {
-    grid-template-columns: 36px minmax(0, 1fr) auto;
-    gap: 5px;
-  }
-  .header .logo {
-    font-size: 19px;
-    letter-spacing: 0.03em;
-  }
-  .mobile-menu-button {
-    font-size: 23px;
-    padding: 4px;
-  }
-  .header-languages {
-    gap: 2px;
-  }
-  .header-languages button {
-    font-size: 11px;
-    padding: 2px;
-  }
-  .page {
-    margin: 40px auto;
-  }
-  .page h1 {
-    font-size: 48px;
-  }
-  
-  
-  
-  
-  
-  
-  
-}
-
-/* Aventura: zona central tipo lección (las evidencias siguen a la izquierda) */
-.lesson-progress {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 4px 12px;
-  align-items: center;
-  width: 100%;
-  max-width: 640px;
-  justify-self: center;
-}
-.lesson-progress small {
-  grid-column: 1 / -1;
-  font-size: 12px;
-}
-.lesson-bar {
-  height: 16px;
-  border-radius: 8px;
-  background: #e5e5e5;
-  overflow: hidden;
-}
-.lesson-bar span {
-  display: block;
-  height: 100%;
-  border-radius: 8px;
-  background: #9dba1f;
-  transition: width 0.3s;
-}
-
-
-
-
-
-.lesson-options {
-  display: grid;
-  gap: 14px;
-  margin-top: 28px;
-}
-.lesson-option {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  width: 100%;
-  min-height: 70px;
-  padding: 12px 20px;
-  border: 2px solid #ddd;
-  border-bottom-width: 4px;
-  border-radius: 14px;
-  background: #fff;
-  color: #222;
-  text-align: left;
-  font-size: 17px;
-  font-weight: 700;
-}
-.lesson-option:hover:not(:disabled) {
-  border: none;
-  background: var(--adventure-green-light);
 }
 .lesson-option.selected {
   border: none;
   background: var(--adventure-green-light);
   box-shadow: none;
 }
-.lesson-option.correct {
-  border-color: #2e7d45;
-  background: #dff2e3;
-}
-.lesson-option.wrong {
-  border-color: #9b2c1f;
-  background: #f9ded9;
-}
 .lesson-option:disabled {
   cursor: default;
-}
-.lesson-letter {
-  display: grid;
-  place-items: center;
-  flex: 0 0 34px;
-  height: 34px;
-  border-radius: 9px;
-  background: #d9f45f;
-}
-
-.investigation-actions.lesson-footer {
-  justify-content: space-between;
-  min-height: 90px;
-  padding: 14px 20px;
-  border-top: 2px solid #e5e5e5;
 }
 .investigation-actions.lesson-footer.ok {
   background: #dff2e3;
@@ -1249,43 +625,6 @@ footer {
 .investigation-actions.lesson-footer.ko {
   background: #f9ded9;
 }
-.lesson-feedback {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  font-size: 14px;
-}
-.investigation-actions .lesson-btn {
-  min-width: 180px;
-  min-height: 50px;
-  border-bottom: 4px solid #9dba1f;
-  border-radius: 14px;
-  background: #d9f45f;
-  color: #111;
-  text-transform: uppercase;
-}
-.investigation-actions .lesson-btn:disabled {
-  background: #e5e5e5;
-  border-color: #ccc;
-  color: #666;
-  cursor: not-allowed;
-}
-@media (max-width: 800px) {
-  .lesson-progress {
-    grid-column: 1 / -1;
-    grid-row: 2;
-  }
-  
-  .investigation-actions.lesson-footer {
-    flex-wrap: wrap;
-  }
-  .lesson-feedback {
-    order: -1;
-    flex-basis: 100%;
-  }
-}
-
-/* Quitar bordes y contornos de las opciones */
 .investigation-chat .lesson-option,
 .investigation-chat .lesson-option:hover,
 .investigation-chat .lesson-option:focus,
@@ -1295,19 +634,9 @@ footer {
   outline: none !important;
   box-shadow: none !important;
 }
-
-/* Mantener el color de selección */
 .investigation-chat .lesson-option.selected {
   background: #f2f8c9;
 }
-
-/* ======================================================
-   ERRONKA · CAPA VISUAL CONSOLIDADA
-   Reglas que antes estaban en erronka-pdf-overrides.scss.
-   Se conserva su orden de cascada para no alterar la UI.
-====================================================== */
-
-/* ERRONKA — adaptación fiel a las cinco páginas del PDF */
 @font-face {
   font-family: "FF Providence Sans";
   src: url("assets/fonts/ff-providence-sans-regular.woff2") format("woff2");
@@ -1322,15 +651,21 @@ footer {
   font-weight: 700;
   font-display: swap;
 }
-
 :root {
+  --erronka-black: #111;
+  --erronka-white: #fff;
+  --erronka-lime: #d9f45f;
+  --erronka-cream: #ece8c9;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: var(--erronka-black);
   --pdf-ink: #171717;
   --pdf-muted: #777;
   --pdf-line: #d7d7d7;
   --pdf-coral: #fd67ac;
-  --pdf-yellow: #E5F0FE;
+  --pdf-yellow: #e5f0fe;
   --pdf-blue: #07a054;
-  --pdf-green: #4B75FF;
+  --pdf-green: #4b75ff;
   --pdf-hand: "FF Providence Sans", "Comic Sans MS", cursive;
 }
 html,
@@ -1348,43 +683,84 @@ select {
   color: var(--pdf-ink);
 }
 .site {
+  width: 100%;
+  min-height: 100%;
   max-width: 1500px;
   margin: 0 auto;
   padding-inline: clamp(24px, 5.2vw, 78px);
   background: #fff;
 }
 .site-header-wrapper {
+  position: relative;
+  z-index: 1000;
+  flex-shrink: 0;
+  width: 100%;
+  border-bottom: 1px solid #e5e5e5;
   border: 0;
   background: #fff;
 }
 .header {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
   min-height: 120px;
   padding: 22px 30px 12px;
   background: #fff;
 }
 .header-top {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
   min-height: 45px;
 }
 .header .logo {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  line-height: 1.15;
+  white-space: nowrap;
+  color: #111;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 30px;
   font-weight: 400;
   letter-spacing: 0.14em;
 }
 .header-languages {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 8px;
   top: 0;
   right: 0;
   transform: none;
 }
 .header-languages button {
+  border: 0;
+  background: transparent;
+  padding: 5px;
+  color: #111;
   font-size: 10px;
   font-weight: 500;
 }
 .desktop-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
   gap: 30px;
   margin-top: 8px;
 }
 .desktop-nav button {
+  border: 0;
+  background: transparent;
+  padding: 5px 0;
+  text-transform: uppercase;
+  color: #111;
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -1398,8 +774,6 @@ footer {
   letter-spacing: 0.04em;
   color: #333;
 }
-
-/* Página 1 — Inicio: ilustración, texto y catálogo en tres zonas */
 .home-layout.pdf-home {
   display: grid;
   grid-template-columns: minmax(155px, 0.75fr) minmax(190px, 1fr) minmax(
@@ -1470,27 +844,6 @@ footer {
   background: #fff;
   color: #111;
 }
-.pdf-home .cards {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-template-rows: repeat(2, 265px);
-  align-items: stretch;
-  gap: 15px;
-}
-.pdf-home .immersive-card {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  min-height: 265px;
-  max-height: none;
-  padding: 0;
-  overflow: hidden;
-  border: 0;
-  border-radius: 17px;
-  color: #171717;
-  text-align: left;
-  box-shadow: none;
-}
 .pdf-home .immersive-card:nth-child(even) {
   margin-top: 0;
 }
@@ -1506,18 +859,6 @@ footer {
 .pdf-home .immersive-card:has(.art-juventud) {
   background: var(--pdf-green);
 }
-.pdf-home .immersive-art {
-  display: grid;
-  place-items: center;
-  height: 88px;
-  flex: 0 0 88px;
-}
-.pdf-home .immersive-art span {
-  font-family: Arial, sans-serif;
-  font-size: 37px;
-  font-weight: 400;
-  color: #126b77;
-}
 .pdf-home .art-aire span {
   color: #57923e;
 }
@@ -1527,156 +868,62 @@ footer {
 .pdf-home .art-juventud span {
   color: #08705d;
 }
-.pdf-home .immersive-content {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  padding: 9px 11px 11px;
-  color: #171717;
+.pdf-home .immersive-art {
+  display: grid;
+  place-items: center;
+  height: 48px;
+  flex: 0 0 48px;
 }
-.pdf-home .immersive-content small {
-  font-size: 8px;
-  font-weight: 600;
-  letter-spacing: 0.035em;
-}
-.pdf-home .immersive-content h2 {
-  margin: 6px 0;
-  font-family: var(--pdf-hand);
-  font-size: clamp(15px, 1.12vw, 19px);
-  font-weight: 700;
-  line-height: 1.08;
-}
-.pdf-home .immersive-content p {
-  margin: 4px 0 12px;
-  font-family: var(--pdf-hand);
-  font-size: 11px;
-  line-height: 1.25;
+.pdf-home .immersive-art span {
+  font-family: Arial, sans-serif;
+  font-weight: 400;
+  color: #126b77;
+  font-size: 27px;
 }
 .pdf-home .immersive-action {
-  min-height: 25px;
   margin-top: auto;
-  padding: 5px 9px;
   border-radius: 20px;
   background: #fff;
   font-family: "DM Sans", sans-serif;
   font-size: 10px;
   font-weight: 500;
-}
-
-/* Tarjetas alineadas y uniformes */
-.pdf-home .cards {
-  align-items: stretch;
-  gap: 10px;
-}
-
-.pdf-home .immersive-card {
-  height: 265px;
-  min-height: 265px;
-  max-height: 265px;
-  margin-top: 0 !important;
-  border-radius: 18px;
-}
-
-.pdf-home .immersive-card {
-  width: 100%;
-  height: 265px;
-  min-height: 265px;
-  max-height: 265px;
-  margin-top: 0 !important;
-}
-
-/* Ajuste de tamaño de las tarjetas de Inicio */
-
-.pdf-home .cards {
-  display: grid;
-  grid-template-columns: repeat(2, 270px);
-  grid-template-rows: repeat(2, 190px);
-  justify-content: center;
-  gap: 12px;
-  align-items: stretch;
-}
-
-.pdf-home .immersive-card {
-  width: 270px;
-  height: 190px;
-  min-height: 190px;
-  max-height: 190px;
-  margin: 0 !important;
-  border-radius: 17px;
-}
-
-.pdf-home .immersive-art {
-  height: 48px;
-  flex: 0 0 48px;
-}
-
-.pdf-home .immersive-art span {
-  font-size: 27px;
-}
-
-.pdf-home .immersive-content {
-  padding: 5px 12px 10px;
-}
-
-.pdf-home .immersive-content h2 {
-  font-size: 17px;
-  margin: 4px 0;
-}
-
-.pdf-home .immersive-content p {
-  font-size: 10px;
-  margin: 3px 0 7px;
-}
-
-.pdf-home .immersive-action {
   min-height: 22px;
   padding: 4px 9px;
 }
-
-/* Centrar títulos y descripciones de las tarjetas */
-
 .pdf-home .immersive-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  color: #171717;
+  padding: 5px 12px 10px;
   text-align: center;
   align-items: center;
 }
-
 .pdf-home .immersive-content h2 {
+  font-family: var(--pdf-hand);
+  font-weight: 700;
+  line-height: 1.08;
+  font-size: 17px;
+  margin: 4px 0;
   text-align: center;
   width: 100%;
 }
-
 .pdf-home .immersive-content p {
+  font-family: var(--pdf-hand);
+  line-height: 1.25;
+  font-size: 10px;
+  margin: 3px 0 7px;
   text-align: center;
   width: 100%;
 }
-
 .pdf-home .immersive-content small {
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.035em;
   text-align: center;
   width: 100%;
-  
-}
-
-/* Subir las categorías dentro de todas las tarjetas */
-.pdf-home .immersive-content small {
   transform: translateY(-30px);
 }
-
-/* Selector de cursos en tarjeta flotante */
-
-.pdf-home .course-selector-card {
-  width: 100%;
-  max-width: 390px;
-  margin-left: auto;
-  margin-bottom: 16px;
-  overflow: hidden;
-  background: #ffffff;
-  border: 1px solid #eeeeee;
-  border-radius: 17px;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
-}
-
-/* Pestañas superiores */
-
 .pdf-home .course-tabs {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1686,7 +933,6 @@ footer {
   border: 1px solid #eeeeee;
   border-radius: 17px;
 }
-
 .pdf-home .course-tabs button {
   position: relative;
   height: 39px;
@@ -1699,14 +945,12 @@ footer {
   font-weight: 500;
   cursor: pointer;
 }
-
 .pdf-home .course-tabs button.selected {
   background: #ffffff;
   color: #171717;
   font-weight: 700;
-  box-shadow: 0 2px 5px rgba(0,0,0,.06);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
 }
-
 .pdf-home .course-tabs button.selected::after {
   content: "";
   position: absolute;
@@ -1718,9 +962,6 @@ footer {
   border-radius: 3px;
   display: none;
 }
-
-/* Contenido de la tarjeta */
-
 .pdf-home .course-card-content {
   display: flex;
   flex-direction: column;
@@ -1729,25 +970,19 @@ footer {
   padding: 17px 19px;
   text-align: left;
 }
-
 .pdf-home .course-label {
   font-size: 9px;
   color: #888;
-  letter-spacing: .07em;
+  letter-spacing: 0.07em;
 }
-
 .pdf-home .course-card-content strong {
   font-size: 16px;
   font-weight: 600;
 }
-
 .pdf-home .course-card-content .adventure-count {
   font-size: 11px;
   color: #777;
 }
-
-/* TARJETA PRINCIPAL DE AVENTURAS */
-
 .pdf-home .adventure-panel {
   width: 100%;
   max-width: 650px;
@@ -1758,30 +993,25 @@ footer {
   border-radius: 22px;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
 }
-
-/* Selector integrado en la tarjeta */
-
-.pdf-home .course-selector-card {
-  max-width: none;
-  width: 100%;
-  margin: 0 0 18px;
-  border: none;
-  border-bottom: 1px solid #eeeeee;
-  border-radius: 0;
-  box-shadow: none;
-}
-
-/* Cuatro aventuras dentro del panel */
-
 .pdf-home .cards {
+  align-items: stretch;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   grid-template-rows: repeat(2, 190px);
   gap: 12px;
   justify-content: stretch;
 }
-
 .pdf-home .immersive-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  color: #171717;
+  text-align: left;
+  box-shadow: none;
+  margin-top: 0 !important;
   width: 100%;
   height: 190px;
   min-height: 190px;
@@ -1789,229 +1019,31 @@ footer {
   margin: 0 !important;
   border-radius: 16px;
 }
-
 .pdf-home .course-selector-card {
+  margin-left: auto;
+  margin-bottom: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  max-width: none;
+  width: 100%;
+  margin: 0 0 18px;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
   border-bottom: none !important;
 }
-
-/* Página 2 — Aventura: datos a la izquierda y conversación a la derecha */
-.investigation-screen {
-  max-width: 1320px;
-  height: auto;
-  min-height: 590px;
-  margin: 12px auto 0;
-  overflow: visible;
-}
-.investigation-top {
-  grid-template-columns: minmax(260px, 0.85fr) minmax(400px, 1.6fr) auto;
-  gap: 25px;
-  align-items: center;
-  padding: 12px 0 25px;
-}
-.investigation-title strong {
-  font-family: var(--pdf-hand);
-  font-size: clamp(22px, 2.1vw, 30px);
-  font-weight: 700;
-}
-.investigation-title span {
-  font-size: 12px;
-}
-.lesson-progress {
-  grid-template-columns: 1fr auto;
-  max-width: 570px;
-  gap: 7px 12px;
-}
-.lesson-progress small {
-  grid-column: 1;
-  grid-row: 1;
-  font-size: 12px;
-}
-.lesson-progress strong {
-  grid-column: 2;
-  grid-row: 1;
-  font-size: 12px;
-  font-weight: 500;
-}
-.lesson-bar {
-  grid-column: 1 / -1;
-  height: 1px;
-  border-radius: 0;
-  background: #bcbcbc;
-}
-.lesson-bar span {
-  background: #171717;
-}
-.investigation-body {
-  grid-template-columns: minmax(220px, 0.72fr) minmax(0, 2fr);
-  gap: clamp(25px, 4vw, 65px);
-  min-height: 420px;
-  overflow: visible;
-}
-.investigation-evidence {
-  height: auto;
-  overflow: visible;
-  padding: 8px 0;
-  background: #fff;
-  border-radius: 0;
-}
-.evidence-head h2 {
-  font-family: var(--pdf-hand);
-  font-size: 18px;
-}
-.evidence-sheet {
-  padding: 0;
-  background: #fff;
-}
-.evidence-sheet h3 {
-  margin: 0 0 12px;
-  color: #777;
-  font-size: 10px;
-  font-weight: 400;
-}
-.evidence-row {
-  min-height: 31px;
-  margin-bottom: 5px;
-  padding: 7px 9px;
-  border-radius: 6px;
-  background: #f1f1f1;
-  font-size: 11px;
-}
-.evidence-row strong {
-  font-weight: 500;
-}
-.evidence-sheet a {
-  margin-top: 17px;
-  font-size: 10px;
-}
-.investigation-chat {
-  height: auto;
-  min-height: 0;
-  max-height: none;
-  overflow: visible;
-  padding: 0;
-}
-.investigation-chat .chat-line {
-  margin-bottom: 9px;
-}
-.investigation-chat .chat-avatar {
-  width: 34px;
-  height: 34px;
-  flex-basis: 34px;
-  border: 0;
-  background: transparent;
-}
-.investigation-chat .chat-message-body {
-  max-width: 100%;
-  padding: 12px 15px;
-  border-radius: 12px;
-  background: #f1f1f1;
-}
-.investigation-chat .chat-message-body strong {
-  font-size: 10px;
-}
-.investigation-chat .chat-message-body p {
-  font-size: 12px;
-  line-height: 1.45;
-}
-.investigation-question {
-  margin: 10px 0 12px 44px;
-  padding: 14px;
-  border-radius: 12px;
-  background: #f2f2f2;
-}
-.investigation-question h2 {
-  margin: 0 0 10px;
-  font-family: "DM Sans", sans-serif;
-  font-size: 17px;
-}
-
-
 .investigation-choices button.chosen,
 .investigation-choices button:hover:not(:disabled) {
   background: #e2f2df;
 }
-
-
-.investigation-actions.lesson-footer {
-  min-height: 58px;
-  margin-top: 12px;
-  padding: 10px 0;
-  border-top: 0;
-  background: #fff;
-}
-.investigation-actions .lesson-btn {
-  min-width: 145px;
-  min-height: 39px;
-  border: 1px solid #222;
-  border-radius: 7px;
-  background: #fff;
-  color: #111;
-  font-size: 11px;
-  font-weight: 600;
-  text-transform: uppercase;
-}
-.investigation-actions .lesson-btn:disabled {
-  border-color: #ddd;
-  background: #ddd;
-  color: #777;
-}
-
-
-/* ==========================================
-   ERRONKA · SISTEMA VISUAL DE AVENTURAS
-   ========================================== */
-
-.investigation-screen {
-  --adventure-green: #079f5a;
-  --adventure-green-light: #e5f5e7;
-  --adventure-yellow: #e5f06a;
-  --adventure-cream: #fff9f0;
-  --adventure-ink: #171717;
-  --adventure-muted: #777;
-  --adventure-line: #e5e5e5;
-
-  width: min(100% - 48px, 1320px);
-  max-width: 1320px;
-  min-height: 0;
-  margin: 24px auto 0;
-  color: var(--adventure-ink);
-  font-family: "DM Sans", sans-serif;
-}
-
-/* CABECERA */
-
-.investigation-top {
-  display: grid !important;
-  grid-template-columns: minmax(250px, 1fr)
-    minmax(300px, 1.3fr) auto;
-  align-items: center;
-  gap: 35px;
-  padding: 18px 0 30px;
-}
-
-.investigation-title {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 5px;
-}
-
 .investigation-title strong {
   font-family: "FF Providence Sans", cursive !important;
   font-size: clamp(25px, 2.4vw, 34px) !important;
   font-weight: 400 !important;
   line-height: 1.2;
 }
-
-.investigation-title span {
-  font-family: "DM Sans", sans-serif;
-  font-size: 13px;
-  color: var(--adventure-muted);
-}
-
-/* PROGRESO SUPERIOR */
-
 .lesson-progress {
+  justify-self: center;
   display: grid !important;
   grid-template-columns: 1fr auto;
   align-items: center;
@@ -2019,14 +1051,12 @@ footer {
   width: 100%;
   max-width: none;
 }
-
 .lesson-progress small {
   grid-column: 1;
   grid-row: 1;
   font-family: "DM Sans", sans-serif;
   font-size: 12px;
 }
-
 .lesson-progress strong {
   grid-column: 2;
   grid-row: 1;
@@ -2034,7 +1064,6 @@ footer {
   font-size: 12px;
   font-weight: 600;
 }
-
 .lesson-bar {
   grid-column: 1 / -1;
   grid-row: 2;
@@ -2043,189 +1072,34 @@ footer {
   border-radius: 20px;
   background: var(--adventure-yellow) !important;
 }
-
 .lesson-bar span {
+  transition: width 0.3s;
   display: block;
   height: 100%;
   border-radius: 20px;
   background: var(--adventure-green) !important;
 }
-
-.finish-link {
-  border: 0;
-  background: transparent;
-  font-family: "DM Sans", sans-serif;
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-/* DISTRIBUCIÓN PRINCIPAL */
-
-.investigation-body {
-  display: grid !important;
-  grid-template-columns: minmax(230px, 0.75fr)
-    minmax(0, 1.8fr);
-  align-items: start;
-  gap: clamp(25px, 3vw, 45px);
-  min-height: 0;
-  overflow: visible;
-}
-
-/* TARJETA DE EVIDENCIAS */
-
-.investigation-evidence {
-  display: block;
-  height: auto;
-  padding: 12px;
-  overflow: visible;
-  border: 0;
-  border-radius: 12px;
-  background: var(--adventure-green);
-}
-
-.evidence-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 2px 3px 12px;
-}
-
-.evidence-head h2 {
-  margin: 0;
-  color: white;
-  font-family: "DM Sans", sans-serif;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.evidence-close {
-  color: white;
-  border: 0;
-  background: transparent;
-}
-
-.evidence-sheet {
-  padding: 14px;
-  border-radius: 9px;
-  background: white;
-}
-
-.evidence-sheet h3 {
-  margin: 0 0 12px;
-  color: var(--adventure-muted);
-  font-family: "DM Sans", sans-serif;
-  font-size: 11px;
-  font-weight: 400;
-}
-
-.evidence-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  min-height: 31px;
-  margin-bottom: 5px;
-  padding: 7px 9px;
-  border-radius: 5px;
-  background: #f2f2f2;
-  font-family: "DM Sans", sans-serif;
-  font-size: 11px;
-}
-
-.evidence-row span {
-  min-width: 0;
-}
-
-.evidence-row strong {
-  flex-shrink: 0;
-  font-weight: 600;
-}
-
-.evidence-sheet a {
-  display: inline-block;
-  margin-top: 12px;
-  color: var(--adventure-green);
-  font-family: "DM Sans", sans-serif;
-  font-size: 10px;
-}
-
-/* CONVERSACIÓN */
-
-.investigation-chat {
-  height: auto;
-  min-height: 0;
-  max-height: none;
-  padding: 0;
-  overflow: visible;
-  font-family: "DM Sans", sans-serif;
-}
-
-.investigation-chat .chat-line {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  margin-bottom: 12px;
-}
-
-.investigation-chat .chat-avatar {
-  flex: 0 0 34px;
-  width: 34px;
-  height: 34px;
-  overflow: hidden;
-  border: none;
-  border-radius: 50%;
-  background: transparent;
-}
-
-.investigation-chat .chat-message-body {
-  flex: 1;
-  max-width: 100%;
-  padding: 11px 15px;
-  border-radius: 12px;
-  background: var(--adventure-cream);
-}
-
-.investigation-chat .chat-message-body strong {
-  display: block;
-  margin-bottom: 3px;
-  font-family: "DM Sans", sans-serif;
-  font-size: 11px;
-  font-weight: 700;
-}
-
-.investigation-chat .chat-message-body p {
-  margin: 0;
-  font-family: "DM Sans", sans-serif;
-  font-size: 13px;
-  line-height: 1.5;
-}
-
-/* RESPUESTAS */
-
 .investigation-question {
   margin: 18px 0 15px 44px;
   padding: 15px;
   border-radius: 12px;
   background: var(--adventure-cream);
 }
-
 .investigation-question h2 {
   margin: 0 0 15px;
   font-family: "DM Sans", sans-serif;
   font-size: 17px;
   font-weight: 700;
 }
-
-/* IMPORTANTE: nombres reales del HTML */
-
 .lesson-options {
+  margin-top: 28px;
   display: flex;
   flex-direction: column;
   gap: 7px;
 }
-
 .lesson-option {
+  border-bottom-width: 4px;
+  font-weight: 700;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -2240,15 +1114,15 @@ footer {
   font-family: "DM Sans", sans-serif;
   font-size: 13px;
   cursor: pointer;
-  transition: background .2s, border-color .2s;
+  transition:
+    background 0.2s,
+    border-color 0.2s;
 }
-
 .lesson-option:hover:not(:disabled) {
+  border: none;
   border-color: var(--adventure-green);
   background: var(--adventure-green-light);
 }
-
-
 .lesson-letter {
   display: grid;
   flex: 0 0 23px;
@@ -2261,44 +1135,28 @@ footer {
   font-size: 11px;
   font-weight: 700;
 }
-
 .lesson-option.correct {
   border-color: var(--adventure-green);
   background: var(--adventure-green-light);
 }
-
 .lesson-option.wrong {
   border-color: #e66c6c;
   background: #fff0f0;
 }
-
-/* FEEDBACK Y RESULTADOS */
-
 .lesson-feedback {
+  flex: 1;
   display: flex;
   flex-direction: column;
   gap: 5px;
   font-family: "DM Sans", sans-serif;
   font-size: 12px;
 }
-
-.lesson-feedback:empty {
-  display: none;
-}
-
-.lesson-feedback strong {
-  font-weight: 700;
-}
-
 .result-card {
   padding: 22px;
   border-radius: 12px;
   background: var(--adventure-green-light);
   font-family: "DM Sans", sans-serif;
 }
-
-/* BOTONES INFERIORES */
-
 .investigation-actions.lesson-footer {
   display: flex;
   align-items: center;
@@ -2310,7 +1168,6 @@ footer {
   border-top: 1px solid var(--adventure-line);
   background: white;
 }
-
 .show-evidence {
   border: 0;
   background: transparent;
@@ -2319,8 +1176,8 @@ footer {
   font-size: 12px;
   cursor: pointer;
 }
-
 .investigation-actions .lesson-btn {
+  border-bottom: 4px solid #9dba1f;
   min-width: 160px;
   min-height: 43px;
   padding: 0 22px;
@@ -2334,243 +1191,91 @@ footer {
   text-transform: none;
   cursor: pointer;
 }
-
-.investigation-actions .lesson-btn:hover:not(:disabled) {
+.investigation-actions .lesson-btn:hover:not(:disabled),
+.investigation-chat .question-actions .lesson-btn:hover:not(:disabled) {
   background: #c9e64c;
 }
-
 .investigation-actions .lesson-btn:disabled {
+  border-color: #ddd;
   border: 0;
   background: #e9e9e9;
   color: #999;
   cursor: not-allowed;
 }
-
-/* MODAL DE CONTINUAR AVENTURA */
-
-.resume-dialog {
+.resume-dialog,
+.learning-progress .learning-phase-card strong,
+.learning-progress .learning-phase-card small {
   font-family: "DM Sans", sans-serif;
 }
-
 .resume-dialog h2 {
   font-size: 20px;
   font-weight: 600;
 }
-
 .resume-dialog p {
   color: #777;
   font-size: 13px;
 }
-
 .resume-dialog button {
   font-family: "DM Sans", sans-serif;
   font-size: 13px;
 }
-
-.resume-main {
-  background: #d9f45f;
-}
-
-/* RESPONSIVE */
-
-@media (max-width: 760px) {
-  .investigation-screen {
-    width: calc(100% - 32px);
-  }
-
-  .investigation-top {
-    grid-template-columns: 1fr auto;
-    gap: 15px;
-  }
-
-  .investigation-title {
-    grid-column: 1 / -1;
-  }
-
-  .lesson-progress {
-    grid-column: 1;
-  }
-
-  .finish-link {
-    grid-column: 2;
-  }
-
-  .investigation-body {
-    display: flex !important;
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .investigation-evidence {
-    width: 100%;
-    box-sizing: border-box;
-  }
-
-  .investigation-question {
-    margin-left: 0;
-  }
-
-  .investigation-actions.lesson-footer {
-    flex-wrap: wrap;
-  }
-
-  .lesson-feedback {
-    width: 100%;
-    order: 3;
-  }
-
-  .investigation-actions .lesson-btn {
-    margin-left: auto;
-  }
-}
-
-
-/* =====================================
-   ERRONKA · PANEL DE CONVERSACIÓN
-===================================== */
-
-.investigation-body {
-  align-items: start;
-  min-width: 0;
-}
-
-.investigation-chat {
-  --chat-ane: #ffffff;
-  --chat-mikel: #ffffff;
-  --chat-student: #DFECFF;
-  --chat-text: #171717;
-  --chat-muted: #777777;
-
-  width: 100%;
-  height: min(68vh, 690px);
-  min-height: 420px;
-  max-height: 690px;
-  min-width: 0;
-  padding: 16px;
-  box-sizing: border-box;
-
-  overflow-y: auto;
-  overflow-x: hidden;
-
-  overscroll-behavior-y: contain;
-  scrollbar-gutter: stable;
-
-  font-family: "DM Sans", sans-serif;
-  scroll-behavior: smooth;
-}
-
-/* Barra de desplazamiento */
 .investigation-chat::-webkit-scrollbar {
   width: 7px;
 }
-
-.investigation-chat::-webkit-scrollbar-track {
+.investigation-chat::-webkit-scrollbar-track,
+.resource-plazas,
+.resource-aire,
+.resource-trafico,
+.resource-juventud {
   background: transparent;
 }
-
 .investigation-chat::-webkit-scrollbar-thumb {
   background: #d5d5d5;
   border-radius: 20px;
 }
-
 .investigation-chat::-webkit-scrollbar-thumb:hover {
   background: #a8a8a8;
 }
-
-/* Mensajes */
-.investigation-chat .chat-line {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  margin-bottom: 12px;
-  min-width: 0;
-
-  
-}.investigation-chat .chat-message-body {
-  flex: 1;
-  min-width: 0;
-  max-width: 100%;
-  padding: 12px 15px;
-  border-radius: 12px;
-  color: var(--chat-text);
-  overflow-wrap: anywhere;
-
-  border: 1px solid #B3B3B3;
-}
-
 .investigation-chat .chat-message-body strong {
+  font-family: "DM Sans", sans-serif;
   display: block;
   margin-bottom: 4px;
   font-size: 11px;
   font-weight: 700;
 }
-
-.investigation-chat .chat-message-body p {
-  margin: 0;
-  font-size: 12px;
-  line-height: 1.5;
-}
-
-/* Colores por personaje */
 .investigation-chat .chat-line.speaker-ane .chat-message-body {
   background: var(--chat-ane);
 }
-
 .investigation-chat .chat-line.speaker-mikel .chat-message-body {
   background: var(--chat-mikel);
 }
-
-/* Respuestas del alumno */
 .investigation-chat .chat-line.speaker-student {
   justify-content: flex-end;
 }
-
 .investigation-chat .chat-line.speaker-student .chat-message-body {
   flex: 0 1 82%;
-  background: #E5F0FE;
-  border:none;
+  background: #e5f0fe;
+  border: none;
 }
-
-/* Pregunta y opciones */
 .investigation-chat .investigation-question {
   margin: 18px 0 15px;
   padding: 16px;
   border-radius: 12px;
-  background: #4B75FF;
+  background: #4b75ff;
 }
-
 .investigation-chat .lesson-options {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
-
 .investigation-chat .lesson-option {
   min-height: 42px;
   background: #ffffff;
 }
-
 .investigation-chat .lesson-option:hover:not(:disabled),
 .investigation-chat .lesson-option.selected {
   background: #f8d2e4;
 }
-
-/* Móvil */
-@media (max-width: 760px) {
-  .investigation-chat {
-    height: 62vh;
-    min-height: 350px;
-    max-height: 560px;
-    padding: 10px;
-  }
-
-  .investigation-chat .chat-line.speaker-student
-  .chat-message-body {
-    flex-basis: 90%;
-  }
-}
-
-/* Acciones dentro de la pregunta */
 .question-actions {
   display: flex;
   justify-content: flex-end;
@@ -2579,8 +1284,6 @@ footer {
   padding-top: 12px;
   border-top: 1px solid rgba(0, 0, 0, 0.06);
 }
-
-/* Botón continuar */
 .question-actions .lesson-btn {
   min-width: 135px;
   min-height: 42px;
@@ -2593,16 +1296,14 @@ footer {
   font-size: 12px;
   font-weight: 700;
   cursor: pointer;
-  transition: background .2s, transform .2s;
+  transition:
+    background 0.2s,
+    transform 0.2s;
 }
-
 .question-actions .lesson-btn:hover {
   background: #c9e64c;
   transform: translateY(-1px);
 }
-
-/* BOTONES DENTRO DE LA TARJETA DE PREGUNTA */
-
 .investigation-chat .question-actions {
   display: flex;
   justify-content: flex-end;
@@ -2610,7 +1311,6 @@ footer {
   padding-top: 12px;
   border-top: 1px solid rgba(255, 255, 255, 0.25);
 }
-
 .investigation-chat .question-actions .lesson-btn {
   min-width: 135px;
   min-height: 42px;
@@ -2623,17 +1323,6 @@ footer {
   font-weight: 700;
   cursor: pointer;
 }
-
-.investigation-chat .question-actions .lesson-btn:disabled {
-  background: #e5e5e5;
-  color: #999;
-  cursor: not-allowed;
-}
-
-.investigation-chat .question-actions .lesson-btn:hover:not(:disabled) {
-  background: #c9e64c;
-}
-
 .investigation-chat .question-actions .lesson-btn:disabled {
   background: #e5e5e5;
   color: #999;
@@ -2642,123 +1331,31 @@ footer {
   transform: none;
   box-shadow: none;
 }
-
 .investigation-chat .question-actions .lesson-btn:not(:disabled) {
   background: #d9f45f;
   color: #171717;
   cursor: pointer;
 }
-
-
-/* ==========================================
-   ERRONKA · TARJETA DE RESULTADOS
-========================================== */
-
-.investigation-chat .result-card {
-  padding: 22px;
-  border-radius: 12px;
-  background: #fd67ac !important;
-  color: #171717;
-
-  font-family: "DM Sans", sans-serif !important;
-  font-size: 13px;
-  line-height: 1.55;
-
-  box-shadow: none;
-}
-
-/* Título */
-
-.investigation-chat .result-card h2 {
-  margin: 0 0 16px;
-
-  font-family: "DM Sans", sans-serif !important;
-  font-size: 21px;
-  font-weight: 600;
-  letter-spacing: -0.5px;
-  line-height: 1.3;
-  color: #171717;
-}
-
-/* Resultados y puntuaciones */
-
-.investigation-chat .result-card p {
-  margin: 10px 0;
-
-  font-family: "DM Sans", sans-serif !important;
-  font-size: 13px;
-  font-weight: 400;
-  line-height: 1.6;
-  color: #171717;
-}
-
-/* Separador */
-
-.investigation-chat .result-actions {
-  margin-top: 18px;
-  padding-top: 16px;
-  border-top: 1px solid rgba(23, 23, 23, 0.15);
-}
-
-/* Botón repetir */
-
-.investigation-chat .result-actions .lesson-btn {
-  min-width: 150px;
-  min-height: 42px;
-  padding: 0 20px;
-
-  border: none;
-  border-radius: 9px;
-
-  background: #d9f45f;
-  color: #171717;
-
-  font-family: "DM Sans", sans-serif !important;
-  font-size: 12px;
-  font-weight: 700;
-  text-transform: none;
-
-  cursor: pointer;
-  transition: background 0.2s, transform 0.2s;
-}
-
-.investigation-chat .result-actions .lesson-btn:hover {
-  background: #c9e64c;
-  transform: translateY(-1px);
-}
-
 .investigation-chat .result-actions .lesson-btn:focus-visible {
   outline: 2px solid #171717;
   outline-offset: 3px;
 }
-
-
-/* ==========================================
-   ERRONKA · TARJETA DE RESULTADOS
-========================================== */
-
 .investigation-chat .result-card {
+  font-family: "DM Sans", sans-serif !important;
+  box-shadow: none;
   width: 48%;
   max-width: 48%;
   box-sizing: border-box;
-
   margin: 12px auto;
   padding: 20px;
-
   border-radius: 12px;
   background: #fd67ac !important;
   color: #171717;
-
-  font-family: "DM Sans", sans-serif;
   font-size: 12px;
   line-height: 1.5;
 }
-
-/* TÍTULO MANUSCRITO */
-
 .investigation-chat .result-card h2 {
   margin: 0 0 16px;
-
   font-family: "FF Providence Sans", cursive !important;
   font-size: 25px;
   font-weight: 400;
@@ -2766,89 +1363,43 @@ footer {
   letter-spacing: 0;
   color: #171717;
 }
-
-/* PUNTUACIONES */
-
 .investigation-chat .result-card p {
+  font-family: "DM Sans", sans-serif !important;
+  font-weight: 400;
   margin: 9px 0;
-
-  font-family: "DM Sans", sans-serif;
   font-size: 12px;
   line-height: 1.5;
   color: #171717;
 }
-
-/* SEPARADOR Y BOTÓN */
-
-.investigation-chat .result-actions {
-  display: flex;
-  justify-content: flex-end;
-
-  margin-top: 16px;
-  padding-top: 14px;
-
-  border-top: 1px solid rgba(23, 23, 23, 0.15);
-}
-
-.investigation-chat .result-actions .lesson-btn {
-  min-width: 145px;
-  min-height: 40px;
-
-  border: none;
-  border-radius: 9px;
-
-  background: #d9f45f;
-  color: #171717;
-
-  font-family: "DM Sans", sans-serif;
-  font-size: 12px;
-  font-weight: 700;
-  text-transform: none;
-
-  cursor: pointer;
-}
-
 .investigation-chat .result-actions .lesson-btn:hover {
+  transform: translateY(-1px);
   background: #c9e64c;
 }
-
-/* MÓVIL */
-
-@media (max-width: 760px) {
-  .investigation-chat .result-card {
-    width: calc(100% - 44px);
-    max-width: none;
-    margin-left: 44px;
-  }
-}
-
 .investigation-chat .result-actions {
   display: flex;
   justify-content: center;
   align-items: center;
-
   margin-top: 16px;
   padding-top: 14px;
-
   border-top: 1px solid rgba(23, 23, 23, 0.15);
 }
-
 .investigation-chat .result-actions .lesson-btn {
+  padding: 0 20px;
+  font-family: "DM Sans", sans-serif !important;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+  text-transform: none;
+  cursor: pointer;
   min-width: 145px;
   min-height: 40px;
   border: none;
   border-radius: 9px;
-
   background: #d9f45f;
   color: #171717;
-
-  font-family: "DM Sans", sans-serif;
   font-size: 12px;
   font-weight: 700;
 }
-
-/* CENTRAR REPETIR AVENTURA */
-
 .investigation-chat .result-card .result-actions {
   display: flex !important;
   justify-content: center !important;
@@ -2856,20 +1407,20 @@ footer {
   width: 100% !important;
   text-align: center !important;
 }
-
 .investigation-chat .result-card .result-actions button.lesson-btn {
   display: block !important;
   margin-left: auto !important;
   margin-right: auto !important;
   float: none !important;
 }
-
-
-/* ==========================================
-   PANTALLA DE INVESTIGACIÓN
-========================================== */
-
 .investigation-screen {
+  --adventure-green: #079f5a;
+  --adventure-green-light: #e5f5e7;
+  --adventure-yellow: #e5f06a;
+  --adventure-cream: #fff9f0;
+  --adventure-ink: #171717;
+  --adventure-muted: #777;
+  --adventure-line: #e5e5e5;
   display: flex;
   flex-direction: column;
   width: 100%;
@@ -2881,56 +1432,51 @@ footer {
   font-family: Arial, Helvetica, sans-serif;
   color: #111;
 }
-
-/* Cabecera */
-
 .investigation-top {
-  display: grid;
+  display: grid !important;
   grid-template-columns: minmax(190px, 1fr) minmax(330px, 2fr) auto;
   gap: 28px;
   align-items: start;
   flex-shrink: 0;
   padding: 14px 0;
 }
-
 .investigation-title {
+  align-items: flex-start;
   display: flex;
   flex-direction: column;
   gap: 5px;
   font-size: 17px;
 }
-
 .investigation-title span {
+  font-family: "DM Sans", sans-serif;
   font-size: 13px;
   color: #666;
 }
-
 .finish-link {
+  font-family: "DM Sans", sans-serif;
+  cursor: pointer;
   background: none;
   border: 0;
   font-size: 13px;
   font-weight: 700;
   padding: 5px;
 }
-
-/* ==========================================
-   CUERPO PRINCIPAL
-========================================== */
-
 .investigation-body {
-  display: grid;
+  display: grid !important;
+  align-items: start;
+  min-width: 0;
   grid-template-columns: minmax(280px, 0.9fr) minmax(0, 2.1fr);
   gap: 24px;
   flex: 1 1 auto;
   min-height: 0;
   overflow: hidden;
 }
-
-/* ==========================================
-   PANEL DE EVIDENCIAS
-========================================== */
-
 .investigation-evidence {
+  align-self: start;
+  width: 100%;
+  max-height: 100%;
+  overflow: visible;
+  border: 0;
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -2943,27 +1489,26 @@ footer {
   scrollbar-width: thin;
   scrollbar-color: #b7d9c8 transparent;
 }
-
 .evidence-head {
+  padding: 2px 3px 12px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-shrink: 0;
 }
-
 .evidence-head h2 {
+  font-family: "DM Sans", sans-serif;
   margin: 0 0 10px;
   color: #fff;
   font-size: 14px;
   font-weight: 700;
 }
-
 .evidence-close {
+  color: white;
+  border: 0;
+  background: transparent;
   display: none;
 }
-
-/* Hoja interior */
-
 .evidence-sheet {
   width: 100%;
   min-width: 0;
@@ -2971,17 +1516,17 @@ footer {
   border-radius: 11px;
   background: #fff;
 }
-
 .evidence-sheet h3 {
+  font-family: "DM Sans", sans-serif;
   margin: 0 0 10px;
   color: #777;
   font-size: 11px;
   font-weight: 500;
 }
-
-/* Filas de datos */
-
 .evidence-row {
+  justify-content: space-between;
+  min-height: 31px;
+  font-family: "DM Sans", sans-serif;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
@@ -2996,18 +1541,16 @@ footer {
   line-height: 1.35;
   transition: background 0.2s ease;
 }
-
 .evidence-row:hover {
   background: #eaeaea;
 }
-
 .evidence-row span {
   min-width: 0;
   color: #444;
   overflow-wrap: anywhere;
 }
-
 .evidence-row strong {
+  flex-shrink: 0;
   color: #111;
   text-align: right;
   white-space: nowrap;
@@ -3015,10 +1558,8 @@ footer {
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
-
-/* Enlace a los datos oficiales */
-
 .evidence-sheet a {
+  font-family: "DM Sans", sans-serif;
   display: inline-block;
   margin-top: 12px;
   color: #079f5a;
@@ -3026,12 +1567,20 @@ footer {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-
-/* ==========================================
-   PANEL DE CHAT
-========================================== */
-
 .investigation-chat {
+  overflow: visible;
+  --chat-ane: #ffffff;
+  --chat-mikel: #ffffff;
+  --chat-student: #dfecff;
+  --chat-text: #171717;
+  --chat-muted: #777777;
+  width: 100%;
+  max-height: 690px;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+  font-family: "DM Sans", sans-serif;
   min-width: 0;
   height: 100%;
   min-height: 0;
@@ -3039,117 +1588,46 @@ footer {
   padding: 10px 12px 25px 0;
   scroll-behavior: smooth;
 }
-
 .investigation-chat .chat-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
   margin-bottom: 10px;
 }
-
 .investigation-chat .chat-avatar {
+  flex: 0 0 34px;
+  overflow: hidden;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
   width: 32px;
   height: 32px;
   flex-basis: 32px;
   font-size: 13px;
 }
-
 .investigation-chat .chat-message-body {
+  background: var(--adventure-cream);
+  flex: 1;
+  min-width: 0;
+  color: var(--chat-text);
+  overflow-wrap: anywhere;
+  border: 1px solid #b3b3b3;
   max-width: 90%;
   padding: 9px 13px;
   border-radius: 11px;
 }
-
 .investigation-chat .chat-message-body p {
+  font-family: "DM Sans", sans-serif;
+  margin: 0;
+  line-height: 1.5;
   font-size: 14px;
 }
-
-/* ==========================================
-   TABLET Y MÓVIL
-========================================== */
-
-@media (max-width: 800px) {
-  .investigation-screen {
-    height: calc(100dvh - 75px);
-  }
-
-  .investigation-top {
-    grid-template-columns: 1fr auto;
-    gap: 12px;
-    padding: 10px 0;
-  }
-
-  .finish-link {
-    grid-column: 2;
-    grid-row: 1;
-  }
-
-  .investigation-body {
-    display: block;
-    overflow: hidden;
-  }
-
-  .investigation-evidence {
-    display: none;
-    position: fixed;
-    z-index: 1100;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    width: 100%;
-    height: auto;
-    max-height: 75dvh;
-    overflow-y: auto;
-    padding: 16px;
-    border-radius: 18px 18px 0 0;
-    box-shadow: 0 -12px 40px #0003;
-  }
-
-  .investigation-evidence.open {
-    display: flex;
-  }
-
-  .evidence-close {
-    display: inline-block;
-    border: 0;
-    background: #fff;
-    border-radius: 6px;
-    padding: 6px 10px;
-  }
-
-  .evidence-sheet {
-    padding: 12px;
-  }
-
-  .evidence-row {
-    font-size: 12px;
-    padding: 9px 10px;
-  }
-
-  .evidence-row strong {
-    font-size: 12px;
-  }
-
-  .investigation-chat {
-    height: 100%;
-    overflow-y: auto;
-    padding-right: 0;
-  }
-
-  .investigation-actions {
-    justify-content: space-between;
-  }
-
-  .investigation-actions .show-evidence {
-    display: inline-block;
-  }
-}
-
-
-
-/* Página 3 — Progreso: imagen y tres barras horizontales */
-.learning-progress {
-  max-width: 1250px;
-  margin: 38px auto 60px;
-}
 .learning-progress-head {
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 360px);
+  align-items: start;
+  gap: 30px;
+  margin-bottom: 44px;
   display: block;
   margin: 0 0 48px;
 }
@@ -3178,46 +1656,24 @@ footer {
   line-height: 1.35;
   overflow-wrap: anywhere;
 }
-.learning-progress-head h1,
-.learning-progress-head p {
-  display: none;
-}
 .learning-journey {
+  flex-direction: column;
+  gap: 6px;
+  background: #f4f4f4;
+  border-radius: 16px;
+  padding: 22px;
   display: none;
 }
 .learning-section-heading {
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
   display: none;
 }
-.global-competence-grid {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-  margin: -280px 0 65px 290px;
-}
-.global-competence-card {
-  position: relative;
-  display: grid;
-  grid-template-columns: 120px minmax(160px, 1fr) minmax(160px, 2fr) 58px;
-  align-items: center;
-  gap: 12px;
-  min-height: 70px;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-}
-
-.global-competence-card h3 {
-  margin: 0;
-  font-size: 14px;
-  font-weight: 600;
-}
-.global-competence-card p {
-  margin: 0;
-  color: #888;
-  font-size: 11px;
-  line-height: 1.35;
-}
 .global-percent {
+  margin-top: auto;
   position: relative;
   z-index: 1;
   display: grid;
@@ -3232,136 +1688,52 @@ footer {
   font-weight: 600;
   box-shadow: 0 3px 8px #0002;
 }
-.global-competence-card .learning-meter {
-  position: absolute;
-  left: 292px;
-  right: 42px;
-  top: 12px;
-  z-index: 0;
-  height: 46px;
-  margin: 0;
-  border-radius: 10px;
-  background: #d0d0d0;
-}
-.global-competence-card .learning-meter > span {
-  border-radius: 10px;
-  background: #a9a9a9;
-}
-.global-competence-card small {
-  display: none;
-}
 .learning-adventures {
+  display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 25px;
 }
 .learning-adventure-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  background: #fff;
+  text-align: left;
+  color: #111;
   min-height: 100px;
   border: 1px solid #222;
   border-radius: 0;
   padding: 12px;
 }
-
 .learning-adventure-copy strong {
   font-family: var(--pdf-hand);
   font-size: 15px;
 }
 .learning-adventure-copy small {
+  color: #666;
   font-size: 10px;
 }
 .learning-adventure-copy .learning-meter {
+  margin: 3px 0 0;
   height: 4px;
 }
 .learning-adventure-arrow {
+  font-weight: 700;
+  white-space: nowrap;
   font-size: 10px;
 }
-
-/* CORRECCIÓN DE COMPETENCIAS Y BARRAS DE PROGRESO */
-
 .global-competence-grid {
-  display: grid !important;
   grid-template-columns: 1fr !important;
-  gap: 20px !important;
-  width: 100% !important;
-  margin: 25px 0 55px !important;
-}
-
-.global-competence-card {
-  position: relative !important;
-  display: grid !important;
-  grid-template-columns: 150px minmax(0, 1fr) 55px !important;
-  grid-template-rows: auto auto !important;
-  align-items: center !important;
-  gap: 10px 15px !important;
-  min-height: 0 !important;
-  padding: 12px 0 !important;
-  border: none !important;
-  border-radius: 0 !important;
-}
-
-.global-competence-card h3 {
-  grid-column: 1;
-  grid-row: 1;
-  margin: 0;
-  font-size: 14px;
-}
-
-.global-competence-card p {
-  display: block !important;
-  grid-column: 2;
-  grid-row: 1;
-  margin: 0;
-  font-size: 12px;
-}
-
-.global-competence-card .global-percent {
-  position: static !important;
-  grid-column: 3;
-  grid-row: 1;
-  width: auto;
-  height: auto;
-  border: none;
-  border-radius: 0;
-  background: transparent;
-  color: #333;
-  box-shadow: none;
-  font-size: 12px;
-}
-
-.global-competence-card .learning-meter {
-  position: relative !important;
-  grid-column: 1 / -1;
-  grid-row: 2;
-  width: 100%;
-  height: 8px !important;
-  margin: 0 !important;
-  border-radius: 20px;
-  background: #e5e5e5;
-}
-
-.global-competence-card .learning-meter > span {
-  border-radius: 20px;
-  background: #171717;
-}
-
-.global-competence-card small {
-  display: block !important;
-  grid-column: 1 / -1;
-  font-size: 11px;
-}
-
-/* =====================================
-   COMPETENCIAS - DISEÑO CORREGIDO
-===================================== */
-
-.global-competence-grid {
   display: flex !important;
   flex-direction: column !important;
   gap: 22px !important;
   width: 100% !important;
   margin: 25px 0 45px !important;
 }
-
 .global-competence-card {
+  flex-direction: column;
+  grid-template-rows: auto auto !important;
   position: relative !important;
   display: grid !important;
   grid-template-columns: minmax(0, 1fr) auto !important;
@@ -3378,9 +1750,6 @@ footer {
   border-bottom: 1px solid #e8e8e8 !important;
   border-radius: 0 !important;
 }
-
-/* Título y descripción */
-
 .global-competence-card .competence-info {
   grid-area: info;
   display: flex;
@@ -3388,25 +1757,26 @@ footer {
   gap: 7px;
   min-width: 0;
 }
-
 .global-competence-card h3 {
+  grid-column: 1;
+  grid-row: 1;
   margin: 0 !important;
   font-family: "DM Sans", sans-serif;
   font-size: 15px !important;
   font-weight: 600;
 }
-
 .global-competence-card p {
+  grid-column: 2;
+  grid-row: 1;
   display: block !important;
   margin: 0 !important;
   color: #777;
   font-size: 12px !important;
   line-height: 1.5;
 }
-
-/* Porcentaje */
-
 .global-competence-card .global-percent {
+  grid-column: 3;
+  grid-row: 1;
   position: static !important;
   grid-area: percent;
   display: block;
@@ -3422,10 +1792,13 @@ footer {
   font-weight: 600;
   white-space: nowrap;
 }
-
-/* Barra de progreso */
-
 .global-competence-card .learning-meter {
+  left: 292px;
+  right: 42px;
+  top: 12px;
+  z-index: 0;
+  grid-column: 1 / -1;
+  grid-row: 2;
   position: relative !important;
   inset: auto !important;
   grid-area: meter;
@@ -3437,17 +1810,15 @@ footer {
   border-radius: 20px;
   background: #e8e8e8 !important;
 }
-
-.global-competence-card .learning-meter > span {
+.global-competence-card .learning-meter > span,
+.learning-phase-card .learning-meter > span {
   display: block;
   height: 100%;
   border-radius: 20px;
   background: #171717 !important;
 }
-
-/* Información inferior */
-
 .global-competence-card small {
+  grid-column: 1 / -1;
   display: block !important;
   grid-area: details;
   margin: 0;
@@ -3455,18 +1826,12 @@ footer {
   font-size: 11px;
   line-height: 1.4;
 }
-
-/* =====================================
-   RESULTADOS POR FASES
-===================================== */
-
 .learning-phase-grid {
   display: grid !important;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
   width: 100%;
 }
-
 .learning-phase-card {
   position: relative !important;
   display: flex !important;
@@ -3480,16 +1845,13 @@ footer {
   border-radius: 14px;
   background: #fff;
 }
-
 .learning-phase-card h3 {
   margin: 0;
   font-size: 16px;
 }
-
 .learning-phase-card strong {
   font-size: 13px;
 }
-
 .learning-phase-card .learning-meter {
   position: relative !important;
   inset: auto !important;
@@ -3500,65 +1862,35 @@ footer {
   border-radius: 20px;
   background: #e8e8e8 !important;
 }
-
-.learning-phase-card .learning-meter > span {
-  display: block;
-  height: 100%;
-  border-radius: 20px;
-  background: #171717 !important;
-}
-
 .learning-phase-card small {
   color: #777;
   font-size: 11px;
 }
-
-/* Adaptación móvil */
-
-@media (max-width: 760px) {
-  .learning-phase-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .global-competence-card {
-    gap: 10px;
-  }
-}
-
-
-/* PROGRESO: ilustración izquierda y competencias derecha */
-
 @media (min-width: 761px) {
-
   .learning-progress {
     display: grid !important;
     grid-template-columns: minmax(240px, 0.75fr) minmax(0, 2fr);
     column-gap: 55px;
     align-items: start;
   }
-
   .learning-progress-head {
     grid-column: 1;
     grid-row: 1;
     margin: 0 !important;
   }
-
   .learning-progress-head > div:first-child {
     min-height: 255px;
     padding: 20px 0 0 0;
   }
-
   .learning-progress-head > div:first-child::before {
     left: 0;
     top: 0;
     width: 100%;
     height: 255px;
   }
-
   .learning-progress-head .eyebrow {
     display: none;
   }
-
   .global-competence-grid {
     grid-column: 2;
     grid-row: 1;
@@ -3568,44 +1900,19 @@ footer {
     margin: 0 !important;
     gap: 20px !important;
   }
-
   .global-competence-card {
     width: 100% !important;
   }
-
   .learning-adventures {
     grid-column: 1 / -1;
     grid-row: 2;
     margin-top: 35px;
   }
-}
-
-/* Adaptación móvil */
-@media (max-width: 760px) {
-  .learning-progress {
-    display: block !important;
-  }
-
-  .global-competence-grid {
-    margin: 20px 0 45px !important;
-  }
-}
-
-
-/* =========================================
-   FIX: TARJETAS DE AVENTURAS EN MI PROGRESO
-========================================= */
-
-@media (min-width: 761px) {
-
-  /* La sección de competencias permanece a la derecha */
   .learning-progress > .learning-section:nth-of-type(1) {
     grid-column: 2;
     grid-row: 1;
     min-width: 0;
   }
-
-  /* Las aventuras ocupan todo el ancho inferior */
   .learning-progress > .learning-section:nth-of-type(2) {
     grid-column: 1 / -1 !important;
     grid-row: 2 !important;
@@ -3613,8 +1920,6 @@ footer {
     min-width: 0 !important;
     margin-top: 35px;
   }
-
-  /* Dos tarjetas por fila */
   .learning-progress .learning-adventures {
     display: grid !important;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
@@ -3622,8 +1927,6 @@ footer {
     width: 100% !important;
     max-width: none !important;
   }
-
-  /* Recuperar dimensiones de las tarjetas */
   .learning-progress .learning-adventure-card {
     display: flex !important;
     flex-direction: row !important;
@@ -3636,7 +1939,6 @@ footer {
     gap: 15px !important;
     box-sizing: border-box !important;
   }
-
   .learning-progress .learning-adventure-copy {
     display: flex !important;
     flex: 1 !important;
@@ -3644,7 +1946,6 @@ footer {
     min-width: 0 !important;
     gap: 8px !important;
   }
-
   .learning-progress .learning-adventure-copy strong {
     display: block !important;
     width: 100% !important;
@@ -3653,90 +1954,47 @@ footer {
     overflow-wrap: normal !important;
     word-break: normal !important;
   }
-
   .learning-progress .learning-adventure-copy small {
     display: block !important;
     font-size: 11px !important;
   }
-
   .learning-progress .learning-adventure-copy .learning-meter {
     position: relative !important;
     width: 100% !important;
     height: 5px !important;
     margin: 0 !important;
   }
-
   .learning-progress .learning-adventure-arrow {
     flex-shrink: 0 !important;
     white-space: nowrap !important;
     font-size: 11px !important;
   }
 }
-
-/* MÓVIL */
-@media (max-width: 760px) {
-  .learning-progress .learning-adventures {
-    display: grid !important;
-    grid-template-columns: 1fr !important;
-    gap: 15px !important;
-  }
-
-  .learning-progress .learning-adventure-card {
-    width: 100% !important;
-    min-width: 0 !important;
-  }
-}
-
-/* UNIFICAR TIPOGRAFÍA EN MI PROGRESO */
-
-/* Títulos de competencias */
-.learning-progress .global-competence-card h3 {
-  font-family: "FF Providence Sans", sans-serif !important;
-  font-size: 19px !important;
-  font-weight: 400 !important;
-}
-
-/* Títulos de aventuras */
 .learning-progress .learning-adventure-copy strong {
   font-family: "FF Providence Sans", sans-serif !important;
   font-size: 17px !important;
   font-weight: 400 !important;
 }
-
-/* Descripciones y textos secundarios */
 .learning-progress .global-competence-card p,
 .learning-progress .global-competence-card small,
-.learning-progress .learning-adventure-copy small {
-  font-family: "DM Sans", sans-serif !important;
-}
-
-/* Porcentajes y botones */
+.learning-progress .learning-adventure-copy small,
 .learning-progress .global-percent,
-.learning-progress .learning-adventure-arrow {
+.learning-progress .learning-adventure-arrow,
+.learning-progress:has(.learning-detail-head) .global-competence-card p,
+.learning-progress:has(.learning-detail-head) .global-competence-card small {
   font-family: "DM Sans", sans-serif !important;
 }
-
-/* Barras de progreso ERRONKA: amarillo y verde */
-
 .learning-progress .learning-meter {
-  background: #E5F0FE !important;
+  background: #e5f0fe !important;
   border-radius: 20px !important;
   overflow: hidden;
   height: 8px !important;
 }
-
 .learning-progress .learning-meter > span {
   background: #07a054 !important;
   border-radius: 20px !important;
   height: 100%;
 }
-
-
-/* =========================================
-   ERRONKA - DISEÑO DETALLE DE AVENTURA
-========================================= */
-
-/* Recuperar estructura vertical del detalle */
 .learning-progress:has(.learning-detail-head) {
   display: flex !important;
   flex-direction: column !important;
@@ -3745,8 +2003,6 @@ footer {
   margin: 0 auto;
   gap: 0 !important;
 }
-
-/* Volver a progreso */
 .learning-progress .learning-back {
   align-self: flex-start;
   margin-bottom: 35px;
@@ -3759,49 +2015,17 @@ footer {
   font-weight: 600;
   cursor: pointer;
 }
-
-/* Cabecera de la aventura */
 .learning-progress .learning-detail-head {
   display: block !important;
   width: 100%;
   margin: 0 0 38px !important;
 }
-
-.learning-progress .learning-detail-head .eyebrow {
-  margin-bottom: 12px;
-  font-family: "DM Sans", sans-serif;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
-
-.learning-progress .learning-detail-head h1 {
-  max-width: 100%;
-  margin: 0 0 8px !important;
-  font-family: "FF Providence Sans", sans-serif !important;
-  font-size: clamp(32px, 4vw, 46px) !important;
-  font-weight: 400 !important;
-  line-height: 1.15 !important;
-  overflow-wrap: normal;
-}
-
-.learning-progress .learning-detail-head p {
-  margin: 0;
-  font-family: "DM Sans", sans-serif;
-  font-size: 13px;
-  color: #777;
-}
-
-/* Secciones */
 .learning-progress:has(.learning-detail-head) .learning-section {
   display: block !important;
   width: 100% !important;
   margin: 0 0 38px !important;
   min-width: 0 !important;
 }
-
-/* Títulos de sección */
 .learning-progress:has(.learning-detail-head) .learning-section h2 {
   margin: 0 0 22px;
   font-family: "DM Sans", sans-serif;
@@ -3809,15 +2033,12 @@ footer {
   font-weight: 500;
   line-height: 1.3;
 }
-
-/* Resultados por fases */
 .learning-progress .learning-phase-grid {
   display: grid !important;
   grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   gap: 16px !important;
   width: 100%;
 }
-
 .learning-progress .learning-phase-card {
   display: flex !important;
   flex-direction: column !important;
@@ -3829,147 +2050,60 @@ footer {
   border-radius: 14px;
   background: white;
 }
-
 .learning-progress .learning-phase-card h3 {
   margin: 0;
   font-family: "DM Sans", sans-serif;
   font-size: 15px;
   font-weight: 500;
 }
-
-.learning-progress .learning-phase-card strong,
-.learning-progress .learning-phase-card small {
-  font-family: "DM Sans", sans-serif;
-}
-
-/* Competencias */
-.learning-progress:has(.learning-detail-head)
-.global-competence-grid {
+.learning-progress:has(.learning-detail-head) .global-competence-grid {
   display: flex !important;
   flex-direction: column !important;
   width: 100% !important;
   gap: 12px !important;
   margin: 0 !important;
 }
-
-.learning-progress:has(.learning-detail-head)
-.global-competence-card {
+.learning-progress:has(.learning-detail-head) .global-competence-card {
   width: 100% !important;
   padding: 16px 0 !important;
 }
-
-.learning-progress:has(.learning-detail-head)
-.global-competence-card h3 {
-  font-family: "FF Providence Sans", sans-serif !important;
-  font-size: 19px !important;
-  font-weight: 400 !important;
+.learning-progress .learning-continue:active {
+  transform: translateY(0);
 }
-
-.learning-progress:has(.learning-detail-head)
-.global-competence-card p,
-.learning-progress:has(.learning-detail-head)
-.global-competence-card small {
-  font-family: "DM Sans", sans-serif !important;
-}
-
-/* Botón continuar */
 .learning-progress .learning-continue {
-  display: inline-flex !important;
-  align-self: flex-start !important;
-  justify-content: center;
   width: auto !important;
   min-width: 230px;
-  margin: 0 0 40px !important;
-  padding: 17px 25px;
-  border: none;
-  border-radius: 10px;
-  background: #171717;
-  color: white;
-  font-family: "DM Sans", sans-serif;
   font-size: 13px;
   font-weight: 600;
-}
-
-/* Adaptación móvil */
-@media (max-width: 760px) {
-  .learning-progress .learning-phase-grid {
-    grid-template-columns: 1fr !important;
-  }
-
-  .learning-progress .learning-detail-head h1 {
-    font-size: 32px !important;
-  }
-
-  .learning-progress .learning-section h2 {
-    font-size: 22px;
-  }
-
-  .learning-progress .learning-continue {
-    width: 100% !important;
-  }
-}
-
-/* Botón continuar aventura */
-.learning-progress .learning-continue {
   background: #fd67ac !important;
   color: black !important;
   border: none !important;
   border-radius: 12px !important;
   padding: 16px 28px !important;
   font-family: "DM Sans", sans-serif !important;
-  transition: background 0.2s ease, transform 0.2s ease;
-}
-
-
-/* Al pulsar */
-.learning-progress .learning-continue:active {
-  transform: translateY(0);
-}
-
-/* Centrar botón continuar aventura */
-.learning-progress .learning-continue {
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
   display: flex !important;
   margin: 25px auto 40px !important;
   justify-content: center !important;
   align-self: center !important;
 }
-
-/* =================================
-   AJUSTES CABECERA Y COMPETENCIAS
-================================= */
-
-/* Colocar el curso debajo del título */
 .learning-progress .learning-detail-head > div {
   display: flex !important;
   flex-direction: column !important;
 }
-
 .learning-progress .learning-detail-head h1 {
+  max-width: 100%;
+  margin: 0 0 8px !important;
+  font-family: "FF Providence Sans", sans-serif !important;
+  font-size: clamp(32px, 4vw, 46px) !important;
+  font-weight: 400 !important;
+  line-height: 1.15 !important;
+  overflow-wrap: normal;
   order: 1;
 }
-
-.learning-progress .learning-detail-head .eyebrow {
-  order: 2;
-  margin-top: 8px !important;
-  margin-bottom: 5px !important;
-}
-
-.learning-progress .learning-detail-head p {
-  order: 3;
-}
-
-/* Competencias en DM Sans */
-.learning-progress .global-competence-card h3 {
-  font-family: "DM Sans", sans-serif !important;
-  font-size: 15px !important;
-  font-weight: 600 !important;
-  letter-spacing: normal !important;
-}
-
-/* FORZAR DM SANS EN LOS NOMBRES DE COMPETENCIAS */
-
-.learning-progress:has(.learning-detail-head)
-.global-competence-card h3 {
+.learning-progress:has(.learning-detail-head) .global-competence-card h3 {
   font-family: "DM Sans", sans-serif !important;
   font-size: 15px !important;
   font-weight: 600 !important;
@@ -3977,8 +2111,6 @@ footer {
   letter-spacing: 0 !important;
   text-transform: none !important;
 }
-
-/* Mensaje de aventura sin comenzar */
 .learning-progress .learning-empty {
   font-family: "DM Sans", sans-serif !important;
   font-size: 14px !important;
@@ -3989,73 +2121,27 @@ footer {
   color: #555555 !important;
   margin: 35px 0 !important;
 }
-
-/* Texto de estado de la aventura */
 .learning-progress .learning-detail-head .eyebrow {
+  text-transform: uppercase;
+  order: 2;
+  margin-top: 8px !important;
+  margin-bottom: 5px !important;
   font-family: "DM Sans", sans-serif !important;
   font-size: 10px !important;
   font-weight: 600 !important;
   letter-spacing: 0.1em !important;
 }
-
-/* Número de preguntas respondidas */
 .learning-progress .learning-detail-head p {
+  margin: 0;
+  color: #777;
+  order: 3;
   font-family: "DM Sans", sans-serif !important;
   font-size: 12px !important;
 }
-
-/* ==========================================
-   ERRONKA · SELECTOR DE CURSO EN PROGRESO
-========================================== */
-
-.learning-progress > .progress-course-selector {
-  grid-column: 1 / -1 !important;
-  grid-row: 1 !important;
-
-  display: flex !important;
-  justify-content: center !important;
-  align-items: center !important;
-
-  width: 100% !important;
-  max-width: none !important;
-  margin: 0 auto 38px !important;
-}
-
-.learning-progress > .progress-course-selector .course-selector-card {
-  width: 100% !important;
-  max-width: 650px !important;
-  margin: 0 auto !important;
-}
-
-.learning-progress > .progress-course-selector .course-tabs {
-  display: grid !important;
-  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-  width: 100% !important;
-}
-
 .learning-progress > .progress-course-selector .course-tabs button {
   height: 44px !important;
   font-size: 12px !important;
 }
-
-@media (max-width: 760px) {
-  .learning-progress > .progress-course-selector {
-    margin-bottom: 26px !important;
-  }
-
-  .learning-progress > .progress-course-selector .course-selector-card {
-    max-width: 100% !important;
-  }
-}
-
-/* ERRONKA - Anchura definitiva del selector en Progreso */
-
-.learning-progress > .progress-course-selector {
-  display: flex !important;
-  justify-content: center !important;
-  width: 100% !important;
-}
-
 .learning-progress > .progress-course-selector app-course-selector {
   display: block !important;
   flex: 0 1 650px !important;
@@ -4063,40 +2149,48 @@ footer {
   max-width: 100% !important;
   min-width: 0 !important;
 }
-
-.learning-progress > .progress-course-selector .course-selector-card {
-  display: block !important;
-  width: 100% !important;
-  max-width: none !important;
-  box-sizing: border-box !important;
-}
-
 .learning-progress > .progress-course-selector .course-tabs {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
   width: 100% !important;
   box-sizing: border-box !important;
 }
-
 @media (max-width: 700px) {
+  .learning-progress {
+    margin: 25px auto;
+  }
+  .learning-progress-head {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-bottom: 35px;
+  }
+  .global-competence-grid,
+  .learning-phase-grid {
+    grid-template-columns: 1fr;
+  }
+  .global-competence-card {
+    min-height: 200px;
+  }
+  .learning-detail-head {
+    gap: 12px;
+  }
+  .learning-adventure-arrow {
+    font-size: 0;
+  }
+  .learning-adventure-arrow::after {
+    content: "→";
+    font-size: 22px;
+  }
   .learning-progress > .progress-course-selector app-course-selector {
     flex-basis: 100% !important;
     width: 100% !important;
   }
 }
-
-/* Página 4 — Recursos: cuatro bloques de texto flotantes y dos plantas */
 .pdf-resources {
   position: relative;
   min-height: 570px;
   max-width: 1250px;
   margin: 35px auto 55px;
-}
-.resources-grid {
-  position: relative;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  align-items: start;
-  gap: 20px;
-  min-height: 500px;
 }
 .resource-card {
   position: relative;
@@ -4143,12 +2237,6 @@ footer {
   text-decoration: none;
   color: #111;
 }
-.resource-plazas,
-.resource-aire,
-.resource-trafico,
-.resource-juventud {
-  background: transparent;
-}
 .resources-plant {
   position: absolute;
   z-index: 0;
@@ -4169,10 +2257,14 @@ footer {
   object-fit: contain;
 }
 .resources-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 20px;
+  min-height: 500px;
   z-index: 1;
 }
-
-/* Página 5 — Cómo funciona: ilustración izquierda y cinco pasos */
 .pdf-how {
   position: relative;
   display: grid;
@@ -4216,8 +2308,6 @@ footer {
   font-weight: 400;
   line-height: 1.4;
 }
-
-/* Ajustes de detalle y responsive */
 .chat-avatar svg {
   display: block;
 }
@@ -4239,7 +2329,304 @@ footer {
     margin-left: 250px;
   }
 }
+.progress-panel {
+  width: 100%;
+  padding: clamp(18px, 2.2vw, 30px);
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.045);
+}
+.progress-course-selector {
+  display: flex;
+  justify-content: stretch;
+  width: 100%;
+  margin: 0 0 38px;
+}
+.progress-course-selector .course-selector-card {
+  width: 100%;
+  max-width: none;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 17px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+.progress-course-selector .course-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+  padding: 8px;
+  background: #f5f5f5;
+  border: 1px solid #eee;
+  border-radius: 17px;
+}
+.progress-course-selector .course-tabs button {
+  position: relative;
+  height: 39px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #777;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.progress-course-selector .course-tabs button.selected {
+  background: #fff;
+  color: #171717;
+  font-weight: 700;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+}
+.progress-course-selector .course-tabs button:focus-visible {
+  outline: 2px solid #079f5a;
+  outline-offset: 2px;
+}
+@media (max-width: 620px) {
+  .site {
+    padding-inline: 16px;
+  }
+  .header {
+    padding: 10px 12px;
+  }
+  .header-top {
+    grid-template-columns: 36px minmax(0, 1fr) auto;
+    gap: 5px;
+  }
+  .header .logo {
+    font-size: 19px;
+    letter-spacing: 0.03em;
+  }
+  .mobile-menu-button {
+    font-size: 23px;
+    padding: 4px;
+  }
+  .header-languages {
+    gap: 2px;
+  }
+  .header-languages button {
+    font-size: 11px;
+    padding: 2px;
+  }
+  .page {
+    margin: 40px auto;
+  }
+  .page h1 {
+    font-size: 48px;
+  }
+  .progress-course-selector {
+    margin-bottom: 26px;
+  }
+}
+.learning-progress {
+  color: #111;
+  font-family: Arial, Helvetica, sans-serif;
+  display: grid !important;
+  grid-template-columns: minmax(250px, 0.75fr) minmax(0, 2fr) !important;
+  column-gap: clamp(28px, 4vw, 55px) !important;
+  row-gap: 28px !important;
+  align-items: start !important;
+  width: min(100% - 48px, 1250px) !important;
+  max-width: 1250px !important;
+  margin: 38px auto 60px !important;
+  box-sizing: border-box !important;
+}
+.learning-progress > .progress-course-selector {
+  align-items: center !important;
+  max-width: none !important;
+  display: flex !important;
+  justify-content: center !important;
+  grid-column: 1 / -1 !important;
+  grid-row: 1 !important;
+  width: 100% !important;
+  margin: 0 0 8px !important;
+}
+.learning-progress > .progress-course-selector .course-selector-card {
+  margin: 0 auto !important;
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: none !important;
+}
+.learning-progress > .learning-progress-head {
+  grid-column: 1 !important;
+  grid-row: 2 !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+.learning-progress > .learning-section[aria-labelledby="global-competences"] {
+  grid-column: 2 !important;
+  grid-row: 2 !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+.learning-progress > .learning-section[aria-labelledby="my-adventures"] {
+  grid-column: 1 / -1 !important;
+  grid-row: 3 !important;
+  min-width: 0 !important;
+  margin: 28px 0 0 !important;
+}
+.learning-progress
+  > .learning-section[aria-labelledby="my-adventures"]
+  .learning-section-heading {
+  display: flex !important;
+}
+.learning-progress .global-competence-grid {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  margin: 0 !important;
+  gap: 0 !important;
+}
+.learning-progress .global-competence-card {
+  display: grid !important;
+  grid-template-columns: minmax(100px, 0.8fr) minmax(0, 1.8fr) auto !important;
+  align-items: center !important;
+  width: 100% !important;
+  min-height: 78px !important;
+  padding: 12px 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid #e5e5e5 !important;
+  border-radius: 0 !important;
+  box-sizing: border-box !important;
+}
+.learning-progress .global-competence-card h3 {
+  font-family: "DM Sans", sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: normal !important;
+  font-size: 15px !important;
+}
+.learning-progress .global-competence-card p {
+  margin: 0 !important;
+  font-size: 12px !important;
+}
+.learning-progress .global-percent {
+  position: static !important;
+  display: block !important;
+  width: auto !important;
+  height: auto !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #111 !important;
+  box-shadow: none !important;
+  font-size: 13px !important;
+}
+.learning-progress .global-competence-card .learning-meter {
+  display: none !important;
+}
+.learning-progress .learning-adventures {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  width: 100% !important;
+}
+.learning-progress .learning-adventure-card {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 88px !important;
+  padding: 14px !important;
+  box-sizing: border-box !important;
+}
 @media (max-width: 760px) {
+  .investigation-screen {
+    width: calc(100% - 32px);
+  }
+  .investigation-top {
+    grid-template-columns: 1fr auto;
+    gap: 15px;
+  }
+  .investigation-title {
+    grid-column: 1 / -1;
+  }
+  .lesson-progress {
+    grid-column: 1;
+  }
+  .finish-link {
+    grid-column: 2;
+  }
+  .investigation-body {
+    display: flex !important;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .investigation-evidence {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .investigation-question {
+    margin-left: 0;
+  }
+  .investigation-actions.lesson-footer {
+    flex-wrap: wrap;
+  }
+  .lesson-feedback {
+    width: 100%;
+    order: 3;
+  }
+  .investigation-actions .lesson-btn {
+    margin-left: auto;
+  }
+  .investigation-chat {
+    height: 62vh;
+    min-height: 350px;
+    max-height: 560px;
+    padding: 10px;
+  }
+  .investigation-chat .chat-line.speaker-student .chat-message-body {
+    flex-basis: 90%;
+  }
+  .investigation-chat .result-card {
+    width: calc(100% - 44px);
+    max-width: none;
+    margin-left: 44px;
+  }
+  .learning-phase-grid,
+  .learning-adventures {
+    grid-template-columns: 1fr;
+  }
+  .global-competence-card {
+    gap: 10px;
+  }
+  .learning-progress {
+    display: block !important;
+  }
+  .global-competence-grid {
+    margin: 20px 0 45px !important;
+  }
+  .learning-progress .learning-adventures {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 15px !important;
+  }
+  .learning-progress .learning-adventure-card {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+  .learning-progress .learning-phase-grid,
+  .learning-progress .learning-adventures {
+    grid-template-columns: 1fr !important;
+  }
+  .learning-progress .learning-detail-head h1 {
+    font-size: 32px !important;
+  }
+  .learning-progress .learning-section h2 {
+    font-size: 22px;
+  }
+  .learning-progress .learning-continue {
+    width: 100% !important;
+  }
+  .learning-progress > .progress-course-selector {
+    margin-bottom: 26px !important;
+  }
+  .learning-progress > .progress-course-selector .course-selector-card {
+    max-width: 100% !important;
+  }
   .site {
     padding-inline: 18px;
   }
@@ -4247,7 +2634,8 @@ footer {
     min-height: 85px;
     padding: 10px 8px;
   }
-  .header .logo {
+  .header .logo,
+  .learning-progress-head .eyebrow {
     font-size: 23px;
   }
   .home-layout.pdf-home {
@@ -4299,7 +2687,6 @@ footer {
   .investigation-top {
     grid-template-columns: 1fr auto;
   }
-  
   .investigation-body {
     display: flex;
     flex-direction: column;
@@ -4321,9 +2708,6 @@ footer {
   .learning-progress-head > div:first-child::before {
     width: 130px;
     height: 165px;
-  }
-  .learning-progress-head .eyebrow {
-    font-size: 23px;
   }
   .global-competence-grid {
     margin: 20px 0 45px;
@@ -4347,9 +2731,6 @@ footer {
     width: 44px;
     height: 44px;
     font-size: 11px;
-  }
-  .learning-adventures {
-    grid-template-columns: 1fr;
   }
   .resources-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -4388,257 +2769,206 @@ footer {
   .pdf-steps strong {
     font-size: 15px;
   }
-}
-
-/* =========================================
-   SELECTOR DE CURSO EN MI PROGRESO
-   Reutiliza el mismo componente y estado que Inicio.
-========================================= */
-
-/* Panel único de Mi Progreso: el selector queda integrado arriba */
-.progress-panel {
-  width: 100%;
-  padding: clamp(18px, 2.2vw, 30px);
-  background: #fff;
-  border: 1px solid #eee;
-  border-radius: 20px;
-  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.045);
-}
-
-.progress-course-selector {
-  display: flex;
-  justify-content: stretch;
-  width: 100%;
-  margin: 0 0 38px;
-}
-
-.progress-course-selector .course-selector-card {
-  width: 100%;
-  max-width: none;
-  overflow: hidden;
-  background: #fff;
-  border: 1px solid #eee;
-  border-radius: 17px;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
-}
-
-.progress-course-selector .course-tabs {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 4px;
-  padding: 8px;
-  background: #f5f5f5;
-  border: 1px solid #eee;
-  border-radius: 17px;
-}
-
-.progress-course-selector .course-tabs button {
-  position: relative;
-  height: 39px;
-  border: 0;
-  border-radius: 9px;
-  background: transparent;
-  color: #777;
-  font-family: "DM Sans", sans-serif;
-  font-size: 11px;
-  font-weight: 500;
-  cursor: pointer;
-}
-
-.progress-course-selector .course-tabs button.selected {
-  background: #fff;
-  color: #171717;
-  font-weight: 700;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
-}
-
-.progress-course-selector .course-tabs button:focus-visible {
-  outline: 2px solid #079f5a;
-  outline-offset: 2px;
-}
-
-@media (max-width: 620px) {
-  .progress-course-selector {
-    margin-bottom: 26px;
-  }
-}
-
-
-/* Corrección de estructura: selector y contenido de progreso */
-.learning-progress {
-  display: grid !important;
-  grid-template-columns: minmax(250px, 0.75fr) minmax(0, 2fr) !important;
-  column-gap: clamp(28px, 4vw, 55px) !important;
-  row-gap: 28px !important;
-  align-items: start !important;
-  width: min(100% - 48px, 1250px) !important;
-  max-width: 1250px !important;
-  margin: 38px auto 60px !important;
-  box-sizing: border-box !important;
-}
-
-.learning-progress > .progress-course-selector {
-  grid-column: 1 / -1 !important;
-  grid-row: 1 !important;
-  width: 100% !important;
-  margin: 0 0 8px !important;
-}
-
-.learning-progress > .progress-course-selector .course-selector-card {
-  width: 100% !important;
-  max-width: none !important;
-}
-
-.learning-progress > .learning-progress-head {
-  grid-column: 1 !important;
-  grid-row: 2 !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-}
-
-.learning-progress > .learning-section[aria-labelledby="global-competences"] {
-  grid-column: 2 !important;
-  grid-row: 2 !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-}
-
-.learning-progress > .learning-section[aria-labelledby="my-adventures"] {
-  grid-column: 1 / -1 !important;
-  grid-row: 3 !important;
-  min-width: 0 !important;
-  margin: 28px 0 0 !important;
-}
-
-.learning-progress > .learning-section[aria-labelledby="my-adventures"] .learning-section-heading {
-  display: flex !important;
-}
-
-.learning-progress .global-competence-grid {
-  display: flex !important;
-  flex-direction: column !important;
-  width: 100% !important;
-  margin: 0 !important;
-  gap: 0 !important;
-}
-
-.learning-progress .global-competence-card {
-  display: grid !important;
-  grid-template-columns: minmax(100px, 0.8fr) minmax(0, 1.8fr) auto !important;
-  align-items: center !important;
-  width: 100% !important;
-  min-height: 78px !important;
-  padding: 12px 0 !important;
-  border: 0 !important;
-  border-bottom: 1px solid #e5e5e5 !important;
-  border-radius: 0 !important;
-  box-sizing: border-box !important;
-}
-
-.learning-progress .global-competence-card h3 {
-  font-size: 15px !important;
-}
-
-.learning-progress .global-competence-card p {
-  margin: 0 !important;
-  font-size: 12px !important;
-}
-
-.learning-progress .global-percent {
-  position: static !important;
-  display: block !important;
-  width: auto !important;
-  height: auto !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  background: transparent !important;
-  color: #111 !important;
-  box-shadow: none !important;
-  font-size: 13px !important;
-}
-
-.learning-progress .global-competence-card .learning-meter {
-  display: none !important;
-}
-
-.learning-progress .learning-adventures {
-  display: grid !important;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  gap: 16px !important;
-  width: 100% !important;
-}
-
-.learning-progress .learning-adventure-card {
-  display: flex !important;
-  flex-direction: row !important;
-  align-items: center !important;
-  justify-content: space-between !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  min-height: 88px !important;
-  padding: 14px !important;
-  box-sizing: border-box !important;
-}
-
-@media (max-width: 760px) {
   .learning-progress {
     display: block !important;
     width: min(100% - 32px, 600px) !important;
     margin: 24px auto 40px !important;
   }
-
   .learning-progress > .progress-course-selector {
     margin-bottom: 28px !important;
   }
-
   .learning-progress > .learning-progress-head {
     margin-bottom: 24px !important;
   }
-
   .learning-progress > .learning-section[aria-labelledby="global-competences"] {
     margin-bottom: 36px !important;
   }
-
   .learning-progress .global-competence-grid {
     margin: 0 !important;
   }
-
-  .learning-progress .learning-adventures {
-    grid-template-columns: 1fr !important;
-  }
-
   .learning-progress .global-competence-card {
     grid-template-columns: minmax(95px, 0.8fr) minmax(0, 1.8fr) auto !important;
   }
 }
-
-/* ==========================================
-   FIX DEFINITIVO: ALTURA PANEL EVIDENCIAS
-========================================== */
-
 .investigation-screen .investigation-body {
+  display: grid !important;
+  grid-template-columns: minmax(270px, 0.9fr) minmax(0, 2fr) !important;
   align-items: start !important;
+  gap: clamp(18px, 2.5vw, 35px) !important;
+  min-width: 0 !important;
+  overflow: visible !important;
 }
-
 .investigation-screen .investigation-evidence {
-  display: flex !important;
-  flex-direction: column !important;
-
-  align-self: start !important;
-
-  height: max-content !important;
   min-height: 0 !important;
-  max-height: 75vh;
-
   flex: 0 0 auto !important;
-
-  padding: 12px !important;
-  overflow-y: auto !important;
-
   background: #079f5a !important;
   border-radius: 16px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-self: start !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  max-height: 75vh !important;
+  overflow-y: auto !important;
+  box-sizing: border-box !important;
+  padding: 12px !important;
 }
-
 .investigation-screen .evidence-sheet {
-  flex: 0 0 auto;
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+  flex: 0 0 auto !important;
+}
+.investigation-screen .evidence-row {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  align-items: center !important;
+  gap: 10px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+  padding: 9px 10px !important;
+  line-height: 1.4 !important;
+}
+.investigation-screen .evidence-row span {
+  min-width: 0 !important;
+  overflow-wrap: anywhere !important;
+  word-break: normal !important;
+  white-space: normal !important;
+}
+.investigation-screen .evidence-row strong {
+  min-width: max-content !important;
+  text-align: right !important;
+  white-space: nowrap !important;
+  font-variant-numeric: tabular-nums;
+}
+.investigation-screen .investigation-chat {
+  min-width: 0 !important;
+}
+@media (max-width: 800px) {
+  .investigation-screen {
+    height: calc(100dvh - 75px);
+  }
+  .investigation-top {
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    padding: 10px 0;
+  }
+  .finish-link {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .investigation-body {
+    display: block;
+    overflow: hidden;
+  }
+  .investigation-evidence {
+    display: none;
+    position: fixed;
+    z-index: 1100;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: auto;
+    max-height: 75dvh;
+    overflow: auto;
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 -12px 40px #0003;
+  }
+  .investigation-evidence.open {
+    display: block;
+  }
+  .evidence-close {
+    display: inline-block;
+    border: 0;
+    background: #fff;
+    border-radius: 6px;
+    padding: 6px 10px;
+  }
+  .investigation-chat {
+    height: 100%;
+    overflow-y: auto;
+    padding-right: 0;
+  }
+  .investigation-question {
+    margin-left: 0;
+  }
+  .investigation-actions {
+    justify-content: space-between;
+  }
+  .investigation-actions .show-evidence {
+    display: inline-block;
+  }
+  .lesson-progress {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  .investigation-actions.lesson-footer {
+    flex-wrap: wrap;
+  }
+  .lesson-feedback {
+    order: -1;
+    flex-basis: 100%;
+  }
+  .investigation-evidence {
+    display: none;
+    position: fixed;
+    z-index: 1100;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+    max-height: 75dvh;
+    overflow-y: auto;
+    padding: 16px;
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 -12px 40px #0003;
+  }
+  .investigation-evidence.open {
+    display: flex;
+  }
+  .evidence-sheet {
+    padding: 12px;
+  }
+  .evidence-row {
+    font-size: 12px;
+    padding: 9px 10px;
+  }
+  .evidence-row strong {
+    font-size: 12px;
+  }
+  .investigation-screen .investigation-body {
+    display: block !important;
+    overflow: visible !important;
+  }
+  .investigation-screen .investigation-evidence {
+    display: none !important;
+    position: fixed !important;
+    z-index: 1100 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100% !important;
+    max-height: 78dvh !important;
+    height: auto !important;
+    overflow-y: auto !important;
+    border-radius: 18px 18px 0 0 !important;
+    box-sizing: border-box !important;
+  }
+  .investigation-screen .investigation-evidence.open {
+    display: flex !important;
+  }
+  .investigation-screen .evidence-sheet {
+    padding: 12px !important;
+  }
+  .investigation-screen .evidence-row {
+    font-size: 12px !important;
+  }
+  .investigation-screen .investigation-chat {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
 }
