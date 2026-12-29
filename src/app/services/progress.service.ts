@@ -49,12 +49,6 @@ export class ProgressService {
   get(id: string, g: number): Save | undefined {
     return this.saved()[id + "-" + g];
   }
-  history(id?: string, g?: number): Save[] {
-    return this.completedRecords().filter(
-      (s) =>
-        (id === undefined || s.id === id) && (g === undefined || s.grade === g),
-    );
-  }
   save(id: string, g: number, ids: string[], answers: number[]): void {
     const key = id + "-" + g;
     const previous = this.get(id, g);
@@ -79,9 +73,6 @@ export class ProgressService {
       return copy;
     });
     this.persist();
-  }
-  entries(): Save[] {
-    return Object.values(this.saved());
   }
   score(s: Save, a: number, b: number): number {
     const qs = this.data.byIds(s.id, s.grade, s.ids);

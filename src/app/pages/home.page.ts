@@ -45,10 +45,6 @@ export class HomePage {
   readonly prefs = inject(PreferencesService);
   @Output() select = new EventEmitter<string>();
 
-  // Conservamos los identificadores y la navegación originales de las cuatro aventuras.
-  readonly icons: Record<string, string> = {
-    plazas: '▥', aire: '☁', trafico: '↝', juventud: '◆'
-  };
   readonly labels: Record<string, string> = {
     plazas: 'CENTROS CÍVICOS',
     aire: 'CALIDAD DEL AIRE',

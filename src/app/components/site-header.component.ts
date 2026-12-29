@@ -5,7 +5,7 @@ import {
   inject
 } from '@angular/core';
 
-import { NgIf } from '@angular/common';
+import { NgFor, NgIf } from '@angular/common';
 
 import { PreferencesService } from '../services/preferences.service';
 import { Page } from '../models/adventure.model';
@@ -13,7 +13,7 @@ import { Page } from '../models/adventure.model';
 @Component({
   selector: 'app-site-header',
   standalone: true,
-  imports: [NgIf],
+  imports: [NgFor, NgIf],
 
   template: `
     <header class="header">
@@ -71,20 +71,8 @@ import { Page } from '../models/adventure.model';
         class="desktop-nav"
         aria-label="Navegación principal">
 
-        <button type="button" (click)="navigate('home')">
-          Inicio
-        </button>
-
-        <button type="button" (click)="navigate('progress')">
-          Progreso
-        </button>
-
-        <button type="button" (click)="navigate('resources')">
-          Recursos
-        </button>
-
-        <button type="button" (click)="navigate('how')">
-          Cómo funciona
+        <button *ngFor="let link of links" type="button" (click)="navigate(link.page)">
+          {{ link.label }}
         </button>
 
       </nav>
@@ -97,20 +85,8 @@ import { Page } from '../models/adventure.model';
         class="mobile-navigation"
         aria-label="Navegación móvil">
 
-        <button type="button" (click)="navigate('home')">
-          Inicio
-        </button>
-
-        <button type="button" (click)="navigate('progress')">
-          Progreso
-        </button>
-
-        <button type="button" (click)="navigate('resources')">
-          Recursos
-        </button>
-
-        <button type="button" (click)="navigate('how')">
-          Cómo funciona
+        <button *ngFor="let link of links" type="button" (click)="navigate(link.page)">
+          {{ link.label }}
         </button>
 
       </nav>
@@ -125,6 +101,13 @@ export class SiteHeaderComponent {
   @Output() go = new EventEmitter<Page>();
 
   menuOpen = false;
+
+  readonly links: { page: Page; label: string }[] = [
+    { page: 'home', label: 'Inicio' },
+    { page: 'progress', label: 'Progreso' },
+    { page: 'resources', label: 'Recursos' },
+    { page: 'how', label: 'Cómo funciona' },
+  ];
 
   navigate(page: Page): void {
     this.menuOpen = false;

@@ -5,7 +5,6 @@ import {
   Output,
   EventEmitter,
   OnChanges,
-  SimpleChanges,
   ViewChild,
   ElementRef,
   inject,
@@ -18,7 +17,7 @@ import { ProgressService } from "../services/progress.service";
 import { NarrativeService } from "../services/narrative.service";
 import { ChatMessageComponent } from "../components/chat-message.component";
 import { ChatLine } from "../models/chat.model";
-import { Question } from "../models/adventure.model";
+import { Question, Save } from "../models/adventure.model";
 
 @Component({
   selector: "app-adventure",
@@ -820,42 +819,25 @@ export class AdventurePage implements OnChanges {
   // INICIALIZACIÓN
   // =================================
 
-  ngOnChanges(_: SimpleChanges) {
+  ngOnChanges() {
+    this.load(this.progress.get(this.id, this.prefs.grade()));
+  }
+
+  private load(saved?: Save) {
+    const grade = this.prefs.grade();
 
     this.selected = null;
     this.checked = false;
     this.evidenceOpen = false;
 
-    const saved = this.progress.get(
-      this.id,
-      this.prefs.grade()
-    );
-
     this.answers = [...(saved?.answers || [])];
-
     this.questions = saved
-      ? this.data.byIds(
-          this.id,
-          this.prefs.grade(),
-          saved.ids
-        )
-      : this.data.pick(
-          this.id,
-          this.prefs.grade()
-        );
-
+      ? this.data.byIds(this.id, grade, saved.ids)
+      : this.data.pick(this.id, grade);
     this.step = this.answers.length;
 
-    // Cargamos todos los mensajes de introducción.
-
-    this.introMessages = this.narrative.introduction(
-      this.id,
-      this.prefs.lang()
-    );
-
-    // Si es una aventura nueva, mostramos solo el primero.
-    // Si es una aventura guardada, conservamos el historial completo.
-
+    // Aventura nueva: solo el primer mensaje. Guardada: todos.
+    this.introMessages = this.narrative.introduction(this.id, this.prefs.lang());
     this.introVisible = saved
       ? this.introMessages.length
       : Math.min(1, this.introMessages.length);
@@ -1032,41 +1014,8 @@ export class AdventurePage implements OnChanges {
   // =================================
 
   restart() {
-
-    this.progress.clear(
-      this.id,
-      this.prefs.grade()
-    );
-
-    this.questions = this.data.pick(
-      this.id,
-      this.prefs.grade()
-    );
-
-    this.answers = [];
-    this.step = 0;
-
-    this.selected = null;
-    this.checked = false;
-
-    this.evidenceOpen = false;
-
-    // Reiniciar los mensajes iniciales.
-
-    this.introMessages = this.narrative.introduction(
-      this.id,
-      this.prefs.lang()
-    );
-
-    this.introVisible = Math.min(
-      1,
-      this.introMessages.length
-    );
-
-    this.mode = this.introMessages.length
-      ? "intro"
-      : "playing";
-
+    this.progress.clear(this.id, this.prefs.grade());
+    this.load();
     this.scrollDown();
   }
 

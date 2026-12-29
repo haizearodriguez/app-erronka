@@ -1,11 +1,9 @@
 
 import { Component, Input } from "@angular/core";
-import { NgIf } from "@angular/common";
 
 @Component({
   selector: "app-avatar",
   standalone: true,
-  imports: [NgIf],
   template: `
     <img
       class="avatar-image"
@@ -17,7 +15,6 @@ import { NgIf } from "@angular/common";
       [alt]="who === 'ane' ? 'Ane' : 'Mikel'"
       [style.width.px]="size"
       [style.height.px]="size"
-      role="img"
     />
   `,
   styles: [`

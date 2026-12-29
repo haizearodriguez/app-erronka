@@ -2,7 +2,6 @@
 import { Component, inject } from "@angular/core";
 import { NgFor } from "@angular/common";
 import { PreferencesService } from "../services/preferences.service";
-import { AdventureService } from "../services/adventure.service";
 
 @Component({
   selector: "app-course-selector",
@@ -26,13 +25,6 @@ import { AdventureService } from "../services/adventure.service";
 })
 export class CourseSelectorComponent {
   prefs = inject(PreferencesService);
-  data = inject(AdventureService);
 
   courses = [1, 2, 3, 4];
-
-  get adventureCount(): number {
-    return Array.isArray(this.data.ids)
-      ? this.data.ids.length
-      : 0;
-  }
 }
