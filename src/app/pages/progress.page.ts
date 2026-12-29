@@ -6,6 +6,7 @@ import { ProgressService } from "../services/progress.service";
 import { PreferencesService } from "../services/preferences.service";
 import { Save } from "../models/adventure.model";
 import { CourseSelectorComponent } from "../components/course-selector.component";
+import { I18nService } from "../services/i18n.service";
 
 type Area = "lectura" | "matematicas" | "ciencias";
 
@@ -35,32 +36,31 @@ interface AreaMetric {
 
         <header class="learning-progress-head">
           <div>
-            <p class="eyebrow">TU APRENDIZAJE</p>
-            <h1>Mi progreso</h1>
+            <p class="eyebrow">{{ i18n.t('yourLearning') }}</p>
+            <h1>{{ i18n.t('myProgress') }}</h1>
             <p>
-              Descubre cómo evolucionan tus competencias mientras investigas
-              con datos reales.
+              {{ i18n.t('progressIntro') }}
             </p>
           </div>
 
           <aside class="learning-journey">
-            <strong>Tu recorrido</strong>
+            <strong>{{ i18n.t('yourJourney') }}</strong>
 
             <span>
               {{ completed() }} de {{ data.ids.length }}
-              aventuras completadas
+              {{ i18n.t('adventuresCompleted') }}
             </span>
 
             <span>
-              {{ totalAnswered() }} preguntas respondidas ·
-              {{ prefs.grade() }}.º ESO
+              {{ totalAnswered() }} {{ i18n.t('questionsAnswered') }} ·
+              {{ prefs.grade() }} {{ i18n.t('educationLevel') }}
             </span>
 
             <div class="learning-meter">
               <span [style.width.%]="completionPercent()"></span>
             </div>
 
-            <b>{{ completionPercent() }} % completado</b>
+            <b>{{ completionPercent() }} % {{ i18n.t('completed') }}</b>
           </aside>
         </header>
 
@@ -70,9 +70,9 @@ interface AreaMetric {
           aria-labelledby="global-competences"
         >
           <div class="learning-section-heading">
-            <h2 id="global-competences">Mis competencias</h2>
+            <h2 id="global-competences">{{ i18n.t('myCompetences') }}</h2>
             <p>
-              Resultados acumulados de todas tus aventuras de este curso.
+              {{ i18n.t('competencesIntro') }}
             </p>
           </div>
 
@@ -90,7 +90,7 @@ interface AreaMetric {
               <strong class="global-percent">
                 {{
                   metric.percent === null
-                    ? "Pendiente"
+                    ? i18n.t('pending')
                     : metric.percent + " %"
                 }}
               </strong>
@@ -112,8 +112,7 @@ interface AreaMetric {
           aria-labelledby="my-adventures"
         >
           <div class="learning-section-heading">
-            <h2 id="my-adventures">Mis aventuras</h2>
-            <p>Consulta el resultado de cada investigación.</p>
+            <h2 id="my-adventures">{{ i18n.t('myAdventures') }}</h2>
           </div>
 
           <div class="learning-adventures">
@@ -131,7 +130,7 @@ interface AreaMetric {
                 </strong>
 
                 <small>
-                  {{ status(id) }} · {{ answered(id) }}/12 preguntas
+                  {{ status(id) }} · {{ answered(id) }}/12 {{ i18n.t('questions') }}
                 </small>
 
                 <span class="learning-meter">
@@ -143,7 +142,7 @@ interface AreaMetric {
               </span>
 
               <span class="learning-adventure-arrow">
-                Ver resultados →
+                {{ i18n.t('viewResults') }} →
               </span>
             </button>
 
@@ -160,19 +159,19 @@ interface AreaMetric {
           class="learning-back"
           (click)="selected = null"
         >
-          ← Volver a Mi Progreso
+          {{ i18n.t('backProgress') }}
         </button>
 
         <header class="learning-detail-head">
           <div>
             <p class="eyebrow">
-              {{ prefs.grade() }}.º ESO · {{ status(selected!) }}
+              {{ prefs.grade() }} {{ i18n.t('educationLevel') }} · {{ status(selected!) }}
             </p>
 
             <h1>{{ data.title(selected!, prefs.lang()) }}</h1>
 
             <p>
-              {{ answered(selected!) }}/12 preguntas respondidas
+              {{ answered(selected!) }}/12 {{ i18n.t('questionsAnswered') }}
             </p>
           </div>
         </header>
@@ -182,7 +181,7 @@ interface AreaMetric {
           <!-- RESULTADOS POR FASES -->
           <section class="learning-section">
 
-            <h2>Resultados por fases</h2>
+            <h2>{{ i18n.t('phaseResults') }}</h2>
 
             <div class="learning-phase-grid">
 
@@ -194,9 +193,9 @@ interface AreaMetric {
 
                 <strong>
                   {{ phaseCorrect(saved, phase.start, phase.end) }}
-                  de
+                  {{ i18n.t('answersOf') }}
                   {{ phaseAnswered(saved, phase.start, phase.end) }}
-                  aciertos
+                  {{ i18n.t('correct') }}
                 </strong>
 
                 <div class="learning-meter">
@@ -211,8 +210,8 @@ interface AreaMetric {
                   {{
                     phaseAnswered(saved, phase.start, phase.end)
                       ? phasePercent(saved, phase.start, phase.end) +
-                        " % de acierto"
-                      : "Sin respuestas"
+                        ' % ' + i18n.t('correctRate')
+                      : i18n.t('noAnswers')
                   }}
                 </small>
 
@@ -224,7 +223,7 @@ interface AreaMetric {
           <!-- COMPETENCIAS DE ESTA AVENTURA -->
           <section class="learning-section">
 
-            <h2>Competencias en esta aventura</h2>
+            <h2>{{ i18n.t('competencesAdventure') }}</h2>
 
             <div class="global-competence-grid">
 
@@ -241,7 +240,7 @@ interface AreaMetric {
                 <strong class="global-percent">
                   {{
                     metric.percent === null
-                      ? "Pendiente"
+                      ? i18n.t('pending')
                       : metric.percent + " %"
                   }}
                 </strong>
@@ -256,8 +255,8 @@ interface AreaMetric {
                 </div>
 
                 <small *ngIf="metric.percent !== null">
-                  {{ metric.correct }} aciertos de
-                  {{ metric.answered }} respuestas
+                  {{ metric.correct }} {{ i18n.t('correct') }} {{ i18n.t('answersOf') }}
+                  {{ metric.answered }} {{ i18n.t('questions') }}
                 </small>
 
               </article>
@@ -266,7 +265,7 @@ interface AreaMetric {
 
           </section>
 
-          <!-- CONTINUAR AVENTURA -->
+          <!-- Continuar -->
           <button
             type="button"
             class="learning-continue"
@@ -274,8 +273,8 @@ interface AreaMetric {
           >
             {{
               saved.answers.length === 12
-                ? "REVISAR AVENTURA"
-                : "CONTINUAR AVENTURA"
+                ? i18n.t('reviewAdventure')
+                : i18n.t('continueAdventure')
             }}
           </button>
 
@@ -283,8 +282,7 @@ interface AreaMetric {
 
         <ng-template #noProgress>
           <p class="learning-empty">
-            Todavía no has comenzado esta aventura.
-            Puedes empezar desde Inicio.
+            {{ i18n.t('notStarted') }}
           </p>
         </ng-template>
 
@@ -297,41 +295,39 @@ export class ProgressPage {
   readonly data = inject(AdventureService);
   readonly progress = inject(ProgressService);
   readonly prefs = inject(PreferencesService);
+  readonly i18n = inject(I18nService);
 
   @Output() resume = new EventEmitter<Save>();
 
   selected: string | null = null;
 
-  readonly phases = [
-    { name: "Diagnóstico", start: 0, end: 3 },
-    { name: "Investigación", start: 3, end: 9 },
-    { name: "Transferencia", start: 9, end: 12 },
-  ];
+  get phases() { return [
+    { name: this.i18n.t("diagnosis"), start: 0, end: 3 },
+    { name: this.i18n.t("research"), start: 3, end: 9 },
+    { name: this.i18n.t("transfer"), start: 9, end: 12 },
+  ]; }
 
-  readonly areas: {
+  get areas(): {
     key: Area;
     name: string;
     description: string;
-  }[] = [
+  }[] { return [
     {
       key: "lectura",
-      name: "Lectura",
-      description:
-        "Comprender e interpretar textos, tablas y gráficos.",
+      name: this.i18n.t("reading"),
+      description: this.i18n.t("readingDesc"),
     },
     {
       key: "matematicas",
-      name: "Matemáticas",
-      description:
-        "Analizar cantidades, relaciones y cálculos.",
+      name: this.i18n.t("math"),
+      description: this.i18n.t("mathDesc"),
     },
     {
       key: "ciencias",
-      name: "Ciencias",
-      description:
-        "Investigar, contrastar evidencias y justificar conclusiones.",
+      name: this.i18n.t("science"),
+      description: this.i18n.t("scienceDesc"),
     },
-  ];
+  ]; }
 
   record(id: string): Save | undefined {
     return this.progress.get(id, this.prefs.grade());
@@ -345,10 +341,10 @@ export class ProgressPage {
     const n = this.answered(id);
 
     return n === 12
-      ? "Completada"
+      ? this.i18n.t("completedStatus")
       : n > 0
-        ? "En progreso"
-        : "Sin empezar";
+        ? this.i18n.t("inProgress")
+        : this.i18n.t("notStartedStatus");
   }
 
   completed(): number {

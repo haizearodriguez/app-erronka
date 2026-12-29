@@ -500,12 +500,20 @@ footer {
   overflow: hidden;
 }
 .investigation-evidence {
-  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  width: 100%;
+  height: fit-content;
+  max-height: 100%;
+  min-width: 0;
   min-height: 0;
   overflow-y: auto;
-  background: #f4f4f4;
-  border-radius: 18px;
-  padding: 18px;
+  background: #079f5a;
+  border-radius: 16px;
+  padding: 12px;
+  scrollbar-width: thin;
+  scrollbar-color: #b7d9c8 transparent;
 }
 .evidence-head {
   display: flex;
@@ -2857,6 +2865,285 @@ footer {
 }
 
 
+/* ==========================================
+   PANTALLA DE INVESTIGACIÓN
+========================================== */
+
+.investigation-screen {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1500px;
+  height: calc(100dvh - 115px);
+  min-height: 0;
+  margin: 0 auto;
+  overflow: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111;
+}
+
+/* Cabecera */
+
+.investigation-top {
+  display: grid;
+  grid-template-columns: minmax(190px, 1fr) minmax(330px, 2fr) auto;
+  gap: 28px;
+  align-items: start;
+  flex-shrink: 0;
+  padding: 14px 0;
+}
+
+.investigation-title {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 17px;
+}
+
+.investigation-title span {
+  font-size: 13px;
+  color: #666;
+}
+
+.finish-link {
+  background: none;
+  border: 0;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 5px;
+}
+
+/* ==========================================
+   CUERPO PRINCIPAL
+========================================== */
+
+.investigation-body {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.9fr) minmax(0, 2.1fr);
+  gap: 24px;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* ==========================================
+   PANEL DE EVIDENCIAS
+========================================== */
+
+.investigation-evidence {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+  background: #079f5a;
+  border-radius: 16px;
+  padding: 12px;
+  scrollbar-width: thin;
+  scrollbar-color: #b7d9c8 transparent;
+}
+
+.evidence-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.evidence-head h2 {
+  margin: 0 0 10px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.evidence-close {
+  display: none;
+}
+
+/* Hoja interior */
+
+.evidence-sheet {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.evidence-sheet h3 {
+  margin: 0 0 10px;
+  color: #777;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* Filas de datos */
+
+.evidence-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  margin-bottom: 4px;
+  padding: 8px 9px;
+  border-radius: 5px;
+  background: #f2f2f2;
+  font-size: 11px;
+  line-height: 1.35;
+  transition: background 0.2s ease;
+}
+
+.evidence-row:hover {
+  background: #eaeaea;
+}
+
+.evidence-row span {
+  min-width: 0;
+  color: #444;
+  overflow-wrap: anywhere;
+}
+
+.evidence-row strong {
+  color: #111;
+  text-align: right;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Enlace a los datos oficiales */
+
+.evidence-sheet a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #079f5a;
+  font-size: 10px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ==========================================
+   PANEL DE CHAT
+========================================== */
+
+.investigation-chat {
+  min-width: 0;
+  height: 100%;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 10px 12px 25px 0;
+  scroll-behavior: smooth;
+}
+
+.investigation-chat .chat-line {
+  margin-bottom: 10px;
+}
+
+.investigation-chat .chat-avatar {
+  width: 32px;
+  height: 32px;
+  flex-basis: 32px;
+  font-size: 13px;
+}
+
+.investigation-chat .chat-message-body {
+  max-width: 90%;
+  padding: 9px 13px;
+  border-radius: 11px;
+}
+
+.investigation-chat .chat-message-body p {
+  font-size: 14px;
+}
+
+/* ==========================================
+   TABLET Y MÓVIL
+========================================== */
+
+@media (max-width: 800px) {
+  .investigation-screen {
+    height: calc(100dvh - 75px);
+  }
+
+  .investigation-top {
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    padding: 10px 0;
+  }
+
+  .finish-link {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .investigation-body {
+    display: block;
+    overflow: hidden;
+  }
+
+  .investigation-evidence {
+    display: none;
+    position: fixed;
+    z-index: 1100;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+    max-height: 75dvh;
+    overflow-y: auto;
+    padding: 16px;
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 -12px 40px #0003;
+  }
+
+  .investigation-evidence.open {
+    display: flex;
+  }
+
+  .evidence-close {
+    display: inline-block;
+    border: 0;
+    background: #fff;
+    border-radius: 6px;
+    padding: 6px 10px;
+  }
+
+  .evidence-sheet {
+    padding: 12px;
+  }
+
+  .evidence-row {
+    font-size: 12px;
+    padding: 9px 10px;
+  }
+
+  .evidence-row strong {
+    font-size: 12px;
+  }
+
+  .investigation-chat {
+    height: 100%;
+    overflow-y: auto;
+    padding-right: 0;
+  }
+
+  .investigation-actions {
+    justify-content: space-between;
+  }
+
+  .investigation-actions .show-evidence {
+    display: inline-block;
+  }
+}
+
+
+
 /* Página 3 — Progreso: imagen y tres barras horizontales */
 .learning-progress {
   max-width: 1250px;
@@ -4323,4 +4610,35 @@ footer {
   .learning-progress .global-competence-card {
     grid-template-columns: minmax(95px, 0.8fr) minmax(0, 1.8fr) auto !important;
   }
+}
+
+/* ==========================================
+   FIX DEFINITIVO: ALTURA PANEL EVIDENCIAS
+========================================== */
+
+.investigation-screen .investigation-body {
+  align-items: start !important;
+}
+
+.investigation-screen .investigation-evidence {
+  display: flex !important;
+  flex-direction: column !important;
+
+  align-self: start !important;
+
+  height: max-content !important;
+  min-height: 0 !important;
+  max-height: 75vh;
+
+  flex: 0 0 auto !important;
+
+  padding: 12px !important;
+  overflow-y: auto !important;
+
+  background: #079f5a !important;
+  border-radius: 16px !important;
+}
+
+.investigation-screen .evidence-sheet {
+  flex: 0 0 auto;
 }

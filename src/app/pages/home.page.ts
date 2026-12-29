@@ -3,6 +3,7 @@ import { NgFor, NgClass } from '@angular/common';
 import { CourseSelectorComponent } from '../components/course-selector.component';
 import { AdventureService } from '../services/adventure.service';
 import { PreferencesService } from '../services/preferences.service';
+import { I18nService } from '../services/i18n.service';
 
 @Component({
   selector: 'app-home',
@@ -15,8 +16,7 @@ import { PreferencesService } from '../services/preferences.service';
           src="assets/images/estudiantes-inicio.webp"
           alt="Tres jóvenes estudiantes colaborando" />
         <p id="home-title" class="home-intro-copy">
-          Resuelve un misterio con datos abiertos de Euskadi,
-          desarrolla tus competencias y toma una decisión con evidencias.
+          {{ i18n.t('homeIntro') }}
         </p>
       </div>
 
@@ -29,9 +29,9 @@ import { PreferencesService } from '../services/preferences.service';
               <div class="immersive-art" [ngClass]="'art-' + id" aria-hidden="true">
               </div>
               <div class="immersive-content">
-                <small>{{ labels[id] }}</small>
+                <small>{{ i18n.t(labels[id]) }}</small>
                 <h2>{{ data.title(id, prefs.lang()) }}</h2>
-                <p>{{ data.subtitles[id] }}</p>
+                <p>{{ i18n.t('sub' + (id === 'plazas' ? 'Plazas' : id === 'aire' ? 'Aire' : id === 'trafico' ? 'Trafico' : 'Juventud')) }}</p>
               </div>
             </button>
           </div>
@@ -43,12 +43,13 @@ import { PreferencesService } from '../services/preferences.service';
 export class HomePage {
   readonly data = inject(AdventureService);
   readonly prefs = inject(PreferencesService);
+  readonly i18n = inject(I18nService);
   @Output() select = new EventEmitter<string>();
 
   readonly labels: Record<string, string> = {
-    plazas: 'CENTROS CÍVICOS',
-    aire: 'CALIDAD DEL AIRE',
-    trafico: 'TRÁFICO GI-40',
-    juventud: 'OCIO Y CULTURA'
+    plazas: 'plazas',
+    aire: 'aire',
+    trafico: 'trafico',
+    juventud: 'juventud'
   };
 }

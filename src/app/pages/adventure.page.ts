@@ -15,9 +15,11 @@ import { AdventureService } from "../services/adventure.service";
 import { PreferencesService } from "../services/preferences.service";
 import { ProgressService } from "../services/progress.service";
 import { NarrativeService } from "../services/narrative.service";
+import { I18nService } from "../services/i18n.service";
 import { ChatMessageComponent } from "../components/chat-message.component";
 import { ChatLine } from "../models/chat.model";
 import { Question, Save } from "../models/adventure.model";
+
 
 @Component({
   selector: "app-adventure",
@@ -252,7 +254,7 @@ import { Question, Save } from "../models/adventure.model";
 
         <div class="investigation-title">
           <strong>{{ data.title(id, prefs.lang()) }}</strong>
-          <span>{{ prefs.grade() }}.º ESO</span>
+          <span>{{ prefs.grade() }} {{ i18n.t('educationLevel') }}</span>
         </div>
 
         <div class="lesson-progress">
@@ -260,7 +262,7 @@ import { Question, Save } from "../models/adventure.model";
           <div
             class="lesson-bar"
             role="progressbar"
-            aria-label="Progreso"
+            [attr.aria-label]="i18n.t('progress')"
             aria-valuemin="0"
             aria-valuemax="12"
             [attr.aria-valuenow]="answers.length"
@@ -280,8 +282,8 @@ import { Question, Save } from "../models/adventure.model";
           class="finish-link"
           type="button"
           (click)="exit.emit()"
-        >
-          Finalizar
+         >
+          {{ i18n.t('finish') }}
         </button>
 
       </header>
@@ -298,12 +300,12 @@ import { Question, Save } from "../models/adventure.model";
         <aside
           class="investigation-evidence"
           [class.open]="evidenceOpen"
-          aria-label="Evidencias"
+          [attr.aria-label]="i18n.t('evidence')"
         >
 
           <div class="evidence-head">
 
-            <h2>Evidencias</h2>
+            <h2>{{ i18n.t('evidence') }}</h2>
 
             <button
               class="evidence-close"
@@ -317,10 +319,10 @@ import { Question, Save } from "../models/adventure.model";
 
           <div class="evidence-sheet">
 
-            <h3>Datos del caso</h3>
+            <h3>{{ i18n.t('caseData') }}</h3>
 
             <p *ngIf="!evidence.length">
-              No hay datos adicionales verificados para mostrar en este caso.
+              {{ i18n.t('noEvidence') }}
             </p>
 
             <div
@@ -336,7 +338,7 @@ import { Question, Save } from "../models/adventure.model";
               target="_blank"
               rel="noopener noreferrer"
             >
-              Ficha oficial de los datos ↗
+              {{ i18n.t('officialData') }} ↗
             </a>
 
           </div>
@@ -352,7 +354,7 @@ import { Question, Save } from "../models/adventure.model";
           class="investigation-chat lesson"
           #chatScroll
           role="region"
-          aria-label="Aventura"
+          [attr.aria-label]="i18n.t('adventure')"
           tabindex="0"
         >
 
@@ -382,8 +384,8 @@ import { Question, Save } from "../models/adventure.model";
             >
               {{
                 introVisible < introMessages.length
-                  ? "Continuar"
-                  : "Empezar investigación"
+                  ? i18n.t('continue')
+                  : i18n.t('startResearch')
               }}
             </button>
 
@@ -463,7 +465,7 @@ import { Question, Save } from "../models/adventure.model";
                 [disabled]="selected === null"
                 (click)="check()"
               >
-                Comprobar
+                {{ i18n.t('check') }}
               </button>
 
               <button
@@ -472,7 +474,7 @@ import { Question, Save } from "../models/adventure.model";
                 class="lesson-btn"
                 (click)="next()"
               >
-                {{ step === 11 ? "Ver resultados" : "Continuar" }}
+                {{ step === 11 ? i18n.t('results') : i18n.t('continue') }}
               </button>
 
             </div>
@@ -489,16 +491,16 @@ import { Question, Save } from "../models/adventure.model";
             class="result-card"
           >
 
-            <h2>¡Investigación completada!</h2>
+            <h2>{{ i18n.t('investigationDone') }}</h2>
 
             <p>
-              Aciertos: {{ total() }}/{{ questions.length }}
+              {{ i18n.t('hits') }}: {{ total() }}/{{ questions.length }}
             </p>
 
             <p>
-              Diagnóstico {{ score(0, 3) }}/3 ·
-              Investigación {{ score(3, 9) }}/6 ·
-              Transferencia {{ score(9, 12) }}/3
+              {{ i18n.t('diagnosis') }} {{ score(0, 3) }}/3 ·
+              {{ i18n.t('research') }} {{ score(3, 9) }}/6 ·
+              {{ i18n.t('transfer') }} {{ score(9, 12) }}/3
             </p>
 
             <!-- REPETIR DENTRO DEL CHAT -->
@@ -510,7 +512,7 @@ import { Question, Save } from "../models/adventure.model";
                 class="lesson-btn"
                 (click)="restart()"
               >
-                Repetir aventura
+                {{ i18n.t('repeat') }}
               </button>
 
             </div>
@@ -539,7 +541,7 @@ import { Question, Save } from "../models/adventure.model";
           class="show-evidence"
           (click)="evidenceOpen = true"
         >
-          ☷ Ver evidencias
+          {{ i18n.t('viewEvidence') }}
         </button>
 
 
@@ -552,8 +554,8 @@ import { Question, Save } from "../models/adventure.model";
             <strong>
               {{
                 isCorrect
-                  ? "¡Muy bien!"
-                  : "Revisa la respuesta señalada."
+                  ? i18n.t('wellDone')
+                  : i18n.t('reviewAnswer')
               }}
             </strong>
 
@@ -587,22 +589,22 @@ import { Question, Save } from "../models/adventure.model";
           <h2 id="resume-title">
             {{
               answers.length >= questions.length
-                ? "¡Investigación completada!"
-                : "¡Bienvenido de nuevo!"
+                ? i18n.t('investigationDone')
+                : i18n.t('welcomeBack')
             }}
           </h2>
 
           <p class="resume-description">
             {{
               answers.length >= questions.length
-                ? "Has terminado todas las preguntas de esta aventura."
-                : "¿Quieres continuar donde lo dejaste o empezar de nuevo?"
+                ? i18n.t('doneAll')
+                : i18n.t('resumeQuestion')
             }}
           </p>
 
           <p class="resume-progress">
             {{ answers.length }} de {{ questions.length }}
-            preguntas respondidas.
+            {{ i18n.t('answered') }}.
           </p>
 
           <div class="resume-actions">
@@ -614,8 +616,8 @@ import { Question, Save } from "../models/adventure.model";
             >
               {{
                 answers.length >= questions.length
-                  ? "Ver resultados"
-                  : "Continuar"
+                  ? i18n.t('results')
+                  : i18n.t('continue')
               }}
             </button>
 
@@ -624,7 +626,7 @@ import { Question, Save } from "../models/adventure.model";
               class="resume-second"
               (click)="restart()"
             >
-              Empezar de nuevo
+              {{ i18n.t('startOver') }}
             </button>
 
           </div>
@@ -650,6 +652,7 @@ export class AdventurePage implements OnChanges {
   readonly prefs = inject(PreferencesService);
   readonly progress = inject(ProgressService);
   readonly narrative = inject(NarrativeService);
+  readonly i18n = inject(I18nService);
 
   mode: "intro" | "resume" | "playing" | "done" = "intro";
 
@@ -667,7 +670,9 @@ export class AdventurePage implements OnChanges {
 
   // MENSAJES DE INTRODUCCIÓN
 
-  introMessages: ChatLine[] = [];
+  get introMessages(): ChatLine[] {
+    return this.narrative.introduction(this.id, this.prefs.lang());
+  }
   introVisible = 0;
 
 
@@ -675,16 +680,34 @@ export class AdventurePage implements OnChanges {
   // DATOS DE EVIDENCIAS
   // =================================
 
-  get evidence() {
-
+  
+  get evidence(): string[][] {
     const q = this.questions[
       Math.min(this.step, this.questions.length - 1)
     ];
 
-    return q
-      ? this.data.evidence(this.id, q.caso_id)
-      : [];
+    if (!q) return [];
+
+    return this.data.evidence(this.id, q.caso_id).map(([label, value]) => {
+      const translatedLabel = label
+        .split(" · ")
+        // Eliminamos el prefijo repetido "datos"
+        .filter((part) => part.trim().toLowerCase() !== "datos")
+        .map((part) => {
+          const normalized = part
+            .toLowerCase()
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .replace(/\s+/g, "_");
+
+          return this.i18n.t(`evidenceField_${normalized}`);
+        })
+        .join(" · ");
+
+      return [translatedLabel, value];
+    });
   }
+
 
 
   // =================================
@@ -804,14 +827,14 @@ export class AdventurePage implements OnChanges {
   get phase() {
 
     return this.step < 3
-      ? "Diagnóstico"
+      ? this.i18n.t("diagnosis")
       : this.step < 9
         ? this.step === 8
-          ? "Decisión"
-          : "Investigación"
+          ? this.i18n.t("decision")
+          : this.i18n.t("research")
         : this.step < 12
-          ? "Transferencia"
-          : "Resultados";
+          ? this.i18n.t("transfer")
+          : this.i18n.t("results");
   }
 
 
@@ -837,7 +860,6 @@ export class AdventurePage implements OnChanges {
     this.step = this.answers.length;
 
     // Aventura nueva: solo el primer mensaje. Guardada: todos.
-    this.introMessages = this.narrative.introduction(this.id, this.prefs.lang());
     this.introVisible = saved
       ? this.introMessages.length
       : Math.min(1, this.introMessages.length);

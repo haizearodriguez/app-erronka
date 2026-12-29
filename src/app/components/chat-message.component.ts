@@ -3,6 +3,8 @@ import { Component, Input } from "@angular/core";
 import { NgIf } from "@angular/common";
 import { AvatarComponent } from "./avatar.component";
 import { ChatLine } from "../models/chat.model";
+import { I18nService } from "../services/i18n.service";
+import { inject } from "@angular/core";
 
 @Component({
   selector: "app-chat-message",
@@ -39,7 +41,7 @@ import { ChatLine } from "../models/chat.model";
               ? "Ane"
               : line.speaker === "mikel"
                 ? "Mikel"
-                : "Tú"
+                : this.i18n.t("you")
           }}
         </strong>
 
@@ -50,4 +52,6 @@ import { ChatLine } from "../models/chat.model";
 })
 export class ChatMessageComponent {
   @Input({ required: true }) line!: ChatLine;
+
+  readonly i18n = inject(I18nService);
 }
