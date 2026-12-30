@@ -683,7 +683,7 @@ export class ProgressPage {
         const detail = error?.error?.detail;
 
         this.aiError = detail
-          ? `Error de OpenAI: ${detail}`
+          ? `Error de Groq: ${detail}`
           : this.prefs.lang() === "eu"
             ? "Ezin izan da erronka sortu. Saiatu berriro geroago."
             : "No se ha podido generar el reto. Inténtalo de nuevo más tarde.";
