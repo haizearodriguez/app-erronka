@@ -185,7 +185,7 @@ interface AreaMetric {
                     </div>
                   </ng-container>
                 </div>
-                <h4>{{ challenge.question }}</h4>
+                <h3>{{ challenge.question }}</h3>
 
                 <div class="ai-options">
                   <button

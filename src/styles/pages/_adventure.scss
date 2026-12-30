@@ -1,187 +1,498 @@
 @use "../base/variables" as *;
 
-/* Extraído de styles.scss · fase 5 */
+/* =====================================================
+   ERRONKA · AVENTURA
+   Estructura: cabecera / evidencias + conversación / feedback
+   ===================================================== */
+
+.investigation-screen {
+  --adventure-green: #{$color-green};
+  --adventure-green-light: #{$color-green-soft};
+  --adventure-cream: #{$color-white};
+  --adventure-ink: #{$color-text};
+  --adventure-muted: #{$color-muted};
+  --adventure-line: #{$color-border};
+
+  box-sizing: border-box;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 20px;
+  width: min(100% - 48px, 1480px);
+  min-height: calc(100dvh - 150px);
+  margin: 0 auto;
+  color: $color-text;
+}
+
+/* Cabecera */
+.investigation-top {
+  display: grid !important;
+  grid-template-columns: minmax(440px, 1fr) minmax(330px, 2fr) auto;
+  gap: 44px;
+  align-items: start;
+  flex-shrink: 0;
+  padding: 14px 0;
+}
+.investigation-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  min-width: 0;
+}
+
+.investigation-title strong {
+  font-family: var(--pdf-hand);
+  font-size: $font-2xl;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.investigation-title span {
+  color: $color-muted;
+  font-size: $font-compact;
+}
+
+.lesson-progress {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 9px 14px;
+  min-width: 0;
+  width: 100%;
+}
+
+.lesson-progress p {
+  grid-column: 1;
+  grid-row: 1;
+  margin: 0;
+  color: $color-text;
+  font-size: $font-base;
+  font-weight: 600;
+}
+
+.lesson-progress strong {
+  grid-column: 2;
+  grid-row: 1;
+  font-size: $font-base;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.lesson-bar {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: block;
+  width: 100%;
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: $color-border;
+}
+
+.lesson-bar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: $color-green;
+  transition: width 0.3s ease;
+}
+
+.finish-link,
+.chat-actions .lesson-btn,
+.investigation-actions .lesson-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 22px;
+  border: 0;
+  border-radius: 10px;
+  background: $color-lime;
+  color: $color-text;
+  font-size: $font-compact;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.finish-link {
+  min-width: 140px;
+}
+
+.finish-link:hover,
+.chat-actions .lesson-btn:hover:not(:disabled),
+.investigation-actions .lesson-btn:hover:not(:disabled) {
+  background: $color-lime-dark;
+  transform: translateY(-1px);
+}
+
+.finish-link:focus-visible,
+.chat-actions .lesson-btn:focus-visible,
+.investigation-actions .lesson-btn:focus-visible {
+  outline: 2px solid $color-green;
+  outline-offset: 3px;
+}
+
+/* Cuerpo principal */
+.investigation-body {
+  display: grid;
+  grid-template-columns: minmax(270px, 320px) minmax(0, 1fr);
+  align-items: stretch;
+  gap: 36px;
+  min-width: 0;
+  min-height: 0;
+}
+
+/* Evidencias */
+.investigation-evidence {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  min-width: 0;
+  max-height: min(72vh, 760px);
+  overflow: auto;
+  padding: 14px;
+  border-radius: 16px;
+  background: $color-green;
+  scrollbar-width: thin;
+  scrollbar-color: $color-green-soft transparent;
+}
+
+.evidence-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 2px 3px 12px;
+}
+
+.evidence-head h2 {
+  margin: 0;
+  color: $color-white;
+  font-size: $font-lg;
+  font-weight: 700;
+}
+
+.evidence-close {
+  display: none;
+}
+
+.evidence-sheet {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border-radius: 12px;
+  background: $color-white;
+}
+
+.evidence-sheet h3 {
+  margin: 0 0 12px;
+  color: $color-muted;
+  font-size: $font-compact;
+  font-weight: 500;
+}
+
+.evidence-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 38px;
+  margin-bottom: 5px;
+  padding: 8px 10px;
+  border-radius: 7px;
+  background: $color-surface;
+  font-size: $font-compact;
+  line-height: 1.4;
+}
+
+.evidence-row span {
+  min-width: 0;
+  color: $color-text;
+  overflow-wrap: anywhere;
+}
+
+.evidence-row strong {
+  color: $color-text;
+  text-align: right;
+  white-space: nowrap;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.evidence-sheet a {
+  display: inline-block;
+  margin-top: 12px;
+  color: $color-green;
+  font-size: $font-sm;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Conversación */
+.investigation-chat {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  max-height: min(72vh, 760px);
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: 8px 12px 24px 0;
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: $color-border transparent;
+}
+
+.investigation-chat .chat-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  margin: 0 0 14px;
+}
+
+.investigation-chat .chat-avatar {
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.investigation-chat .chat-message-body {
+  flex: 1;
+  min-width: 0;
+  max-width: 100%;
+  padding: 13px 16px;
+  border: 1px solid $color-border;
+  border-radius: 13px;
+  background: $color-white;
+  color: $color-text;
+  overflow-wrap: anywhere;
+}
+
+.investigation-chat .chat-message-body strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: $font-compact;
+  font-weight: 700;
+}
+
+.investigation-chat .chat-message-body p {
+  margin: 0;
+  font-size: $font-base;
+  line-height: 1.55;
+}
+
+.investigation-chat .chat-line.speaker-ane .chat-message-body {
+  background: $color-white;
+}
+
+.investigation-chat .chat-line.speaker-mikel .chat-message-body {
+  background: $color-surface;
+}
+
+.investigation-chat .chat-line.speaker-student {
+  justify-content: flex-end;
+}
+
+.investigation-chat .chat-line.speaker-student .chat-message-body {
+  flex: 0 1 82%;
+  border-color: transparent;
+  background: $color-blue-soft;
+}
+
+/* Pregunta y respuestas */
+.investigation-chat .investigation-question {
+  margin: 18px 0 16px;
+  padding: 18px;
+  border-radius: 14px;
+  background: $color-blue;
+  color: $color-white;
+}
+
+.lesson-options {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 18px;
+}
+
+.lesson-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 50px;
+  padding: 11px 14px;
+  border: 2px solid transparent;
+  border-radius: 9px;
+  background: $color-white;
+  color: $color-text;
+  text-align: left;
+  font-size: $font-base;
+  line-height: 1.4;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.lesson-option:hover:not(:disabled),
+.lesson-option.selected {
+  border-color: $color-lime-dark;
+  background: $color-pink-soft;
+}
+
+.lesson-option:disabled {
+  cursor: default;
+}
+
+.lesson-option.correct {
+  border-color: $color-green;
+  background: $color-green-soft;
+}
+
+.lesson-option.wrong {
+  border-color: $color-coral;
+  background: $color-red-soft;
+}
+
+.lesson-letter {
+  display: grid;
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border-radius: 7px;
+  background: $color-text;
+  color: $color-white;
+  font-size: $font-sm;
+  font-weight: 700;
+}
+
+/* Acciones de conversación */
+.chat-actions,
+.question-actions,
+.result-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid $color-overlay-light;
+}
+
+.chat-actions .lesson-btn {
+  min-width: 135px;
+}
+
+.chat-actions .lesson-btn:disabled {
+  background: $color-border;
+  color: $color-muted;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Pistas en árabe */
+.arabic-hint-panel {
+  margin-top: 14px;
+  padding: 16px 18px;
+  border: 1px solid $color-blue-soft;
+  border-radius: 12px;
+  background: $color-blue-soft;
+  color: $color-blue-dark;
+}
+
+.arabic-hint-item + .arabic-hint-item {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid $color-border;
+}
+
+.arabic-hint-label {
+  margin: 0 0 8px;
+  color: $color-blue-dark;
+  font-size: $font-sm;
+  font-weight: 700;
+}
+
+.arabic-hint-text {
+  margin: 0;
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: plaintext;
+  font-size: $font-lg;
+  line-height: 1.8;
+}
+
+/* Resultados */
+.result-card {
+  width: min(100%, 680px);
+  box-sizing: border-box;
+  margin: 18px auto;
+  padding: 24px;
+  border-radius: 14px;
+  background: $color-green-soft;
+  color: $color-text;
+  line-height: 1.55;
+}
+
+.result-card h2 {
+  margin: 0 0 14px;
+  font-size: $font-2xl;
+}
+
+.result-card p {
+  margin: 9px 0;
+  font-size: $font-base;
+  line-height: 1.5;
+}
+
+.result-actions {
+  justify-content: center;
+  border-color: $color-overlay;
+}
+
+/* Pie de retroalimentación */
 .investigation-actions .show-evidence,
 .lesson-feedback:empty {
   display: none;
 }
 
-.eyebrow {
-  font-size: $font-sm;
-  font-weight: 800;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
-}
-
-.investigation-choices .chosen .choice-letter {
-  background: $color-text;
-  color: $color-white;
-}
-
-.choices button {
-  padding: 18px;
-  border: 1.5px solid $color-text;
-  border-radius: 12px;
-  background: $color-white;
-  color: $color-text;
-  text-align: left;
-  font-size: $font-md;
-  line-height: 1.4;
-}
-
-.choices button:hover {
-  background: var(--erronka-lime);
-}
-
-.chat-line {
+.investigation-actions.lesson-footer {
   display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  margin: 0 0 18px;
-}
-
-.chat-avatar {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  flex: 0 0 42px;
-  display: grid;
-  place-items: center;
-  font-size: $font-md;
-  font-weight: 800;
-  border: 1px solid $color-text;
-}
-
-.avatar-ane {
-  background: $color-coral;
-}
-
-.avatar-mikel {
-  background: $color-blue-soft;
-}
-
-.avatar-student,
-.resume-main {
-  background: $color-lime;
-}
-
-.chat-message-body {
-  max-width: min(85%, 620px);
-  border-radius: 14px;
-  padding: 13px 17px;
-  background: $color-surface;
-}
-
-.chat-message-body strong {
-  display: block;
-  margin-bottom: 5px;
-  font-size: $font-sm;
-}
-
-.chat-message-body p {
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 58px;
   margin: 0;
-  font-size: $font-base;
+  padding: 12px 0;
+  border-top: 1px solid $color-border;
+  background: $color-white;
+}
+
+.lesson-feedback {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+  font-size: $font-compact;
   line-height: 1.5;
 }
 
-.chat-line-student .chat-message-body {
-  background: $color-green-soft;
-}
-
-.resume-card {
-  padding: 24px;
-  border-radius: 16px;
-  background: $color-cream;
-}
-
-.resume-card h2,
-.result-card h2 {
-  font-size: $font-2xl;
-}
-
-.resume-card button,
-.result-card button,
-.conversation > .primary {
-  display: inline-block;
-  margin: 12px 10px 0 0;
-  border: 1px solid $color-text;
-  border-radius: 9px;
-  padding: 12px 18px;
-  font-size: $font-base;
-  font-weight: 700;
-}
-
-.phase-node.active .phase-dot {
-  background: $color-text;
-}
-
-.phase-node.completed small,
 .lesson-feedback strong {
   font-weight: 700;
-}
-
-.investigation-choices button:hover:not(:disabled),
-.investigation-choices button.chosen {
-  background: $color-green-soft;
-}
-
-.investigation-actions {
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  gap: 12px;
-  flex-shrink: 0;
-  position: relative;
-  z-index: 20;
-  min-height: 65px;
-  margin: 0;
-  padding: 10px 0;
-  background: $color-white;
-  border-top: 1px solid $color-border;
-}
-
-.investigation-actions button {
-  border: 0;
-  background: none;
-  font-weight: 700;
-  font-size: $font-base;
-  padding: 10px 12px;
-}
-
-.investigation-actions .next-challenge {
-  min-height: 44px;
-  padding: 12px 20px;
-  background: $color-text;
-  color: $color-white;
-  border-radius: 8px;
-}
-
-.investigation-actions .next-challenge:disabled {
-  background: $color-border;
-  color: $color-muted;
-  cursor: not-allowed;
-}
-
-@media (max-width: 768px) {
-  .chat-avatar {
-    width: 36px;
-    height: 36px;
-    flex-basis: 36px;
-  }
-
-  .chat-message-body {
-    max-width: calc(100% - 48px);
-  }
-}
-
-.lesson-option.selected {
-  border: none;
-  background: var(--adventure-green-light);
-  box-shadow: none;
-}
-
-.lesson-option:disabled {
-  cursor: default;
 }
 
 .investigation-actions.lesson-footer.ok {
@@ -192,1010 +503,7 @@
   background: $color-red-soft;
 }
 
-.investigation-chat .lesson-option,
-.investigation-chat .lesson-option:hover,
-.investigation-chat .lesson-option:focus,
-.investigation-chat .lesson-option:focus-visible,
-.investigation-chat .lesson-option.selected {
-  border: none;
-  outline: none;
-  box-shadow: none;
-}
-
-.investigation-chat .lesson-option.selected {
-  background: $color-green-soft;
-}
-
-.investigation-choices button.chosen,
-.investigation-choices button:hover:not(:disabled) {
-  background: $color-green-soft;
-}
-
-.investigation-title strong {
-  font-family: var(--pdf-hand);
-  font-size: clamp(1.5rem, 2.2vw, 2.125rem);
-  font-weight: 400;
-  line-height: 1.2;
-}
-
-.lesson-progress {
-  justify-self: center;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 9px 12px;
-  width: 100%;
-  max-width: none;
-  min-width: 0;
-}
-
-.lesson-progress small {
-  grid-column: 1;
-  grid-row: 1;
-
-  font-size: $font-sm;
-}
-
-.lesson-progress strong {
-  grid-column: 2;
-  grid-row: 1;
-  font-size: $font-sm;
-  font-weight: 600;
-}
-
-.lesson-bar {
-  grid-column: 1 / -1;
-  grid-row: 2;
-  display: block;
-  width: 100%;
-  height: 8px;
-  min-height: 8px;
-  overflow: hidden;
-  border-radius: 20px;
-  background: $color-border;
-}
-
-.lesson-bar span {
-  display: block;
-  height: 100%;
-  min-width: 0;
-  border-radius: 20px;
-  background: $color-green;
-  transition: width 0.3s ease;
-}
-
-.investigation-question {
-  margin: 18px 0 15px 44px;
-  padding: 15px;
-  border-radius: 12px;
-  background: var(--adventure-cream);
-}
-
-.investigation-question h2 {
-  margin: 0 0 15px;
-
-  font-size: $font-md;
-  font-weight: 700;
-}
-
-.lesson-options {
-  margin-top: 28px;
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-}
-
-.lesson-option {
-  border-bottom-width: 4px;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  min-height: 42px;
-  padding: 9px 12px;
-  border: 1px solid transparent;
-  border-radius: 7px;
-  background: white;
-  color: var(--adventure-ink);
-  text-align: left;
-
-  font-size: $font-sm;
-  cursor: pointer;
-  transition:
-    background 0.2s,
-    border-color 0.2s;
-}
-
-.lesson-option:hover:not(:disabled) {
-  border: none;
-  border-color: var(--adventure-green);
-  background: var(--adventure-green-light);
-}
-
-.lesson-letter {
-  display: grid;
-  flex: 0 0 23px;
-  width: 23px;
-  height: 23px;
-  place-items: center;
-  border-radius: 5px;
-  background: $color-text;
-  color: white;
-  font-size: $font-xs;
-  font-weight: 700;
-}
-
-.lesson-option.correct {
-  border-color: var(--adventure-green);
-  background: var(--adventure-green-light);
-}
-
-.lesson-option.wrong {
-  border-color: $color-coral;
-  background: $color-red-soft;
-}
-
-.lesson-feedback {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-
-  font-size: $font-sm;
-}
-
-.investigation-actions.lesson-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 15px;
-  min-height: 65px;
-  margin-top: 20px;
-  padding: 15px 0;
-  border-top: 1px solid var(--adventure-line);
-  background: white;
-}
-
-.show-evidence {
-  border: 0;
-  background: transparent;
-  color: var(--adventure-ink);
-
-  font-size: $font-sm;
-  cursor: pointer;
-}
-
-.investigation-actions .lesson-btn {
-  border-bottom: 4px solid $color-lime-dark;
-  min-width: 160px;
-  min-height: 43px;
-  padding: 0 22px;
-  border: 0;
-  border-radius: 9px;
-  background: $color-lime;
-  color: $color-text;
-
-  font-size: $font-sm;
-  font-weight: 700;
-  text-transform: none;
-  cursor: pointer;
-}
-
-.investigation-actions .lesson-btn:hover:not(:disabled),
-.investigation-chat .question-actions .lesson-btn:hover:not(:disabled) {
-  background: $color-lime-dark;
-}
-
-.investigation-actions .lesson-btn:disabled {
-  border-color: $color-border;
-  border: 0;
-  background: $color-border;
-  color: $color-muted;
-  cursor: not-allowed;
-}
-
-.resume-dialog p {
-  color: $color-muted;
-  font-size: $font-sm;
-}
-
-.resume-dialog button {
-  font-size: $font-sm;
-}
-
-.investigation-chat::-webkit-scrollbar {
-  width: 7px;
-}
-
-.investigation-chat::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-.investigation-chat::-webkit-scrollbar-thumb {
-  background: $color-border;
-  border-radius: 20px;
-}
-
-.investigation-chat::-webkit-scrollbar-thumb:hover {
-  background: $color-muted;
-}
-
-.investigation-chat .chat-message-body strong {
-  display: block;
-  margin-bottom: 4px;
-  font-size: $font-xs;
-  font-weight: 700;
-}
-
-.investigation-chat .chat-line.speaker-ane .chat-message-body {
-  background: var(--chat-ane);
-}
-
-.investigation-chat .chat-line.speaker-mikel .chat-message-body {
-  background: var(--chat-mikel);
-}
-
-.investigation-chat .chat-line.speaker-student {
-  justify-content: flex-end;
-}
-
-.investigation-chat .chat-line.speaker-student .chat-message-body {
-  flex: 0 1 82%;
-  background: $color-blue-soft;
-  border: none;
-}
-
-.investigation-chat .investigation-question {
-  margin: 18px 0 15px;
-  padding: 16px;
-  border-radius: 12px;
-  background: $color-blue;
-}
-
-.investigation-chat .lesson-options {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.investigation-chat .lesson-option {
-  min-height: 42px;
-  background: $color-white;
-}
-
-.investigation-chat .lesson-option:hover:not(:disabled),
-.investigation-chat .lesson-option.selected {
-  background: $color-pink-soft;
-}
-
-.question-actions {
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  margin-top: 14px;
-  padding-top: 12px;
-  border-top: 1px solid $color-overlay-light;
-}
-
-.question-actions .lesson-btn {
-  min-width: 135px;
-  min-height: 42px;
-  padding: 10px 22px;
-  border: none;
-  border-radius: 9px;
-  background: $color-lime;
-  color: $color-text;
-
-  font-size: $font-sm;
-  font-weight: 700;
-  cursor: pointer;
-  transition:
-    background 0.2s,
-    transform 0.2s;
-}
-
-.question-actions .lesson-btn:hover {
-  background: $color-lime-dark;
-  transform: translateY(-1px);
-}
-
-.investigation-chat .question-actions {
-  display: flex;
-  justify-content: flex-end;
-  margin-top: 14px;
-  padding-top: 12px;
-  border-top: 1px solid $color-overlay-light;
-}
-
-.investigation-chat .question-actions .lesson-btn {
-  min-width: 135px;
-  min-height: 42px;
-  padding: 10px 22px;
-  border: none;
-  border-radius: 9px;
-  background: $color-lime;
-  color: $color-text;
-  font-size: $font-sm;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.investigation-chat .question-actions .lesson-btn:disabled {
-  background: $color-border;
-  color: $color-muted;
-  opacity: 1;
-  cursor: not-allowed;
-  transform: none;
-  box-shadow: none;
-}
-
-.investigation-chat .question-actions .lesson-btn:not(:disabled) {
-  background: $color-lime;
-  color: $color-text;
-  cursor: pointer;
-}
-
-.investigation-chat .result-actions .lesson-btn:focus-visible {
-  outline: 2px solid $color-text;
-  outline-offset: 3px;
-}
-
-.investigation-chat .result-card {
-  box-shadow: none;
-  width: 48%;
-  max-width: 48%;
-  box-sizing: border-box;
-  margin: 12px auto;
-  padding: 20px;
-  border-radius: 12px;
-  background: $color-pink;
-  color: $color-text;
-  font-size: $font-sm;
-  line-height: 1.5;
-}
-
-.investigation-chat .result-card h2 {
-  margin: 0 0 16px;
-  font-family: var(--pdf-hand);
-  font-size: $font-2xl;
-  font-weight: 400;
-  line-height: 1.25;
-  letter-spacing: 0;
-  color: $color-text;
-}
-
-.investigation-chat .result-card p {
-  font-weight: 400;
-  margin: 9px 0;
-  font-size: $font-sm;
-  line-height: 1.5;
-  color: $color-text;
-}
-
-.investigation-chat .result-actions .lesson-btn:hover {
-  transform: translateY(-1px);
-  background: $color-lime-dark;
-}
-
-.investigation-chat .result-actions {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-top: 16px;
-  padding-top: 14px;
-  border-top: 1px solid $color-overlay;
-}
-
-.investigation-chat .result-actions .lesson-btn {
-  padding: 0 20px;
-
-  transition:
-    background 0.2s,
-    transform 0.2s;
-  text-transform: none;
-  cursor: pointer;
-  min-width: 145px;
-  min-height: 40px;
-  border: none;
-  border-radius: 9px;
-  background: $color-lime;
-  color: $color-text;
-  font-size: $font-sm;
-  font-weight: 700;
-}
-
-.investigation-chat .result-card .result-actions {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  text-align: center;
-}
-
-.investigation-chat .result-card .result-actions button.lesson-btn {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-  float: none;
-}
-
-.investigation-screen {
-  --adventure-green: $color-green;
-  --adventure-green-light: $color-green-soft;
-  --adventure-yellow: $color-lime;
-  --adventure-cream: $color-white;
-  --adventure-ink: $color-text;
-  --adventure-muted: $color-muted;
-  --adventure-line: $color-border;
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  max-width: 1500px;
-  height: calc(100dvh - 115px);
-  min-height: 0;
-  margin: 0 auto;
-  overflow: hidden;
-  color: $color-text;
-}
-
-.investigation-top {
-  display: grid;
-  grid-template-columns: minmax(190px, 1fr) minmax(330px, 2fr) auto;
-  gap: 28px;
-  align-items: start;
-  flex-shrink: 0;
-  padding: 14px 0;
-}
-
-.investigation-title {
-  align-items: flex-start;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  font-size: $font-md;
-}
-
-.investigation-title span {
-  font-size: $font-sm;
-  color: $color-muted;
-}
-
-.finish-link {
-  box-sizing: border-box;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 135px;
-  min-height: 42px;
-  padding: 10px 22px;
-  border: 0;
-  border-radius: 9px;
-  background: $color-lime;
-  color: $color-text;
-  font-size: $font-sm;
-  font-weight: 700;
-  cursor: pointer;
-  transition: background 0.2s ease, transform 0.2s ease;
-}
-
-.finish-link:hover {
-  background: $color-lime-dark;
-  transform: translateY(-1px);
-}
-
-.finish-link:focus-visible {
-  outline: 2px solid $color-green;
-  outline-offset: 3px;
-}
-
-.investigation-body {
-  display: grid;
-  align-items: start;
-  min-width: 0;
-  grid-template-columns: minmax(280px, 0.9fr) minmax(0, 2.1fr);
-  gap: 24px;
-  flex: 1 1 auto;
-  min-height: 0;
-  overflow: hidden;
-}
-
-.investigation-evidence {
-  align-self: start;
-  width: 100%;
-  max-height: 100%;
-  overflow: visible;
-  border: 0;
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  min-width: 0;
-  min-height: 0;
-  overflow-y: auto;
-  background: $color-green;
-  border-radius: 16px;
-  padding: 12px;
-  scrollbar-width: thin;
-  scrollbar-color: $color-green-soft transparent;
-}
-
-.evidence-head {
-  padding: 2px 3px 12px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-shrink: 0;
-}
-
-.evidence-head h2 {
-  margin: 0 0 10px;
-  color: $color-white;
-  font-size: $font-base;
-  font-weight: 700;
-}
-
-.evidence-close {
-  color: white;
-  border: 0;
-  background: transparent;
-  display: none;
-}
-
-.evidence-sheet {
-  width: 100%;
-  min-width: 0;
-  padding: 12px;
-  border-radius: 11px;
-  background: $color-white;
-}
-
-.evidence-sheet h3 {
-  margin: 0 0 10px;
-  color: $color-muted;
-  font-size: $font-xs;
-  font-weight: 500;
-}
-
-.evidence-row {
-  justify-content: space-between;
-  min-height: 31px;
-
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  min-width: 0;
-  margin-bottom: 4px;
-  padding: 8px 9px;
-  border-radius: 5px;
-  background: $color-surface;
-  font-size: $font-xs;
-  line-height: 1.35;
-  transition: background 0.2s ease;
-}
-
-.evidence-row:hover {
-  background: $color-border;
-}
-
-.evidence-row span {
-  min-width: 0;
-  color: $color-text;
-  overflow-wrap: anywhere;
-}
-
-.evidence-row strong {
-  flex-shrink: 0;
-  color: $color-text;
-  text-align: right;
-  white-space: nowrap;
-  font-size: $font-xs;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-}
-
-.evidence-sheet a {
-  display: inline-block;
-  margin-top: 12px;
-  color: $color-green;
-  font-size: $font-xs;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.investigation-chat {
-  overflow: visible;
-  --chat-ane: $color-white;
-  --chat-mikel: $color-white;
-  --chat-student: $color-blue-soft;
-  --chat-text: $color-text;
-  --chat-muted: $color-muted;
-  width: 100%;
-  max-height: 690px;
-  box-sizing: border-box;
-  overflow-x: hidden;
-  overscroll-behavior-y: contain;
-  scrollbar-gutter: stable;
-
-  min-width: 0;
-  height: 100%;
-  min-height: 0;
-  overflow-y: auto;
-  padding: 10px 12px 25px 0;
-  scroll-behavior: smooth;
-}
-
-.investigation-chat .chat-line {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  min-width: 0;
-  margin-bottom: 10px;
-}
-
-.investigation-chat .chat-avatar {
-  flex: 0 0 34px;
-  overflow: hidden;
-  border: none;
-  border-radius: 50%;
-  background: transparent;
-  width: 32px;
-  height: 32px;
-  flex-basis: 32px;
-  font-size: $font-sm;
-}
-
-.investigation-chat .chat-message-body {
-  background: var(--adventure-cream);
-  flex: 1;
-  min-width: 0;
-  color: var(--chat-text);
-  overflow-wrap: anywhere;
-  border: 1px solid $color-muted;
-  max-width: 90%;
-  padding: 9px 13px;
-  border-radius: 11px;
-}
-
-.investigation-chat .chat-message-body p {
-  margin: 0;
-  line-height: 1.5;
-  font-size: $font-base;
-}
-
-.learning-progress-head .eyebrow {
-  max-width: 245px;
-  margin: 0;
-  font-family: var(--pdf-hand);
-  font-size: $font-4xl;
-  font-weight: 700;
-  letter-spacing: 0.11em;
-  line-height: 1.35;
-  overflow-wrap: anywhere;
-}
-
-@media (min-width: 761px) {
-  .learning-progress-head .eyebrow {
-    display: none;
-  }
-}
-
-.learning-progress .learning-detail-head .eyebrow {
-  text-transform: uppercase;
-  order: 2;
-  margin-top: 8px;
-  margin-bottom: 5px;
-
-  font-size: $font-xs;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-}
-
-.chat-avatar svg {
-  display: block;
-}
-
-@media (max-width: 760px) {
-  .investigation-screen {
-    width: calc(100% - 32px);
-  }
-
-  .investigation-top {
-    grid-template-columns: 1fr auto;
-    gap: 15px;
-  }
-
-  .investigation-title {
-    grid-column: 1 / -1;
-  }
-
-  .lesson-progress {
-    grid-column: 1;
-  }
-
-  .finish-link {
-    grid-column: 2;
-  }
-
-  .investigation-body {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .investigation-evidence {
-    width: 100%;
-    box-sizing: border-box;
-  }
-
-  .investigation-question {
-    margin-left: 0;
-  }
-
-  .investigation-actions.lesson-footer {
-    flex-wrap: wrap;
-  }
-
-  .lesson-feedback {
-    width: 100%;
-    order: 3;
-  }
-
-  .investigation-actions .lesson-btn {
-    margin-left: auto;
-  }
-
-  .investigation-chat {
-    height: 62vh;
-    min-height: 350px;
-    max-height: 560px;
-    padding: 10px;
-  }
-
-  .investigation-chat .chat-line.speaker-student .chat-message-body {
-    flex-basis: 90%;
-  }
-
-  .investigation-chat .result-card {
-    width: calc(100% - 44px);
-    max-width: none;
-    margin-left: 44px;
-  }
-
-  .learning-progress-head .eyebrow {
-    font-size: $font-xl;
-  }
-
-  .investigation-screen {
-    height: auto;
-    min-height: 0;
-  }
-
-  .investigation-body {
-    gap: 15px;
-  }
-
-  .investigation-evidence {
-    display: block;
-  }
-
-  .investigation-chat {
-    overflow: visible;
-  }
-
-  .investigation-actions.lesson-footer {
-    position: static;
-  }
-}
-
-.investigation-screen .investigation-body {
-  display: grid;
-  grid-template-columns: minmax(270px, 0.9fr) minmax(0, 2fr);
-  align-items: start;
-  gap: clamp(18px, 2.5vw, 35px);
-  min-width: 0;
-  overflow: visible;
-}
-
-.investigation-screen .investigation-evidence {
-  min-height: 0;
-  flex: 0 0 auto;
-  background: $color-green;
-  border-radius: 16px;
-  display: flex;
-  flex-direction: column;
-  align-self: start;
-  width: 100%;
-  min-width: 0;
-  height: auto;
-  max-height: 75vh;
-  overflow-y: auto;
-  box-sizing: border-box;
-  padding: 12px;
-}
-
-.investigation-screen .evidence-sheet {
-  display: block;
-  width: 100%;
-  min-width: 0;
-  box-sizing: border-box;
-  flex: 0 0 auto;
-}
-
-.investigation-screen .evidence-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  min-width: 0;
-  box-sizing: border-box;
-  padding: 9px 10px;
-  line-height: 1.4;
-}
-
-.investigation-screen .evidence-row span {
-  min-width: 0;
-  overflow-wrap: anywhere;
-  word-break: normal;
-  white-space: normal;
-}
-
-.investigation-screen .evidence-row strong {
-  min-width: max-content;
-  text-align: right;
-  white-space: nowrap;
-  font-variant-numeric: tabular-nums;
-}
-
-.investigation-screen .investigation-chat {
-  min-width: 0;
-}
-
-@media (max-width: 800px) {
-  .investigation-screen {
-    height: calc(100dvh - 75px);
-  }
-
-  .investigation-top {
-    grid-template-columns: 1fr auto;
-    gap: 12px;
-    padding: 10px 0;
-  }
-
-  .finish-link {
-    grid-column: 2;
-    grid-row: 1;
-  }
-
-  .investigation-body {
-    display: block;
-    overflow: hidden;
-  }
-
-  .investigation-evidence {
-    display: none;
-    position: fixed;
-    z-index: 1100;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    height: auto;
-    max-height: 75dvh;
-    overflow: auto;
-    border-radius: 18px 18px 0 0;
-    box-shadow: 0 -12px 40px $color-overlay-strong;
-  }
-
-  .investigation-evidence.open {
-    display: block;
-  }
-
-  .evidence-close {
-    display: inline-block;
-    border: 0;
-    background: $color-white;
-    border-radius: 6px;
-    padding: 6px 10px;
-  }
-
-  .investigation-chat {
-    height: 100%;
-    overflow-y: auto;
-    padding-right: 0;
-  }
-
-  .investigation-question {
-    margin-left: 0;
-  }
-
-  .investigation-actions {
-    justify-content: space-between;
-  }
-
-  .investigation-actions .show-evidence {
-    display: inline-block;
-  }
-
-  .lesson-progress {
-    grid-column: 1 / -1;
-    grid-row: 2;
-  }
-
-  .investigation-actions.lesson-footer {
-    flex-wrap: wrap;
-  }
-
-  .lesson-feedback {
-    order: -1;
-    flex-basis: 100%;
-  }
-
-  .investigation-evidence {
-    width: 100%;
-    padding: 16px;
-  }
-
-  .investigation-evidence.open {
-    display: flex;
-  }
-
-  .evidence-sheet {
-    padding: 12px;
-  }
-
-  .evidence-row {
-    font-size: $font-sm;
-    padding: 9px 10px;
-  }
-
-  .evidence-row strong {
-    font-size: $font-sm;
-  }
-
-  .investigation-screen .investigation-body {
-    display: block;
-    overflow: visible;
-  }
-
-  .investigation-screen .investigation-evidence {
-    display: none;
-    position: fixed;
-    z-index: 1100;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    width: 100%;
-    max-height: 78dvh;
-    height: auto;
-    overflow-y: auto;
-    border-radius: 18px 18px 0 0;
-    box-sizing: border-box;
-  }
-
-  .investigation-screen .investigation-evidence.open {
-    display: flex;
-  }
-
-  .investigation-screen .evidence-sheet {
-    padding: 12px;
-  }
-
-  .investigation-screen .evidence-row {
-    font-size: $font-sm;
-  }
-
-  .investigation-screen .investigation-chat {
-    width: 100%;
-    min-width: 0;
-  }
-}
-
-/* =================================
-         POPUP DE REANUDACIÓN ERRONKA
-      ================================= */
-
+/* Modal de reanudación */
 .resume-overlay {
   position: fixed;
   inset: 0;
@@ -1215,14 +523,13 @@
   align-items: center;
   gap: 14px;
   width: 100%;
-  max-width: 390px;
+  max-width: 420px;
   max-height: calc(100vh - 40px);
   overflow-y: auto;
-  padding: 34px 30px 28px;
+  padding: 32px 28px 26px;
   border-radius: 18px;
   background: $color-white;
   color: $color-text;
-
   text-align: center;
   box-shadow: 0 15px 45px $color-overlay;
 }
@@ -1230,34 +537,32 @@
 .resume-dialog h2 {
   width: 100%;
   margin: 0;
-
   font-size: $font-xl;
   font-weight: 700;
   line-height: 1.3;
-  color: $color-text;
 }
 
 .resume-description {
-  max-width: 290px;
+  max-width: 320px;
   margin: 0;
-  font-size: $font-sm;
-  line-height: 1.6;
   color: $color-muted;
+  font-size: $font-compact;
+  line-height: 1.6;
 }
 
 .resume-progress {
   margin: 2px 0 8px;
+  color: $color-green;
   font-size: $font-sm;
   font-weight: 600;
-  color: $color-green;
 }
 
 .resume-actions {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  width: 100%;
   gap: 10px;
+  width: 100%;
 }
 
 .resume-actions button {
@@ -1266,18 +571,14 @@
   min-height: 46px;
   padding: 11px 18px;
   border-radius: 11px;
-
-  font-size: $font-sm;
+  font-size: $font-compact;
   font-weight: 700;
   cursor: pointer;
-  transition:
-    background 0.2s,
-    transform 0.2s;
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .resume-main {
-  border: none;
-  border-bottom: 3px solid $color-lime-dark;
+  border: 0;
   background: $color-lime;
   color: $color-text;
 }
@@ -1297,150 +598,170 @@
   background: $color-surface;
 }
 
-@media (max-width: 480px) {
-  .resume-dialog {
-    max-width: 360px;
-    padding: 28px 22px 24px;
+/* Adaptación a tablet y móvil */
+@media (max-width: 900px) {
+  .investigation-screen {
+    width: min(100% - 32px, 760px);
+    min-height: calc(100dvh - 130px);
+  }
+
+  .investigation-top {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 14px 18px;
+  }
+
+  .investigation-title {
+    grid-column: 1 / -1;
+  }
+
+  .lesson-progress {
+    grid-column: 1;
+  }
+
+  .finish-link {
+    grid-column: 2;
+  }
+
+  .investigation-body {
+    grid-template-columns: minmax(230px, 0.8fr) minmax(0, 1.6fr);
+    gap: 36px;
   }
 }
 
-/* =================================
-         BOTONES DENTRO DEL CHAT
-      ================================= */
+@media (max-width: 680px) {
+  .investigation-screen {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: calc(100% - 28px);
+    min-height: 0;
+  }
 
-.chat-actions {
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  margin-top: 14px;
-  padding-top: 12px;
-  gap: 10px;
-}
+  .investigation-top {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    padding-top: 12px;
+  }
 
-.chat-actions .lesson-btn {
-  min-width: 135px;
-  min-height: 42px;
-  padding: 10px 22px;
-  border: none;
-  border-radius: 9px;
-  background: $color-lime;
-  color: $color-text;
+  .investigation-title {
+    grid-column: 1 / -1;
+  }
 
-  font-size: $font-sm;
-  font-weight: 700;
-  cursor: pointer;
-  transition:
-    background 0.2s,
-    transform 0.2s;
-}
+  .investigation-title strong {
+    font-size: $font-xl;
+  }
 
-/* Botón desactivado */
+  .lesson-progress {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
 
-.chat-actions .lesson-btn:disabled {
-  background: $color-border;
-  color: $color-muted;
-  opacity: 1;
-  cursor: not-allowed;
-  transform: none;
-  box-shadow: none;
-}
+  .finish-link {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 112px;
+    min-height: 40px;
+    padding: 8px 14px;
+  }
 
-/* Botón activo */
+  .investigation-body {
+    display: block;
+    overflow: visible;
+  }
 
-.chat-actions .lesson-btn:not(:disabled) {
-  background: $color-lime;
-  color: $color-text;
-}
-
-.chat-actions .lesson-btn:hover:not(:disabled) {
-  background: $color-lime-dark;
-  transform: translateY(-1px);
-}
-
-.chat-actions .lesson-btn:focus-visible {
-  outline: 2px solid $color-green;
-  outline-offset: 3px;
-}
-
-/* Separación para la introducción */
-
-.intro-actions {
-  border-top: 1px solid $color-border;
-}
-
-/* Separación para las opciones */
-
-.arabic-hint-panel {
-  margin-top: 12px;
-  padding: 14px 16px;
-  border: 1px solid $color-blue-soft;
-  border-radius: 12px;
-  background: $color-blue-soft;
-  color: $color-blue-dark;
-}
-
-.arabic-hint-item + .arabic-hint-item {
-  margin-top: 12px;
-  padding-top: 12px;
-  border-top: 1px solid $color-blue-soft;
-}
-
-.arabic-hint-label {
-  margin: 0 0 8px;
-  color: $color-blue-dark;
-  font-size: $font-xs;
-  font-weight: 700;
-}
-
-.arabic-hint-text {
-  margin: 0;
-  direction: rtl;
-  text-align: right;
-  unicode-bidi: plaintext;
-  font-size: $font-md;
-  line-height: 1.8;
-}
-
-.arabic-hint-next {
-  margin-top: 10px;
-  border: 0;
-  padding: 0;
-  background: transparent;
-  color: $color-blue;
-  font: inherit;
-  font-size: $font-sm;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-/* =================================
-         RESULTADOS
-      ================================= */
-
-.result-card {
-  padding: 20px;
-  border-radius: 12px;
-  background: $color-green-soft;
-  color: $color-text;
-}
-
-.result-card h2 {
-  margin-top: 0;
-  margin-bottom: 16px;
-}
-
-.result-card p {
-  line-height: 1.5;
-}
-
-.result-actions {
-  margin-top: 18px;
-  padding-top: 14px;
-  border-top: 1px solid $color-overlay;
-}
-
-@media (max-width: 760px) {
-  .chat-actions .lesson-btn {
+  .investigation-evidence {
+    display: none;
+    position: fixed;
+    z-index: 1100;
+    right: 0;
+    bottom: 0;
+    left: 0;
     width: 100%;
+    max-height: 78dvh;
+    padding: 16px;
+    overflow-y: auto;
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 -12px 40px $color-overlay-strong;
+  }
+
+  .investigation-evidence.open {
+    display: flex;
+  }
+
+  .evidence-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 34px;
+    min-height: 34px;
+    border: 0;
+    border-radius: 7px;
+    background: $color-white;
+    color: $color-text;
+  }
+
+  .investigation-chat {
+    height: auto;
+    max-height: none;
+    overflow: visible;
+    padding: 0 0 12px;
+  }
+
+  .investigation-chat .chat-message-body {
+    padding: 11px 13px;
+  }
+
+  .investigation-chat .chat-line.speaker-student .chat-message-body {
+    flex-basis: 90%;
+  }
+
+  .investigation-chat .investigation-question {
+    margin: 14px 0;
+    padding: 14px;
+  }
+
+  .lesson-option {
+    min-height: 48px;
+    padding: 10px 11px;
+    font-size: $font-compact;
+  }
+
+  .question-actions {
+    justify-content: stretch;
+  }
+
+  .question-actions .lesson-btn {
+    flex: 1 1 140px;
+    min-width: 0;
+  }
+
+  .investigation-actions.lesson-footer {
+    flex-wrap: wrap;
+  }
+
+  .investigation-actions .show-evidence {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    border: 0;
+    background: transparent;
+    color: $color-text;
+    font-size: $font-compact;
+    font-weight: 700;
+  }
+
+  .lesson-feedback {
+    flex-basis: 100%;
+    order: -1;
+  }
+
+  .result-card {
+    width: 100%;
+    padding: 18px;
+  }
+
+  .resume-dialog {
+    max-width: 360px;
+    padding: 28px 22px 24px;
   }
 }

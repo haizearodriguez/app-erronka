@@ -43,14 +43,14 @@
 .resource-card h1, .resource-card h2 {
   margin: 0;
   font-family: var(--pdf-hand);
-  font-size: clamp(1.375rem, 2.2vw, 1.9375rem);
+  font-size: $font-2xl;
   font-weight: 700;
   line-height: 1.05;
 }
 
 .resource-card p {
   margin-top: 12px;
-  font-size: $font-base;
+  font-size: $font-compact;
   line-height: 1.4;
 }
 

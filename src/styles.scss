@@ -16,3 +16,6 @@
 
 @use "./styles/components/header";
 @use "./styles/components/course-selector";
+
+/* Escala y compactación global, siempre al final para controlar la cascada. */
+@use "./styles/scale";

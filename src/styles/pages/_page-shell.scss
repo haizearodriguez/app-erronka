@@ -10,7 +10,7 @@
 
 .page h1 {
   margin: 15px 0 30px;
-  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-size: $font-4xl;
   font-weight: 900;
   letter-spacing: -0.05em;
   line-height: 1.05;
@@ -27,6 +27,6 @@
   }
 
   .page h1 {
-    font-size: $font-mobile-display;
+    font-size: $font-4xl;
   }
 }

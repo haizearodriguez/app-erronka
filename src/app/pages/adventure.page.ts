@@ -57,7 +57,7 @@ import { Question, Save } from "../models/adventure.model";
 
           <strong>{{ step < 12 ? step + 1 : 12 }}/12</strong>
 
-          <small>{{ phase }}</small>
+          <p>{{ phase }}</p>
 
         </div>
 
@@ -88,7 +88,7 @@ import { Question, Save } from "../models/adventure.model";
 
           <div class="evidence-head">
 
-            <h2>{{ i18n.t('evidence') }}</h2>
+            <p>{{ i18n.t('evidence') }}</p>
 
             <button
               class="evidence-close"

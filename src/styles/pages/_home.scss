@@ -19,7 +19,7 @@
 
 .home-intro h1 {
   margin: 12px 0 20px;
-  font-size: clamp(2.25rem, 3.5vw, 3.25rem);
+  font-size: $font-4xl;
   font-weight: 800;
   letter-spacing: -0.05em;
   line-height: 1;
@@ -28,7 +28,7 @@
 
 .home-intro > p:last-child {
   max-width: 410px;
-  font-size: $font-md;
+  font-size: $font-lg;
   line-height: 1.5;
 }
 
@@ -45,7 +45,7 @@
   min-height: 0;
   padding: 0 0 14px;
   background: transparent;
-  font-size: $font-sm;
+  font-size: $font-compact;
   font-weight: 700;
 }
 
@@ -145,7 +145,7 @@
 }
 
 .immersive-content small {
-  font-size: $font-xs;
+  font-size: $font-sm;
   font-weight: 700;
   letter-spacing: 0.04em;
 }
@@ -159,7 +159,7 @@
 
 .immersive-content p {
   margin: 0 0 14px;
-  font-size: $font-base;
+  font-size: $font-compact;
   line-height: 1.4;
 }
 
@@ -194,7 +194,7 @@
     padding: 0;
   }
 .home-intro h1 {
-    font-size: clamp(2.25rem, 8vw, 3.25rem);
+    font-size: $font-4xl;
     white-space: normal;
     overflow-wrap: break-word;
   }
@@ -219,7 +219,7 @@
     width: 100%;
     min-width: 0;
     padding: 9px 3px;
-    font-size: $font-xs;
+    font-size: $font-sm;
     white-space: nowrap;
   }
 .home-catalog .course-selector > span {
@@ -286,7 +286,7 @@
   max-width: 280px;
   margin: 0;
   font-family: var(--pdf-hand);
-  font-size: clamp(1.25rem, 1.65vw, 1.625rem);
+  font-size: $font-2xl;
   line-height: 1.48;
   letter-spacing: 0.025em;
 }
@@ -304,7 +304,7 @@
   gap: 10px;
   padding: 0 0 10px;
   background: transparent;
-  font-size: $font-xs;
+  font-size: $font-sm;
   font-weight: 400;
 }
 
@@ -372,7 +372,7 @@
 .pdf-home .immersive-art span {
   font-weight: 400;
   color: $color-blue;
-  font-size: $font-3xl;
+  font-size: $font-2xl;
 }
 
 .pdf-home .immersive-action {
@@ -399,16 +399,15 @@
   font-family: var(--pdf-hand);
   font-weight: 700;
   line-height: 1.08;
-  font-size: $font-md;
+  font-size: $font-lg;
   margin: 4px 0;
   text-align: center;
   width: 100%;
 }
 
 .pdf-home .immersive-content p {
-  font-family: var(--pdf-hand);
   line-height: 1.25;
-  font-size: $font-xs;
+  font-size: $font-sm;
   margin: 3px 0 7px;
   text-align: center;
   width: 100%;
@@ -440,7 +439,7 @@
   border-radius: 9px;
   background: transparent;
   color: $color-muted;
-  font-size: $font-xs;
+  font-size: $font-sm;
   font-weight: 500;
   cursor: pointer;
 }
@@ -485,7 +484,7 @@
 }
 
 .pdf-home .course-card-content .adventure-count {
-  font-size: $font-xs;
+  font-size: $font-sm;
   color: $color-muted;
 }
 

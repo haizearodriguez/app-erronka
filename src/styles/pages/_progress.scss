@@ -10,7 +10,7 @@
 
 .learning-progress-head h1,
 .learning-detail-head h1 {
-  font-size: clamp(2.5rem, 5vw, 4.75rem);
+  font-size: $font-4xl;
   line-height: 1.05;
   letter-spacing: -0.055em;
   margin: 8px 0 14px;
@@ -18,7 +18,7 @@
 }
 
 .learning-progress-head p {
-  font-size: $font-md;
+  font-size: $font-lg;
   line-height: 1.5;
   max-width: 630px;
   color: $color-muted;
@@ -29,12 +29,12 @@
 }
 
 .learning-journey span {
-  font-size: $font-sm;
+  font-size: $font-compact;
   color: $color-muted;
 }
 
 .learning-journey b {
-  font-size: $font-md;
+  font-size: $font-lg;
 }
 
 .learning-meter {
@@ -60,7 +60,7 @@
 }
 
 .learning-section h2 {
-  font-size: clamp(1.5rem, 2.4vw, 2.125rem);
+  font-size: $font-2xl;
   margin: 0 0 20px;
 }
 
@@ -71,7 +71,7 @@
 .learning-section-heading p {
   margin: 0;
   color: $color-muted;
-  font-size: $font-base;
+  font-size: $font-compact;
 }
 
 .learning-adventure-card:hover {
@@ -86,15 +86,6 @@
   gap: 7px;
 }
 
-.learning-back {
-  border: 0;
-  background: none;
-  font-size: $font-base;
-  font-weight: 700;
-  padding: 8px 0;
-  margin-bottom: 24px;
-}
-
 .learning-detail-head {
   display: flex;
   align-items: center;
@@ -103,7 +94,7 @@
 }
 
 .learning-detail-head h1 {
-  font-size: clamp(2rem, 3.4vw, 3.25rem);
+  font-size: $font-3xl;
   margin: 5px 0;
 }
 
@@ -122,7 +113,7 @@
 }
 
 .learning-empty {
-  font-size: $font-md;
+  font-size: $font-lg;
   color: $color-muted;
 }
 
@@ -197,7 +188,7 @@
   border-radius: 50%;
   background: $color-muted;
   color: $color-white;
-  font-size: $font-sm;
+  font-size: $font-compact;
   font-weight: 600;
   box-shadow: 0 3px 8px $color-overlay;
 }
@@ -316,7 +307,7 @@
   background: transparent;
   color: $color-text;
   box-shadow: none;
-  font-size: $font-sm;
+  font-size: $font-compact;
   font-weight: 600;
   white-space: nowrap;
 }
@@ -352,7 +343,7 @@
   grid-area: details;
   margin: 0;
   color: $color-muted;
-  font-size: $font-xs;
+  font-size: $font-sm;
   line-height: 1.4;
 }
 
@@ -383,7 +374,7 @@
 }
 
 .learning-phase-card strong {
-  font-size: $font-sm;
+  font-size: $font-compact;
 }
 
 .learning-phase-card .learning-meter {
@@ -399,7 +390,7 @@
 
 .learning-phase-card small {
   color: $color-muted;
-  font-size: $font-xs;
+  font-size: $font-sm;
 }
 
 /* --------------------------------------------------------------------------
@@ -506,7 +497,7 @@
 
   .learning-progress .learning-adventure-copy small {
     display: block;
-    font-size: $font-xs;
+    font-size: $font-sm;
   }
 
   .learning-progress .learning-adventure-copy .learning-meter {
@@ -519,13 +510,13 @@
   .learning-progress .learning-adventure-arrow {
     flex-shrink: 0;
     white-space: nowrap;
-    font-size: $font-xs;
+    font-size: $font-sm;
   }
 }
 
 .learning-progress .learning-adventure-copy strong {
   font-family: var(--pdf-hand);
-  font-size: $font-md;
+  font-size: $font-lg;
   font-weight: 400;
 }
 
@@ -563,7 +554,7 @@
   border: none;
   background: transparent;
   color: $color-text;
-  font-size: $font-lg;
+  font-size: $font-base;
   font-weight: 600;
   cursor: pointer;
 }
@@ -622,6 +613,15 @@
 }
 
 .learning-progress:has(.learning-detail-head) .global-competence-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "info percent"
+    "meter meter"
+    "details details";
+  align-items: center;
+  column-gap: 18px;
+  row-gap: 8px;
   width: 100%;
   padding: 16px 0;
 }
@@ -633,7 +633,7 @@
 .learning-progress .learning-continue {
   width: auto;
   min-width: 230px;
-  font-size: $font-sm;
+  font-size: $font-compact;
   font-weight: 600;
   background: $color-lime;
   color: black;
@@ -658,7 +658,7 @@
   max-width: 100%;
   margin: 0 0 8px;
   font-family: var(--pdf-hand);
-  font-size: clamp(2rem, 4vw, 2.875rem);
+  font-size: $font-3xl;
   font-weight: 400;
   line-height: 1.15;
   overflow-wrap: normal;
@@ -674,7 +674,7 @@
 }
 
 .learning-progress .learning-empty {
-  font-size: $font-base;
+  font-size: $font-compact;
   font-weight: 400;
   font-style: normal;
   line-height: 1.7;
@@ -822,7 +822,7 @@
   background: transparent;
   color: $color-text;
   box-shadow: none;
-  font-size: $font-sm;
+  font-size: $font-compact;
 }
 
 .learning-progress .learning-adventures {
@@ -911,7 +911,7 @@
   .global-percent {
     width: 44px;
     height: 44px;
-    font-size: $font-xs;
+    font-size: $font-sm;
   }
 
   .learning-progress {
@@ -948,6 +948,7 @@
   column-gap: 18px;
   row-gap: 10px;
   min-width: 0;
+  
 }
 
 .learning-progress .global-competence-card .competence-info {
@@ -969,6 +970,8 @@
   width: 100%;
   height: 6px;
   margin: 0;
+
+  
 }
 
 .learning-progress .global-competence-card .ai-area-button {
@@ -980,7 +983,7 @@
   min-height: 38px;
   padding: 9px 18px;
   margin: 2px 0 0;
-  font-size: $font-sm;
+  font-size: $font-compact;
   line-height: 1.2;
   white-space: nowrap;
 }
@@ -1000,7 +1003,9 @@
 
 .ai-area-button {
   margin-top: 12px;
-  justify-self: start;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .ai-modal-backdrop {
@@ -1047,14 +1052,14 @@
 
 .ai-modal-header h2 {
   margin: 0 0 7px;
-  font-size: clamp(1.375rem, 3vw, 1.8125rem);
+  font-size: $font-2xl;
   line-height: 1.15;
 }
 
 .ai-modal-area {
   display: inline-block;
   color: $color-muted;
-  font-size: $font-sm;
+  font-size: $font-compact;
 }
 
 .ai-modal-header>div {
@@ -1146,7 +1151,7 @@
 }
 
 .ai-challenge h4 {
-  font-size: $font-md;
+  font-size: $font-lg;
   line-height: 1.45;
 }
 
@@ -1174,7 +1179,7 @@
   border-collapse: collapse;
   min-width: 360px;
   font: inherit;
-  font-size: $font-sm;
+  font-size: $font-compact;
 }
 
 .ai-context-table th {
@@ -1197,6 +1202,8 @@
 .ai-options {
   display: grid;
   gap: 9px;
+  font-size: $font-sm;
+  font-family: "DM Sans";
 }
 
 .ai-options button {
@@ -1276,7 +1283,7 @@
   max-width: 340px;
   margin: 0;
   color: $color-muted;
-  font-size: $font-xs;
+  font-size: $font-sm;
   line-height: 1.45;
 }
 

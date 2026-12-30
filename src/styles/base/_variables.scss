@@ -1,5 +1,19 @@
 /* Paleta reducida y unificada de ERRONKA.
    Los tonos similares comparten token para evitar variaciones innecesarias. */
+
+/* Escala tipográfica global de ERRONKA.
+   Usar estos tokens en todas las páginas y componentes. */
+$font-xs: 10px;       // Microetiquetas y detalles compactos
+$font-sm: 12px;       // Metadatos y etiquetas
+$font-compact: 12px;  // Texto secundario
+$font-base: 14px;     // Texto general
+$font-lg: 18px;       // Conversación y controles destacados
+$font-xl: 20px;       // Subtítulos
+$font-2xl: 24px;      // Encabezados de sección
+$font-3xl: 32px;      // Títulos de página
+$font-4xl: 40px;      // Títulos principales destacados
+$font-display: 56px;  // Marca y titulares decorativos
+
 $color-text: #171717;
 $color-muted: #777777;
 $color-white: #ffffff;
@@ -29,19 +43,6 @@ $color-overlay: rgba(0, 0, 0, 0.08);
 $color-overlay-strong: rgba(0, 0, 0, 0.24);
 $color-overlay-light: rgba(255, 255, 255, 0.25);
 
-/* Escala tipográfica común: tamaños coherentes y legibles. */
-$font-xs: 0.75rem;       // 12 px: etiquetas y metadatos
-$font-sm: 0.875rem;      // 14 px: texto secundario y controles
-$font-base: 1rem;        // 16 px: texto habitual
-$font-md: 1.125rem;      // 18 px: texto destacado
-$font-lg: 1.25rem;       // 20 px: subtítulos
-$font-xl: 1.5rem;        // 24 px: títulos de sección
-$font-2xl: 1.75rem;      // 28 px: títulos de bloque
-$font-3xl: 2rem;         // 32 px: títulos principales
-$font-4xl: 2.25rem;      // 36 px: títulos grandes
-$font-display: 4rem;     // 64 px: elementos decorativos
-$font-mobile-display: 3rem; // 48 px: título en móvil
-
 :root{
   --erronka-black: #{$color-text};
   --erronka-white: #{$color-white};
@@ -60,3 +61,19 @@ $font-mobile-display: 3rem; // 48 px: título en móvil
   --pdf-red: #{$color-red};
   --pdf-hand: "FF Providence Sans";
 }
+
+
+/* Escala global de espaciado y dimensiones.
+   Base compacta para una interfaz equilibrada al 100 % de zoom. */
+$space-1: 4px;
+$space-2: 8px;
+$space-3: 12px;
+$space-4: 16px;
+$space-5: 20px;
+$space-6: 24px;
+$space-7: 32px;
+$space-8: 40px;
+
+$layout-content-max: 1380px;
+$layout-page-max: 1240px;
+$layout-gutter: clamp(18px, 3.2vw, 48px);
