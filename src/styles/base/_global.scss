@@ -1,0 +1,14 @@
+/* Contenedores y comportamiento global de la aplicación. */
+
+html, body, ion-app, ion-content{
+  background: #fff;
+}
+
+.site{
+  width: 100%;
+  min-height: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding-inline: clamp(24px, 5.2vw, 78px);
+  background: #fff;
+}

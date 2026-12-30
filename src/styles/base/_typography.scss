@@ -1,0 +1,22 @@
+/* Fuentes y tipografía global. */
+
+@font-face {
+  font-family: "FF Providence Sans";
+  src: url("../../assets/fonts/ff-providence-sans-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "FF Providence Sans";
+  src: url("../../assets/fonts/ff-providence-sans-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+body, button, input, textarea, select{
+  font-family: "DM Sans", Arial, sans-serif;
+  color: var(--pdf-ink);
+}

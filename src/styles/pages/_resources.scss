@@ -1,0 +1,116 @@
+/* Estilos de la página: Recursos. */
+
+.resource-plazas, .resource-aire, .resource-trafico, .resource-juventud {
+  background: transparent;
+}
+
+.pdf-resources {
+  position: relative;
+  min-height: 570px;
+  max-width: 1250px;
+  margin: 35px auto 55px;
+}
+
+.resource-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 150px;
+  padding: 0;
+  color: #171717;
+  background: transparent;
+}
+
+.resource-card:nth-child(1) {
+  margin-top: 145px;
+}
+
+.resource-card:nth-child(2) {
+  margin-top: 350px;
+}
+
+.resource-card:nth-child(3) {
+  margin-top: 95px;
+}
+
+.resource-card:nth-child(4) {
+  margin-top: 295px;
+}
+
+.resource-card h1, .resource-card h2 {
+  margin: 0;
+  font-family: var(--pdf-hand);
+  font-size: clamp(22px, 2.2vw, 31px);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.resource-card p {
+  margin-top: 12px;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.resource-card a {
+  position: absolute;
+  right: 2px;
+  top: 28px;
+  font-family: Arial, sans-serif;
+  font-size: 31px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #111;
+}
+
+.resources-plant {
+  position: absolute;
+  z-index: 0;
+  left: 37%;
+  top: 8px;
+  width: 125px;
+  height: 155px;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.resources-flowers {
+  position: absolute;
+  z-index: 0;
+  right: 8%;
+  bottom: 0;
+  width: 125px;
+  height: 155px;
+  object-fit: contain;
+}
+
+.resources-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 20px;
+  min-height: 500px;
+  z-index: 1;
+}
+
+@media (max-width: 760px) {.resources-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+.resources-grid > .resource-card {
+    min-height: 145px;
+    margin-top: 0;
+  }
+.resources-plant {
+    width: 85px;
+    height: 105px;
+    left: 36%;
+    top: -18px;
+  }
+.resources-flowers {
+    width: 85px;
+    height: 110px;
+    right: 0;
+    bottom: -20px;
+  }}

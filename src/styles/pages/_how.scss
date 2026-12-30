@@ -1,0 +1,68 @@
+/* Estilos de la página: Cómo funciona. */
+
+.pdf-how {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(260px, 0.75fr) minmax(0, 1.5fr);
+  align-items: center;
+  gap: clamp(35px, 5vw, 75px);
+  max-width: 1120px;
+  min-height: 540px;
+  margin: 30px auto 55px;
+}
+
+.how-illustration {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  max-height: 390px;
+  object-fit: contain;
+}
+
+.pdf-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pdf-steps li {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+}
+
+.pdf-steps .step-number {
+  font-family: var(--pdf-hand);
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.pdf-steps strong {
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: clamp(17px, 1.5vw, 22px);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+@media (max-width: 760px) {.pdf-how {
+    grid-template-columns: minmax(100px, 0.65fr) minmax(0, 1.35fr);
+    gap: 18px;
+    min-height: 0;
+  }
+.how-illustration {
+    max-width: 180px;
+  }
+.pdf-steps {
+    gap: 19px;
+  }
+.pdf-steps .step-number {
+    font-size: 19px;
+  }
+.pdf-steps strong {
+    font-size: 15px;
+  }}

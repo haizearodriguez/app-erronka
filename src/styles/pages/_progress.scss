@@ -1,0 +1,1133 @@
+/* --------------------------------------------------------------------------
+   PROGRESO · estilos base y elementos comunes
+   -------------------------------------------------------------------------- */
+.learning-progress-head h1, .learning-progress-head p {
+display: none;
+}
+
+.learning-progress-head h1, .learning-detail-head h1 {
+font-size: clamp(42px, 5vw, 76px);
+  line-height: 1.05;
+  letter-spacing: -0.055em;
+  margin: 8px 0 14px;
+  font-weight: 900;
+}
+
+.learning-progress-head p {
+font-size: 17px;
+  line-height: 1.5;
+  max-width: 630px;
+  color: #555;
+}
+
+.learning-journey strong {
+font-size: 21px;
+}
+
+.learning-journey span {
+font-size: 13px;
+  color: #555;
+}
+
+.learning-journey b {
+font-size: 17px;
+}
+
+.learning-meter {
+display: block;
+  width: 100%;
+  height: 9px;
+  border-radius: 20px;
+  background: #e4e4e4;
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+.learning-meter > span {
+display: block;
+  height: 100%;
+  border-radius: 20px;
+  background: #111;
+  transition: width 0.2s;
+}
+
+.learning-section {
+margin: 0 0 45px;
+}
+
+.learning-section h2 {
+font-size: clamp(24px, 2.4vw, 34px);
+  margin: 0 0 20px;
+}
+
+.learning-section-heading h2 {
+margin: 0;
+}
+
+.learning-section-heading p {
+margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.learning-adventure-card:hover {
+background: #f8f8f8;
+}
+
+.learning-adventure-copy {
+flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.learning-back {
+border: 0;
+  background: none;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 8px 0;
+  margin-bottom: 24px;
+}
+
+.learning-detail-head {
+display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 35px;
+}
+
+.learning-detail-head h1 {
+font-size: clamp(30px, 3.4vw, 52px);
+  margin: 5px 0;
+}
+
+.learning-detail-head p {
+color: #666;
+  margin: 0;
+}
+
+.learning-continue {
+padding: 14px 22px;
+  background: #111;
+  color: #fff;
+  border: 1px solid #111;
+  border-radius: 9px;
+  font-weight: 700;
+}
+
+.learning-empty {
+font-size: 18px;
+  color: #666;
+}
+
+/* --------------------------------------------------------------------------
+   VISTA GENERAL · cabecera, aventuras y competencias
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 1000px) {
+.global-competence-grid {
+grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.learning-adventures {
+grid-template-columns: 1fr;
+}
+}
+
+.learning-progress .learning-phase-card strong, .learning-progress .learning-phase-card small {
+font-family: "DM Sans", sans-serif;
+}
+
+.learning-progress-head {
+grid-template-columns: minmax(0, 1fr) minmax(260px, 360px);
+  align-items: start;
+  gap: 30px;
+  margin-bottom: 44px;
+  display: block;
+  margin: 0 0 48px;
+}
+
+.learning-progress-head > div:first-child {
+position: relative;
+  min-height: 250px;
+  padding: 20px 0 0 290px;
+}
+
+.learning-progress-head > div:first-child::before {
+content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 245px;
+  height: 255px;
+  background: url("../../assets/images/estudiantes-leyendo.webp") center / contain
+    no-repeat;
+}
+
+.learning-journey {
+flex-direction: column;
+  gap: 6px;
+  background: #f4f4f4;
+  border-radius: 16px;
+  padding: 22px;
+  display: none;
+}
+
+.learning-section-heading {
+align-items: baseline;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  display: none;
+}
+
+.global-percent {
+margin-top: auto;
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #777;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 3px 8px #0002;
+}
+
+.learning-adventures {
+display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.learning-adventure-card {
+display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  background: #fff;
+  text-align: left;
+  color: #111;
+  min-height: 100px;
+  border: 1px solid #222;
+  border-radius: 0;
+  padding: 12px;
+}
+
+.learning-adventure-copy strong {
+font-family: var(--pdf-hand);
+  font-size: 15px;
+}
+
+.learning-adventure-copy small {
+color: #666;
+  font-size: 10px;
+}
+
+.learning-adventure-copy .learning-meter {
+margin: 3px 0 0;
+  height: 4px;
+}
+
+.learning-adventure-arrow {
+font-weight: 700;
+  white-space: nowrap;
+  font-size: 10px;
+}
+
+/* --------------------------------------------------------------------------
+   COMPETENCIAS · estructura de tarjetas y medidores
+   -------------------------------------------------------------------------- */
+
+.global-competence-grid {
+grid-template-columns: 1fr;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+  margin: 25px 0 45px;
+}
+
+.global-competence-card {
+
+  grid-template-rows: auto auto;
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "info percent"
+    "meter meter"
+    "details details";
+  align-items: center;
+  gap: 10px 15px;
+  width: 100%;
+  min-height: auto;
+  padding: 16px 0;
+  border: none;
+  border-bottom: 1px solid #e8e8e8;
+  border-radius: 0;
+}
+
+.global-competence-card .competence-info {
+grid-area: info;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.global-competence-card h3 {
+grid-column: 1;
+  grid-row: 1;
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.global-competence-card p {
+grid-column: 2;
+  grid-row: 1;
+  display: block;
+  margin: 0;
+  color: #777;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.global-competence-card .global-percent {
+grid-column: 3;
+  grid-row: 1;
+  position: static;
+  grid-area: percent;
+  display: block;
+  width: auto;
+  height: auto;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  color: #171717;
+  box-shadow: none;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.global-competence-card .learning-meter {
+
+  z-index: 0;
+  grid-column: 1 / -1;
+  grid-row: 2;
+  position: relative;
+  inset: auto;
+  grid-area: meter;
+  display: block;
+  width: 100%;
+  height: 8px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #e8e8e8;
+}
+
+.global-competence-card .learning-meter > span, .learning-phase-card .learning-meter > span {
+display: block;
+  height: 100%;
+  border-radius: 20px;
+  background: #171717;
+}
+
+.global-competence-card small {
+grid-column: 1 / -1;
+  display: block;
+  grid-area: details;
+  margin: 0;
+  color: #888;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.learning-phase-grid {
+display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.learning-phase-card {
+position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  min-width: 0;
+  height: auto;
+  padding: 18px;
+  border: 1px solid #dedede;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.learning-phase-card h3 {
+margin: 0;
+  font-size: 16px;
+}
+
+.learning-phase-card strong {
+font-size: 13px;
+}
+
+.learning-phase-card .learning-meter {
+position: relative;
+  inset: auto;
+  width: 100%;
+  height: 8px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #e8e8e8;
+}
+
+.learning-phase-card small {
+color: #777;
+  font-size: 11px;
+}
+
+/* --------------------------------------------------------------------------
+   DISTRIBUCIÓN DE ESCRITORIO
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 761px) {
+.learning-progress {
+display: grid;
+    grid-template-columns: minmax(240px, 0.75fr) minmax(0, 2fr);
+    column-gap: 55px;
+    align-items: start;
+}
+
+.learning-progress-head {
+grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+}
+
+.learning-progress-head > div:first-child {
+min-height: 255px;
+    padding: 20px 0 0 0;
+}
+
+.learning-progress-head > div:first-child::before {
+left: 0;
+    top: 0;
+    width: 100%;
+    height: 255px;
+}
+
+.global-competence-grid {
+grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+    gap: 20px;
+}
+
+.global-competence-card {
+width: 100%;
+}
+
+.learning-adventures {
+grid-column: 1 / -1;
+    grid-row: 2;
+    margin-top: 35px;
+}
+
+.learning-progress > .learning-section:nth-of-type(1) {
+grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
+}
+
+.learning-progress > .learning-section:nth-of-type(2) {
+grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    min-width: 0;
+    margin-top: 35px;
+}
+
+.learning-progress .learning-adventures {
+display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: none;
+}
+
+.learning-progress .learning-adventure-card {
+display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-width: 0;
+    min-height: 105px;
+    padding: 18px;
+    gap: 15px;
+    box-sizing: border-box;
+}
+
+.learning-progress .learning-adventure-copy {
+display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    gap: 8px;
+}
+
+.learning-progress .learning-adventure-copy strong {
+display: block;
+    width: 100%;
+    font-size: 16px;
+    line-height: 1.3;
+    overflow-wrap: normal;
+    word-break: normal;
+}
+
+.learning-progress .learning-adventure-copy small {
+display: block;
+    font-size: 11px;
+}
+
+.learning-progress .learning-adventure-copy .learning-meter {
+position: relative;
+    width: 100%;
+    height: 5px;
+    margin: 0;
+}
+
+.learning-progress .learning-adventure-arrow {
+flex-shrink: 0;
+    white-space: nowrap;
+    font-size: 11px;
+}
+}
+
+.learning-progress .learning-adventure-copy strong {
+font-family: "FF Providence Sans", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.learning-progress .global-competence-card p, .learning-progress .global-competence-card small, .learning-progress .learning-adventure-copy small, .learning-progress .global-percent, .learning-progress .learning-adventure-arrow, .learning-progress:has(.learning-detail-head) .global-competence-card p, .learning-progress:has(.learning-detail-head) .global-competence-card small {
+font-family: "DM Sans", sans-serif;
+}
+
+.learning-progress .learning-meter {
+background: #e5f0fe;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 8px;
+}
+
+.learning-progress .learning-meter > span {
+background: #07a054;
+  border-radius: 20px;
+  height: 100%;
+}
+
+/* --------------------------------------------------------------------------
+   DETALLE DE AVENTURA · resultados por fases y competencias
+   -------------------------------------------------------------------------- */
+
+.learning-progress:has(.learning-detail-head) {
+display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  gap: 0;
+}
+
+.learning-progress .learning-back {
+align-self: flex-start;
+  margin-bottom: 35px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #171717;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.learning-progress .learning-detail-head {
+display: block;
+  width: 100%;
+  margin: 0 0 38px;
+}
+
+.learning-progress:has(.learning-detail-head) .learning-section {
+display: block;
+  width: 100%;
+  margin: 0 0 38px;
+  min-width: 0;
+}
+
+.learning-progress:has(.learning-detail-head) .learning-section h2 {
+margin: 0 0 22px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.learning-progress .learning-phase-grid {
+display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.learning-progress .learning-phase-card {
+display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-width: 0;
+  padding: 20px;
+  gap: 12px;
+  border: 1px solid #e5e5e5;
+  border-radius: 14px;
+  background: white;
+}
+
+.learning-progress .learning-phase-card h3 {
+margin: 0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.learning-progress:has(.learning-detail-head) .global-competence-grid {
+display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 12px;
+  margin: 0;
+}
+
+.learning-progress:has(.learning-detail-head) .global-competence-card {
+width: 100%;
+  padding: 16px 0;
+}
+
+.learning-progress .learning-continue:active {
+transform: translateY(0);
+}
+
+.learning-progress .learning-continue {
+width: auto;
+  min-width: 230px;
+  font-size: 13px;
+  font-weight: 600;
+  background: #fd67ac;
+  color: black;
+  border: none;
+  border-radius: 12px;
+  padding: 16px 28px;
+  font-family: "DM Sans", sans-serif;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+  display: flex;
+  margin: 25px auto 40px;
+  justify-content: center;
+  align-self: center;
+}
+
+.learning-progress .learning-detail-head > div {
+display: flex;
+  flex-direction: column;
+}
+
+.learning-progress .learning-detail-head h1 {
+max-width: 100%;
+  margin: 0 0 8px;
+  font-family: "FF Providence Sans", sans-serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 400;
+  line-height: 1.15;
+  overflow-wrap: normal;
+  order: 1;
+}
+
+.learning-progress:has(.learning-detail-head) .global-competence-card h3 {
+font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.learning-progress .learning-empty {
+font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.7;
+  letter-spacing: 0;
+  color: #555555;
+  margin: 35px 0;
+}
+
+.learning-progress .learning-detail-head p {
+margin: 0;
+  color: #777;
+  order: 3;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE · tablet y móvil
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 700px) {
+.learning-progress {
+margin: 25px auto;
+}
+
+.learning-progress-head {
+grid-template-columns: 1fr;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.global-competence-grid, .learning-phase-grid {
+grid-template-columns: 1fr;
+}
+
+.global-competence-card {
+min-height: 200px;
+}
+
+.learning-detail-head {
+gap: 12px;
+}
+
+.learning-adventure-arrow {
+font-size: 0;
+}
+
+.learning-adventure-arrow::after {
+content: "→";
+    font-size: 22px;
+}
+}
+
+@media (max-width: 1100px) {
+.global-competence-grid {
+margin-left: 250px;
+}
+}
+
+.progress-panel {
+width: 100%;
+  padding: clamp(18px, 2.2vw, 30px);
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.045);
+}
+
+.learning-progress {
+color: #111;
+  font-family: Arial, Helvetica, sans-serif;
+  display: grid;
+  grid-template-columns: minmax(250px, 0.75fr) minmax(0, 2fr);
+  column-gap: clamp(28px, 4vw, 55px);
+  row-gap: 28px;
+  align-items: start;
+  width: min(100% - 48px, 1250px);
+  max-width: 1250px;
+  margin: 38px auto 60px;
+  box-sizing: border-box;
+}
+
+.learning-progress > .learning-progress-head {
+grid-column: 1;
+  grid-row: 2;
+  min-width: 0;
+  margin: 0;
+}
+
+.learning-progress > .learning-section[aria-labelledby="global-competences"] {
+grid-column: 2;
+  grid-row: 2;
+  min-width: 0;
+  margin: 0;
+}
+
+.learning-progress > .learning-section[aria-labelledby="my-adventures"] {
+grid-column: 1 / -1;
+  grid-row: 3;
+  min-width: 0;
+  margin: 28px 0 0;
+}
+
+.learning-progress
+  > .learning-section[aria-labelledby="my-adventures"]
+  .learning-section-heading {
+display: flex;
+}
+
+.learning-progress .global-competence-grid {
+display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0;
+  gap: 0;
+}
+
+.learning-progress .global-competence-card {
+display: grid;
+
+  width: 100%;
+  min-height: 78px;
+  padding: 12px 0;
+  border: 0;
+  border-bottom: 1px solid #e5e5e5;
+  border-radius: 0;
+  box-sizing: border-box;
+}
+
+.learning-progress .global-competence-card h3 {
+font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  letter-spacing: normal;
+  font-size: 15px;
+}
+
+.learning-progress .global-competence-card p {
+margin: 0;
+  font-size: 12px;
+}
+
+.learning-progress .global-percent {
+position: static;
+  display: block;
+  width: auto;
+  height: auto;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #111;
+  box-shadow: none;
+  font-size: 13px;
+}
+
+.learning-progress .learning-adventures {
+display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.learning-progress .learning-adventure-card {
+display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-width: 0;
+  min-height: 88px;
+  padding: 14px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 760px) {
+.learning-phase-grid, .learning-adventures {
+grid-template-columns: 1fr;
+}
+
+.learning-progress .learning-adventures {
+display: grid;
+    gap: 15px;
+}
+
+.learning-progress .learning-adventure-card {
+width: 100%;
+    min-width: 0;
+}
+
+.learning-progress .learning-phase-grid, .learning-progress .learning-adventures {
+grid-template-columns: 1fr;
+}
+
+.learning-progress .learning-detail-head h1 {
+font-size: 32px;
+}
+
+.learning-progress .learning-section h2 {
+font-size: 22px;
+}
+
+.learning-progress .learning-continue {
+width: 100%;
+}
+
+.learning-progress-head > div:first-child {
+min-height: 170px;
+    padding: 0 0 0 145px;
+}
+
+.learning-progress-head > div:first-child::before {
+width: 130px;
+    height: 165px;
+}
+
+.global-competence-grid {
+margin: 20px 0 45px;
+    gap: 22px;
+}
+
+.global-competence-card {
+grid-template-columns: 90px minmax(0, 1fr) 45px;
+    gap: 7px;
+    min-height: 65px;
+}
+
+.global-competence-card p {
+display: none;
+}
+
+.global-competence-card .learning-meter {
+
+    height: 42px;
+}
+
+.global-percent {
+width: 44px;
+    height: 44px;
+    font-size: 11px;
+}
+
+.learning-progress {
+display: block;
+    width: min(100% - 32px, 600px);
+    margin: 24px auto 40px;
+}
+
+.learning-progress > .learning-progress-head {
+margin-bottom: 24px;
+}
+
+.learning-progress > .learning-section[aria-labelledby="global-competences"] {
+margin-bottom: 36px;
+}
+
+.learning-progress .global-competence-grid {
+margin: 0;
+}
+
+}
+
+/* --------------------------------------------------------------------------
+   COMPETENCIAS · distribución con acción de IA
+   -------------------------------------------------------------------------- */
+
+.learning-progress .global-competence-card {
+grid-template-columns: minmax(0, 1fr) auto auto;
+  grid-template-areas:
+    "info percent action"
+    "meter meter meter";
+  align-items: center;
+  column-gap: 22px;
+  row-gap: 12px;
+  min-width: 0;
+}
+
+.learning-progress .global-competence-card .competence-info {
+grid-area: info;
+  min-width: 0;
+}
+
+.learning-progress .global-competence-card .global-percent {
+grid-area: percent;
+  grid-column: auto;
+  white-space: nowrap;
+}
+
+.learning-progress .global-competence-card .learning-meter {
+grid-area: meter;
+  grid-column: 1 / -1;
+  display: block;
+  position: static;
+  width: 100%;
+  height: 6px;
+  margin: 0;
+}
+
+.learning-progress .global-competence-card .ai-area-button {
+grid-area: action;
+  justify-self: end;
+  align-self: center;
+  width: auto;
+  min-width: 150px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.learning-progress-head, .learning-progress-head > div:first-child {
+min-width: 0;
+}
+
+.learning-progress-head > div:first-child {
+overflow: hidden;
+}
+
+@media (max-width: 760px) {
+.learning-progress .global-competence-card {
+grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "info percent"
+      "action action"
+      "meter meter";
+    row-gap: 10px;
+}
+
+.learning-progress .global-competence-card .ai-area-button {
+justify-self: stretch;
+    width: 100%;
+}
+}
+
+/* --------------------------------------------------------------------------
+   RETO PERSONALIZADO CON IA · modal, estados y respuestas
+   -------------------------------------------------------------------------- */
+
+    .ai-area-button { margin-top: 12px; justify-self: start; }
+    .ai-modal-backdrop {
+      position: fixed; inset: 0; z-index: 3000;
+      display: grid; place-items: center;
+      padding: 24px; background: rgba(15, 20, 17, .58);
+      backdrop-filter: blur(3px);
+    }
+    .ai-modal {
+      font-family: "DM Sans";
+      display: flex; flex-direction: column; gap: 0;
+      width: min(100%, 720px); max-height: min(88vh, 820px);
+      overflow: hidden; background: #fff; color: #171717;
+      border: 1px solid #e8e8e8; border-radius: 20px;
+      box-shadow: 0 24px 80px rgba(0,0,0,.24);
+    }
+    .ai-modal-header {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      padding: 24px 28px 18px;
+      border-bottom: 1px solid #eee;
+      direction: ltr;
+    }
+    .ai-modal-header .eyebrow { margin: 0 0 8px; color: #777; font-size: 10px; }
+    .ai-modal-header h2 { margin: 0 0 7px; font-size: clamp(22px, 3vw, 29px); line-height: 1.15; }
+    .ai-modal-area { display: inline-block; color: #666; font-size: 13px; }
+    .ai-modal-header > div {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .ai-modal-close {
+      order: 2;
+      flex: 0 0 38px;
+      width: 38px;
+      height: 38px;
+      margin-left: auto;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: 0;
+      border-radius: 50%;
+      background: #f2f2f2;
+      color: #222;
+      font-family: "DM Sans", Arial, sans-serif;
+      font-size: 25px;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .ai-modal-body { padding: 24px 28px; overflow-y: auto; min-height: 120px; }
+    .ai-loading {
+      min-height: 230px; display: flex; flex-direction: column;
+      justify-content: center; align-items: center; gap: 12px; text-align: center;
+    }
+    .ai-loading p { max-width: 430px; margin: 0; color: #666; line-height: 1.5; }
+    .ai-loading-spinner {
+      width: 38px; height: 38px; border: 4px solid #f1dce7;
+      border-top-color: #f45ca7; border-radius: 50%;
+      animation: ai-spin .8s linear infinite;
+    }
+    @keyframes ai-spin { to { transform: rotate(360deg); } }
+    .ai-error-state { display: grid; justify-items: start; gap: 14px; }
+    .ai-error-state p { margin: 0; color: #a32626; }
+    .ai-challenge { display: grid; gap: 14px; }
+    .ai-challenge h3, .ai-challenge h4, .ai-challenge p { margin: 0; }
+    .ai-challenge h3 { font-size: 21px; }
+    .ai-challenge h4 { font-size: 17px; line-height: 1.45; }
+    .ai-context { display: grid; gap: 10px; color: #555; line-height: 1.6; min-width: 0; }
+    .ai-context p { margin: 0; }
+    .ai-context-table-wrap { width: 100%; overflow-x: auto; border: 1px solid #e5e5e5; border-radius: 10px; }
+    .ai-context-table { width: 100%; border-collapse: collapse; min-width: 360px; font: inherit; font-size: 13px; }
+    .ai-context-table th { background: #f3f4f3; color: #252525; font-weight: 700; text-align: left; }
+    .ai-context-table th, .ai-context-table td { padding: 10px 12px; border-bottom: 1px solid #e8e8e8; }
+    .ai-context-table tbody tr:last-child td { border-bottom: 0; }
+    .ai-options { display: grid; gap: 9px; }
+    .ai-options button {
+      display: flex; gap: 12px; align-items: flex-start; text-align: left;
+      width: 100%; padding: 13px 15px; border: 1px solid #ddd;
+      border-radius: 11px; background: #fff; color: #17251b;
+      font: inherit; line-height: 1.45; cursor: pointer;
+    }
+    .ai-options button span {
+      display: grid; place-items: center; flex: 0 0 25px; height: 25px;
+      border-radius: 7px; background: #f1f1f1; font-weight: 800;
+    }
+    .ai-options button.selected { border-color: #d84c91; background: #fff3f8; }
+    .ai-options button.correct { border-color: #27834d; background: #e8f7ed; }
+    .ai-options button.incorrect { border-color: #c45a5a; background: #fff0f0; }
+    .ai-options button:disabled { cursor: default; opacity: 1; }
+    .ai-check { justify-self: start; margin-top: 3px; }
+    .ai-feedback { display: grid; gap: 8px; padding: 15px; border-radius: 11px; background: #eef7ef; line-height: 1.5; }
+    .ai-feedback p { margin: 0; }
+    .ai-modal-footer {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 18px; padding: 16px 28px 22px; border-top: 1px solid #eee;
+    }
+    .ai-modal-footer p { max-width: 340px; margin: 0; color: #777; font-size: 11px; line-height: 1.45; }
+    .ai-modal-done {
+      flex: 0 0 auto; padding: 11px 16px; border: 0; border-radius: 9px;
+      background: #f45ca7; color: #171717; font-size: 12px; font-weight: 700;
+    }
+    @media (max-width: 560px) {
+      .ai-modal-backdrop { padding: 10px; align-items: end; }
+      .ai-modal { width: 100%; max-height: 94dvh; border-radius: 18px 18px 12px 12px; }
+      .ai-modal-header { padding: 20px 18px 15px; }
+      .ai-modal-body { padding: 20px 18px; }
+      .ai-modal-footer { align-items: stretch; flex-direction: column; padding: 14px 18px 18px; }
+      .ai-modal-footer p { max-width: none; }
+      .ai-modal-done, .ai-check { width: 100%; }
+      .ai-area-button { width: 100%; }
+    }

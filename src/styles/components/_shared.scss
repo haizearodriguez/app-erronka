@@ -1,0 +1,28 @@
+/* Estilos compartidos de interfaz que no pertenecen a una página concreta. */
+
+.primary {
+  padding: 18px;
+  border: 1.5px solid #111;
+  border-radius: 12px;
+  background: var(--erronka-lime);
+  color: #111;
+  text-align: left;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+footer {
+  margin-top: 52px;
+  padding: 23px 0 25px;
+  border-top: 1px solid var(--pdf-line);
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  color: #333;
+}
+
+@media (max-width: 760px) {
+  .site {
+    padding-inline: 18px;
+  }
+}

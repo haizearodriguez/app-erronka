@@ -1,0 +1,599 @@
+/* Estilos de la página: Inicio. */
+
+.home-layout {
+  display: grid;
+  grid-template-columns: minmax(300px, 0.7fr) minmax(0, 2.3fr);
+  align-items: start;
+  gap: clamp(26px, 3vw, 60px);
+  width: 100%;
+  max-width: 1650px;
+  margin: 55px auto 70px;
+}
+
+.home-intro {
+  padding-top: 20px;
+  min-width: 0;
+}
+
+.home-intro h1 {
+  margin: 12px 0 20px;
+  font-size: clamp(42px, 3.5vw, 52px);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.home-intro > p:last-child {
+  max-width: 410px;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.home-catalog {
+  min-width: 0;
+}
+
+.home-catalog .course-selector {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  min-height: 0;
+  padding: 0 0 14px;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.home-catalog .course-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.home-catalog .course-options button {
+  min-height: 30px;
+  padding: 5px 10px;
+  border: 1px solid #111;
+  border-radius: 4px;
+  background: #fff;
+  color: #111;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.home-catalog .course-options button.selected, .immersive-card:hover .immersive-action {
+  background: #111;
+  color: #fff;
+}
+
+.home-catalog .cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  padding: 0;
+  background: transparent;
+}
+
+.home-catalog .immersive-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 310px;
+  max-height: 350px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 20px;
+  padding: 0;
+  color: #111;
+  text-align: left;
+  box-shadow: none;
+  transition: transform 0.2s ease;
+}
+
+.home-catalog .immersive-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px #00000020;
+}
+
+.home-catalog .immersive-card:has(.art-plazas), .art-plazas {
+  background: #ffb0a5;
+  color: #167a94;
+}
+
+.home-catalog .immersive-card:has(.art-aire), .art-aire {
+  background: #ffdd77;
+  color: #789c32;
+}
+
+.home-catalog .immersive-card:has(.art-trafico), .art-trafico {
+  background: #aedaf1;
+  color: #2b64a0;
+}
+
+.home-catalog .immersive-card:has(.art-juventud), .art-juventud {
+  background: #bce6aa;
+  color: #08675c;
+}
+
+.immersive-art {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 130px;
+  flex-shrink: 0;
+  background: transparent;
+}
+
+.immersive-art span {
+  font-size: 65px;
+  font-weight: 700;
+}
+
+.immersive-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 15px;
+  background: transparent;
+  color: #111;
+}
+
+.immersive-content small {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.immersive-content h2 {
+  margin: 8px 0;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.immersive-content p {
+  margin: 0 0 14px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+@media (max-width: 1200px) {.home-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin: 40px auto 60px;
+  }
+.home-intro {
+    padding-top: 0;
+  }
+.home-intro > p:last-child {
+    max-width: 650px;
+  }
+.home-catalog .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }}
+
+@media (max-width: 768px) {.home-layout {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    gap: 28px;
+    margin: 30px auto;
+  }
+.home-intro, .home-catalog {
+    width: 100%;
+    min-width: 0;
+  }
+.home-intro {
+    padding: 0;
+  }
+.home-intro h1 {
+    font-size: clamp(38px, 10vw, 52px);
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+.home-intro > p:last-child {
+    max-width: 100%;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+.home-catalog .course-selector {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 12px;
+  }
+.home-catalog .course-options {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: 100%;
+    gap: 6px;
+  }
+.home-catalog .course-options button {
+    width: 100%;
+    min-width: 0;
+    padding: 9px 3px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+.home-catalog .course-selector > span {
+    text-align: left;
+    font-size: 12px;
+  }
+.home-catalog .cards {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    gap: 18px;
+  }
+.home-catalog .immersive-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 320px;
+    max-height: none;
+    border-radius: 18px;
+  }
+.immersive-art {
+    height: 145px;
+  }
+.immersive-content {
+    padding: 18px;
+  }
+.immersive-content h2 {
+    font-size: 21px;
+  }
+.immersive-content p {
+    font-size: 15px;
+  }}
+
+.home-layout.pdf-home {
+  display: grid;
+  grid-template-columns: minmax(155px, 0.75fr) minmax(190px, 1fr) minmax(
+      470px,
+      2.45fr
+    );
+  align-items: center;
+  gap: clamp(18px, 2.3vw, 36px);
+  width: 100%;
+  max-width: 1350px;
+  margin: 38px auto 70px;
+}
+
+.pdf-home .home-intro {
+  display: contents;
+}
+
+.pdf-home .home-illustration {
+  grid-column: 1;
+  grid-row: 1;
+  display: block;
+  width: 100%;
+  max-width: 255px;
+  max-height: 360px;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+.pdf-home .home-intro-copy {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  max-width: 280px;
+  margin: 0;
+  font-family: var(--pdf-hand);
+  font-size: clamp(20px, 1.65vw, 26px);
+  line-height: 1.48;
+  letter-spacing: 0.025em;
+}
+
+.pdf-home .home-catalog {
+  grid-column: 3;
+  grid-row: 1;
+  min-width: 0;
+}
+
+.pdf-home .course-selector {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 0 0 10px;
+  background: transparent;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.pdf-home .course-options {
+  gap: 7px;
+}
+
+.pdf-home .course-options button {
+  min-width: 58px;
+  min-height: 34px;
+  padding: 6px 9px;
+  border: 1px solid #222;
+  border-radius: 0;
+  background: #fff;
+  color: #111;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.pdf-home .course-options button.selected {
+  border-width: 2px;
+  background: #fff;
+  color: #111;
+}
+
+.pdf-home .immersive-card:nth-child(even) {
+  margin-top: 0;
+}
+
+.pdf-home .immersive-card:has(.art-plazas) {
+  background: var(--pdf-coral);
+}
+
+.pdf-home .immersive-card:has(.art-aire) {
+  background: var(--pdf-yellow);
+}
+
+.pdf-home .immersive-card:has(.art-trafico) {
+  background: var(--pdf-blue);
+}
+
+.pdf-home .immersive-card:has(.art-juventud) {
+  background: var(--pdf-green);
+}
+
+.pdf-home .art-aire span {
+  color: #57923e;
+}
+
+.pdf-home .art-trafico span {
+  color: #246a9b;
+}
+
+.pdf-home .art-juventud span {
+  color: #08705d;
+}
+
+.pdf-home .immersive-art {
+  display: grid;
+  place-items: center;
+  height: 48px;
+  flex: 0 0 48px;
+}
+
+.pdf-home .immersive-art span {
+  font-family: Arial, sans-serif;
+  font-weight: 400;
+  color: #126b77;
+  font-size: 27px;
+}
+
+.pdf-home .immersive-action {
+  margin-top: auto;
+  border-radius: 20px;
+  background: #fff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  min-height: 22px;
+  padding: 4px 9px;
+}
+
+.pdf-home .immersive-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  color: #171717;
+  padding: 5px 12px 10px;
+  text-align: center;
+  align-items: center;
+}
+
+.pdf-home .immersive-content h2 {
+  font-family: var(--pdf-hand);
+  font-weight: 700;
+  line-height: 1.08;
+  font-size: 17px;
+  margin: 4px 0;
+  text-align: center;
+  width: 100%;
+}
+
+.pdf-home .immersive-content p {
+  font-family: var(--pdf-hand);
+  line-height: 1.25;
+  font-size: 10px;
+  margin: 3px 0 7px;
+  text-align: center;
+  width: 100%;
+}
+
+.pdf-home .immersive-content small {
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.035em;
+  text-align: center;
+  width: 100%;
+  transform: translateY(-30px);
+}
+
+.pdf-home .course-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 8px;
+  gap: 4px;
+  background: #f5f5f5;
+  border: 1px solid #eeeeee;
+  border-radius: 17px;
+}
+
+.pdf-home .course-tabs button {
+  position: relative;
+  height: 39px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #777;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.pdf-home .course-tabs button.selected {
+  background: #ffffff;
+  color: #171717;
+  font-weight: 700;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+}
+
+.pdf-home .course-tabs button.selected::after {
+  content: "";
+  position: absolute;
+  bottom: 3px;
+  left: 25%;
+  width: 50%;
+  height: 2px;
+  background: #171717;
+  border-radius: 3px;
+  display: none;
+}
+
+.pdf-home .course-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 17px 19px;
+  text-align: left;
+}
+
+.pdf-home .course-label {
+  font-size: 9px;
+  color: #888;
+  letter-spacing: 0.07em;
+}
+
+.pdf-home .course-card-content strong {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.pdf-home .course-card-content .adventure-count {
+  font-size: 11px;
+  color: #777;
+}
+
+.pdf-home .adventure-panel {
+  width: 100%;
+  max-width: 650px;
+  margin-left: auto;
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 22px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+
+.pdf-home .cards {
+  align-items: stretch;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, 190px);
+  gap: 12px;
+  justify-content: stretch;
+}
+
+.pdf-home .cards .immersive-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  color: #171717;
+  text-align: left;
+  box-shadow: none;
+  width: 100%;
+  height: 190px;
+  min-height: 190px;
+  max-height: 190px;
+  margin: 0;
+  border-radius: 16px;
+}
+
+.pdf-home .course-selector-card {
+  margin-left: auto;
+  margin-bottom: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  max-width: none;
+  width: 100%;
+  margin: 0 0 18px;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+@media (max-width: 1100px) {.home-layout.pdf-home {
+    grid-template-columns: minmax(130px, 0.7fr) minmax(180px, 1fr);
+  }
+.pdf-home .home-catalog {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+.pdf-home .home-intro-copy {
+    max-width: 420px;
+  }
+.pdf-home .cards {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }}
+
+@media (max-width: 760px) {.home-layout.pdf-home {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    margin: 25px auto 40px;
+  }
+.pdf-home .home-intro {
+    display: grid;
+    grid-template-columns: minmax(100px, 0.7fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 15px;
+  }
+.pdf-home .home-illustration {
+    grid-column: auto;
+    grid-row: auto;
+    max-height: 190px;
+  }
+.pdf-home .home-intro-copy {
+    grid-column: auto;
+    grid-row: auto;
+    font-size: 19px;
+  }
+.pdf-home .home-catalog {
+    width: 100%;
+  }
+.pdf-home .course-selector {
+    align-items: stretch;
+  }
+.pdf-home .course-options {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+.pdf-home .course-options button {
+    min-width: 0;
+  }
+.pdf-home .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+.pdf-home .immersive-card {
+    min-height: 245px;
+  }}
