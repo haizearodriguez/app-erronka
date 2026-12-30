@@ -1,3 +1,5 @@
+@use "../base/variables" as *;
+
 /* Estilos de la página: Inicio. */
 
 .home-layout {
@@ -17,7 +19,7 @@
 
 .home-intro h1 {
   margin: 12px 0 20px;
-  font-size: clamp(42px, 3.5vw, 52px);
+  font-size: clamp(2.25rem, 3.5vw, 3.25rem);
   font-weight: 800;
   letter-spacing: -0.05em;
   line-height: 1;
@@ -26,7 +28,7 @@
 
 .home-intro > p:last-child {
   max-width: 410px;
-  font-size: 17px;
+  font-size: $font-md;
   line-height: 1.5;
 }
 
@@ -43,7 +45,7 @@
   min-height: 0;
   padding: 0 0 14px;
   background: transparent;
-  font-size: 13px;
+  font-size: $font-sm;
   font-weight: 700;
 }
 
@@ -56,17 +58,17 @@
 .home-catalog .course-options button {
   min-height: 30px;
   padding: 5px 10px;
-  border: 1px solid #111;
+  border: 1px solid $color-text;
   border-radius: 4px;
-  background: #fff;
-  color: #111;
-  font-size: 12px;
+  background: $color-white;
+  color: $color-text;
+  font-size: $font-sm;
   font-weight: 600;
 }
 
 .home-catalog .course-options button.selected, .immersive-card:hover .immersive-action {
-  background: #111;
-  color: #fff;
+  background: $color-text;
+  color: $color-white;
 }
 
 .home-catalog .cards {
@@ -88,7 +90,7 @@
   border: 0;
   border-radius: 20px;
   padding: 0;
-  color: #111;
+  color: $color-text;
   text-align: left;
   box-shadow: none;
   transition: transform 0.2s ease;
@@ -96,27 +98,27 @@
 
 .home-catalog .immersive-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 10px 22px #00000020;
+  box-shadow: 0 10px 22px $color-overlay;
 }
 
 .home-catalog .immersive-card:has(.art-plazas), .art-plazas {
-  background: #ffb0a5;
-  color: #167a94;
+  background: $color-coral;
+  color: $color-blue;
 }
 
 .home-catalog .immersive-card:has(.art-aire), .art-aire {
-  background: #ffdd77;
-  color: #789c32;
+  background: $color-yellow;
+  color: $color-green;
 }
 
 .home-catalog .immersive-card:has(.art-trafico), .art-trafico {
-  background: #aedaf1;
-  color: #2b64a0;
+  background: $color-blue-soft;
+  color: $color-blue;
 }
 
 .home-catalog .immersive-card:has(.art-juventud), .art-juventud {
-  background: #bce6aa;
-  color: #08675c;
+  background: $color-green-soft;
+  color: $color-green;
 }
 
 .immersive-art {
@@ -129,7 +131,7 @@
 }
 
 .immersive-art span {
-  font-size: 65px;
+  font-size: $font-display;
   font-weight: 700;
 }
 
@@ -139,25 +141,25 @@
   flex-direction: column;
   padding: 15px;
   background: transparent;
-  color: #111;
+  color: $color-text;
 }
 
 .immersive-content small {
-  font-size: 11px;
+  font-size: $font-xs;
   font-weight: 700;
   letter-spacing: 0.04em;
 }
 
 .immersive-content h2 {
   margin: 8px 0;
-  font-size: 19px;
+  font-size: $font-lg;
   font-weight: 700;
   line-height: 1.2;
 }
 
 .immersive-content p {
   margin: 0 0 14px;
-  font-size: 14px;
+  font-size: $font-base;
   line-height: 1.4;
 }
 
@@ -192,13 +194,13 @@
     padding: 0;
   }
 .home-intro h1 {
-    font-size: clamp(38px, 10vw, 52px);
+    font-size: clamp(2.25rem, 8vw, 3.25rem);
     white-space: normal;
     overflow-wrap: break-word;
   }
 .home-intro > p:last-child {
     max-width: 100%;
-    font-size: 16px;
+    font-size: $font-base;
     line-height: 1.5;
   }
 .home-catalog .course-selector {
@@ -217,12 +219,12 @@
     width: 100%;
     min-width: 0;
     padding: 9px 3px;
-    font-size: 11px;
+    font-size: $font-xs;
     white-space: nowrap;
   }
 .home-catalog .course-selector > span {
     text-align: left;
-    font-size: 12px;
+    font-size: $font-sm;
   }
 .home-catalog .cards {
     grid-template-columns: minmax(0, 1fr);
@@ -243,10 +245,10 @@
     padding: 18px;
   }
 .immersive-content h2 {
-    font-size: 21px;
+    font-size: $font-xl;
   }
 .immersive-content p {
-    font-size: 15px;
+    font-size: $font-base;
   }}
 
 .home-layout.pdf-home {
@@ -284,7 +286,7 @@
   max-width: 280px;
   margin: 0;
   font-family: var(--pdf-hand);
-  font-size: clamp(20px, 1.65vw, 26px);
+  font-size: clamp(1.25rem, 1.65vw, 1.625rem);
   line-height: 1.48;
   letter-spacing: 0.025em;
 }
@@ -302,7 +304,7 @@
   gap: 10px;
   padding: 0 0 10px;
   background: transparent;
-  font-size: 11px;
+  font-size: $font-xs;
   font-weight: 400;
 }
 
@@ -314,18 +316,18 @@
   min-width: 58px;
   min-height: 34px;
   padding: 6px 9px;
-  border: 1px solid #222;
+  border: 1px solid $color-text;
   border-radius: 0;
-  background: #fff;
-  color: #111;
-  font-size: 10px;
+  background: $color-white;
+  color: $color-text;
+  font-size: $font-xs;
   font-weight: 500;
 }
 
 .pdf-home .course-options button.selected {
   border-width: 2px;
-  background: #fff;
-  color: #111;
+  background: $color-white;
+  color: $color-text;
 }
 
 .pdf-home .immersive-card:nth-child(even) {
@@ -349,15 +351,15 @@
 }
 
 .pdf-home .art-aire span {
-  color: #57923e;
+  color: $color-green;
 }
 
 .pdf-home .art-trafico span {
-  color: #246a9b;
+  color: $color-blue;
 }
 
 .pdf-home .art-juventud span {
-  color: #08705d;
+  color: $color-green;
 }
 
 .pdf-home .immersive-art {
@@ -368,18 +370,16 @@
 }
 
 .pdf-home .immersive-art span {
-  font-family: Arial, sans-serif;
   font-weight: 400;
-  color: #126b77;
-  font-size: 27px;
+  color: $color-blue;
+  font-size: $font-3xl;
 }
 
 .pdf-home .immersive-action {
   margin-top: auto;
   border-radius: 20px;
-  background: #fff;
-  font-family: "DM Sans", sans-serif;
-  font-size: 10px;
+  background: $color-white;
+  font-size: $font-xs;
   font-weight: 500;
   min-height: 22px;
   padding: 4px 9px;
@@ -389,7 +389,7 @@
   display: flex;
   flex: 1;
   flex-direction: column;
-  color: #171717;
+  color: $color-text;
   padding: 5px 12px 10px;
   text-align: center;
   align-items: center;
@@ -399,7 +399,7 @@
   font-family: var(--pdf-hand);
   font-weight: 700;
   line-height: 1.08;
-  font-size: 17px;
+  font-size: $font-md;
   margin: 4px 0;
   text-align: center;
   width: 100%;
@@ -408,14 +408,14 @@
 .pdf-home .immersive-content p {
   font-family: var(--pdf-hand);
   line-height: 1.25;
-  font-size: 10px;
+  font-size: $font-xs;
   margin: 3px 0 7px;
   text-align: center;
   width: 100%;
 }
 
 .pdf-home .immersive-content small {
-  font-size: 8px;
+  font-size: $font-xs;
   font-weight: 600;
   letter-spacing: 0.035em;
   text-align: center;
@@ -428,8 +428,8 @@
   grid-template-columns: repeat(4, 1fr);
   padding: 8px;
   gap: 4px;
-  background: #f5f5f5;
-  border: 1px solid #eeeeee;
+  background: $color-surface;
+  border: 1px solid $color-border;
   border-radius: 17px;
 }
 
@@ -439,18 +439,17 @@
   border: none;
   border-radius: 9px;
   background: transparent;
-  color: #777;
-  font-family: "DM Sans", sans-serif;
-  font-size: 11px;
+  color: $color-muted;
+  font-size: $font-xs;
   font-weight: 500;
   cursor: pointer;
 }
 
 .pdf-home .course-tabs button.selected {
-  background: #ffffff;
-  color: #171717;
+  background: $color-white;
+  color: $color-text;
   font-weight: 700;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 2px 5px $color-overlay;
 }
 
 .pdf-home .course-tabs button.selected::after {
@@ -460,7 +459,7 @@
   left: 25%;
   width: 50%;
   height: 2px;
-  background: #171717;
+  background: $color-text;
   border-radius: 3px;
   display: none;
 }
@@ -475,19 +474,19 @@
 }
 
 .pdf-home .course-label {
-  font-size: 9px;
-  color: #888;
+  font-size: $font-xs;
+  color: $color-muted;
   letter-spacing: 0.07em;
 }
 
 .pdf-home .course-card-content strong {
-  font-size: 16px;
+  font-size: $font-base;
   font-weight: 600;
 }
 
 .pdf-home .course-card-content .adventure-count {
-  font-size: 11px;
-  color: #777;
+  font-size: $font-xs;
+  color: $color-muted;
 }
 
 .pdf-home .adventure-panel {
@@ -495,10 +494,10 @@
   max-width: 650px;
   margin-left: auto;
   padding: 18px;
-  background: #ffffff;
-  border: 1px solid #eeeeee;
+  background: $color-white;
+  border: 1px solid $color-border;
   border-radius: 22px;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+  box-shadow: 0 8px 30px $color-overlay;
 }
 
 .pdf-home .cards {
@@ -517,7 +516,7 @@
   padding: 0;
   overflow: hidden;
   border: 0;
-  color: #171717;
+  color: $color-text;
   text-align: left;
   box-shadow: none;
   width: 100%;
@@ -532,7 +531,7 @@
   margin-left: auto;
   margin-bottom: 16px;
   overflow: hidden;
-  background: #ffffff;
+  background: $color-white;
   max-width: none;
   width: 100%;
   margin: 0 0 18px;
@@ -576,7 +575,7 @@
 .pdf-home .home-intro-copy {
     grid-column: auto;
     grid-row: auto;
-    font-size: 19px;
+    font-size: $font-lg;
   }
 .pdf-home .home-catalog {
     width: 100%;

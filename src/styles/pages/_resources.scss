@@ -1,3 +1,5 @@
+@use "../base/variables" as *;
+
 /* Estilos de la página: Recursos. */
 
 .resource-plazas, .resource-aire, .resource-trafico, .resource-juventud {
@@ -18,7 +20,7 @@
   justify-content: center;
   min-height: 150px;
   padding: 0;
-  color: #171717;
+  color: $color-text;
   background: transparent;
 }
 
@@ -41,14 +43,14 @@
 .resource-card h1, .resource-card h2 {
   margin: 0;
   font-family: var(--pdf-hand);
-  font-size: clamp(22px, 2.2vw, 31px);
+  font-size: clamp(1.375rem, 2.2vw, 1.9375rem);
   font-weight: 700;
   line-height: 1.05;
 }
 
 .resource-card p {
   margin-top: 12px;
-  font-size: 11px;
+  font-size: $font-base;
   line-height: 1.4;
 }
 
@@ -56,11 +58,10 @@
   position: absolute;
   right: 2px;
   top: 28px;
-  font-family: Arial, sans-serif;
-  font-size: 31px;
+  font-size: $font-3xl;
   font-weight: 700;
   text-decoration: none;
-  color: #111;
+  color: $color-text;
 }
 
 .resources-plant {
@@ -105,12 +106,12 @@
 .resources-plant {
     width: 85px;
     height: 105px;
-    left: 36%;
-    top: -18px;
+    left: 42%;
+    top: 80px;
   }
 .resources-flowers {
     width: 85px;
     height: 110px;
     right: 0;
-    bottom: -20px;
+    bottom: 80px;
   }}

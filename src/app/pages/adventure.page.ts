@@ -1,4 +1,3 @@
-
 import {
   Component,
   Input,
@@ -26,6 +25,7 @@ import { Question, Save } from "../models/adventure.model";
   selector: "app-adventure",
   standalone: true,
   imports: [NgFor, NgIf, ChatMessageComponent],
+
   template: `
     <section class="investigation-screen">
 
@@ -62,7 +62,7 @@ import { Question, Save } from "../models/adventure.model";
         </div>
 
         <button
-          class="finish-link"
+          class="finish-link lesson-btn"
           type="button"
           (click)="exit.emit()"
          >

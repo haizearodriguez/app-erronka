@@ -1,8 +1,10 @@
+@use "../base/variables" as *;
+
 /* Estilos compartidos del componente: selector de curso. */
 
 .learning-progress > .progress-course-selector .course-tabs button{
   height: 44px;
-  font-size: 12px;
+  font-size: $font-sm;
 }.learning-progress > .progress-course-selector app-course-selector{
   display: block;
   flex: 0 1 650px;
@@ -26,17 +28,17 @@
   width: 100%;
   max-width: none;
   overflow: hidden;
-  background: #fff;
-  border: 1px solid #eee;
+  background: $color-white;
+  border: 1px solid $color-border;
   border-radius: 17px;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+  box-shadow: 0 5px 20px $color-overlay;
 }.progress-course-selector .course-tabs{
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 4px;
   padding: 8px;
-  background: #f5f5f5;
-  border: 1px solid #eee;
+  background: $color-surface;
+  border: 1px solid $color-border;
   border-radius: 17px;
 }.progress-course-selector .course-tabs button{
   position: relative;
@@ -44,18 +46,17 @@
   border: 0;
   border-radius: 9px;
   background: transparent;
-  color: #777;
-  font-family: "DM Sans", sans-serif;
-  font-size: 11px;
+  color: $color-muted;
+  font-size: $font-xs;
   font-weight: 500;
   cursor: pointer;
 }.progress-course-selector .course-tabs button.selected{
-  background: #fff;
-  color: #171717;
+  background: $color-white;
+  color: $color-text;
   font-weight: 700;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 2px 5px $color-overlay;
 }.progress-course-selector .course-tabs button:focus-visible{
-  outline: 2px solid #079f5a;
+  outline: 2px solid $color-green;
   outline-offset: 2px;
 }@media (max-width: 620px) {.progress-course-selector{
     margin-bottom: 26px;

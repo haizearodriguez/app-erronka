@@ -33,13 +33,13 @@ interface AreaMetric {
   template: `
     <section class="learning-progress">
 
-      <!-- SELECTOR DE CURSO COMPARTIDO CON INICIO -->
-      <div class="progress-course-selector">
-        <app-course-selector></app-course-selector>
-      </div>
-
       <!-- VISTA GENERAL -->
       <ng-container *ngIf="!selected; else adventureDetail">
+
+        <!-- SELECTOR DE CURSO: solo aparece en la vista general -->
+        <div class="progress-course-selector">
+          <app-course-selector></app-course-selector>
+        </div>
 
         <header class="learning-progress-head">
           <div>

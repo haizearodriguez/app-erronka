@@ -1,3 +1,5 @@
+@use "../base/variables" as *;
+
 /* Contenedor y tipografía base compartidos por las páginas. */
 
 .page {
@@ -8,14 +10,14 @@
 
 .page h1 {
   margin: 15px 0 30px;
-  font-size: clamp(48px, 7vw, 90px);
+  font-size: clamp(2.5rem, 6vw, 5rem);
   font-weight: 900;
   letter-spacing: -0.05em;
   line-height: 1.05;
 }
 
 .page > p {
-  font-size: 19px;
+  font-size: $font-lg;
   line-height: 1.6;
 }
 
@@ -25,6 +27,6 @@
   }
 
   .page h1 {
-    font-size: 48px;
+    font-size: $font-mobile-display;
   }
 }

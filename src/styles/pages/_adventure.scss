@@ -1,123 +1,132 @@
+@use "../base/variables" as *;
+
 /* Extraído de styles.scss · fase 5 */
-.investigation-actions .show-evidence, .lesson-feedback:empty {
-display: none;
+.investigation-actions .show-evidence,
+.lesson-feedback:empty {
+  display: none;
 }
 
 .eyebrow {
-font-size: 12px;
+  font-size: $font-sm;
   font-weight: 800;
   letter-spacing: 0.13em;
   text-transform: uppercase;
 }
 
 .investigation-choices .chosen .choice-letter {
-background: #111;
-  color: #fff;
+  background: $color-text;
+  color: $color-white;
 }
 
 .choices button {
-padding: 18px;
-  border: 1.5px solid #111;
+  padding: 18px;
+  border: 1.5px solid $color-text;
   border-radius: 12px;
-  background: #fff;
-  color: #111;
+  background: $color-white;
+  color: $color-text;
   text-align: left;
-  font-size: 17px;
+  font-size: $font-md;
   line-height: 1.4;
 }
 
 .choices button:hover {
-background: var(--erronka-lime);
+  background: var(--erronka-lime);
 }
 
 .chat-line {
-display: flex;
+  display: flex;
   align-items: flex-start;
   gap: 12px;
   margin: 0 0 18px;
 }
 
 .chat-avatar {
-width: 42px;
+  width: 42px;
   height: 42px;
   border-radius: 50%;
   flex: 0 0 42px;
   display: grid;
   place-items: center;
-  font-size: 17px;
+  font-size: $font-md;
   font-weight: 800;
-  border: 1px solid #111;
+  border: 1px solid $color-text;
 }
 
 .avatar-ane {
-background: #ffb0a5;
+  background: $color-coral;
 }
 
 .avatar-mikel {
-background: #aedaf1;
+  background: $color-blue-soft;
 }
 
-.avatar-student, .resume-main {
-background: #d9f45f;
+.avatar-student,
+.resume-main {
+  background: $color-lime;
 }
 
 .chat-message-body {
-max-width: min(85%, 620px);
+  max-width: min(85%, 620px);
   border-radius: 14px;
   padding: 13px 17px;
-  background: #f3f3ef;
+  background: $color-surface;
 }
 
 .chat-message-body strong {
-display: block;
+  display: block;
   margin-bottom: 5px;
-  font-size: 13px;
+  font-size: $font-sm;
 }
 
 .chat-message-body p {
-margin: 0;
-  font-size: 16px;
+  margin: 0;
+  font-size: $font-base;
   line-height: 1.5;
 }
 
 .chat-line-student .chat-message-body {
-background: #e8f4c9;
+  background: $color-green-soft;
 }
 
 .resume-card {
-padding: 24px;
+  padding: 24px;
   border-radius: 16px;
-  background: #f6f5e8;
+  background: $color-cream;
 }
 
-.resume-card h2, .result-card h2 {
-font-size: 25px;
+.resume-card h2,
+.result-card h2 {
+  font-size: $font-2xl;
 }
 
-.resume-card button, .result-card button, .conversation > .primary {
-display: inline-block;
+.resume-card button,
+.result-card button,
+.conversation > .primary {
+  display: inline-block;
   margin: 12px 10px 0 0;
-  border: 1px solid #111;
+  border: 1px solid $color-text;
   border-radius: 9px;
   padding: 12px 18px;
-  font-size: 16px;
+  font-size: $font-base;
   font-weight: 700;
 }
 
 .phase-node.active .phase-dot {
-background: #111;
+  background: $color-text;
 }
 
-.phase-node.completed small, .lesson-feedback strong {
-font-weight: 700;
+.phase-node.completed small,
+.lesson-feedback strong {
+  font-weight: 700;
 }
 
-.investigation-choices button:hover:not(:disabled), .investigation-choices button.chosen {
-background: #dff2d9;
+.investigation-choices button:hover:not(:disabled),
+.investigation-choices button.chosen {
+  background: $color-green-soft;
 }
 
 .investigation-actions {
-display: flex;
+  display: flex;
   justify-content: flex-end;
   align-items: center;
   gap: 12px;
@@ -127,148 +136,157 @@ display: flex;
   min-height: 65px;
   margin: 0;
   padding: 10px 0;
-  background: #fff;
-  border-top: 1px solid #eee;
+  background: $color-white;
+  border-top: 1px solid $color-border;
 }
 
 .investigation-actions button {
-border: 0;
+  border: 0;
   background: none;
   font-weight: 700;
-  font-size: 14px;
+  font-size: $font-base;
   padding: 10px 12px;
 }
 
 .investigation-actions .next-challenge {
-min-height: 44px;
+  min-height: 44px;
   padding: 12px 20px;
-  background: #111;
-  color: #fff;
+  background: $color-text;
+  color: $color-white;
   border-radius: 8px;
 }
 
 .investigation-actions .next-challenge:disabled {
-background: #eee;
-  color: #888;
+  background: $color-border;
+  color: $color-muted;
   cursor: not-allowed;
 }
 
 @media (max-width: 768px) {
-.chat-avatar {
-width: 36px;
+  .chat-avatar {
+    width: 36px;
     height: 36px;
     flex-basis: 36px;
-}
+  }
 
-.chat-message-body {
-max-width: calc(100% - 48px);
-}
+  .chat-message-body {
+    max-width: calc(100% - 48px);
+  }
 }
 
 .lesson-option.selected {
-border: none;
+  border: none;
   background: var(--adventure-green-light);
   box-shadow: none;
 }
 
 .lesson-option:disabled {
-cursor: default;
+  cursor: default;
 }
 
 .investigation-actions.lesson-footer.ok {
-background: #dff2e3;
+  background: $color-green-soft;
 }
 
 .investigation-actions.lesson-footer.ko {
-background: #f9ded9;
+  background: $color-red-soft;
 }
 
-.investigation-chat .lesson-option, .investigation-chat .lesson-option:hover, .investigation-chat .lesson-option:focus, .investigation-chat .lesson-option:focus-visible, .investigation-chat .lesson-option.selected {
-border: none;
+.investigation-chat .lesson-option,
+.investigation-chat .lesson-option:hover,
+.investigation-chat .lesson-option:focus,
+.investigation-chat .lesson-option:focus-visible,
+.investigation-chat .lesson-option.selected {
+  border: none;
   outline: none;
   box-shadow: none;
 }
 
 .investigation-chat .lesson-option.selected {
-background: #f2f8c9;
+  background: $color-green-soft;
 }
 
-.investigation-choices button.chosen, .investigation-choices button:hover:not(:disabled) {
-background: #e2f2df;
+.investigation-choices button.chosen,
+.investigation-choices button:hover:not(:disabled) {
+  background: $color-green-soft;
 }
 
 .investigation-title strong {
-font-family: "FF Providence Sans", cursive;
-  font-size: clamp(25px, 2.4vw, 34px);
+  font-family: var(--pdf-hand);
+  font-size: clamp(1.5rem, 2.2vw, 2.125rem);
   font-weight: 400;
   line-height: 1.2;
 }
 
 .lesson-progress {
-justify-self: center;
+  justify-self: center;
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  gap: 8px 12px;
+  gap: 9px 12px;
   width: 100%;
   max-width: none;
+  min-width: 0;
 }
 
 .lesson-progress small {
-grid-column: 1;
+  grid-column: 1;
   grid-row: 1;
-  font-family: "DM Sans", sans-serif;
-  font-size: 12px;
+
+  font-size: $font-sm;
 }
 
 .lesson-progress strong {
-grid-column: 2;
+  grid-column: 2;
   grid-row: 1;
-  font-family: "DM Sans", sans-serif;
-  font-size: 12px;
+  font-size: $font-sm;
   font-weight: 600;
 }
 
 .lesson-bar {
-grid-column: 1 / -1;
+  grid-column: 1 / -1;
   grid-row: 2;
-  height: 7px;
+  display: block;
+  width: 100%;
+  height: 8px;
+  min-height: 8px;
   overflow: hidden;
   border-radius: 20px;
-  background: var(--adventure-yellow);
+  background: $color-border;
 }
 
 .lesson-bar span {
-transition: width 0.3s;
   display: block;
   height: 100%;
+  min-width: 0;
   border-radius: 20px;
-  background: var(--adventure-green);
+  background: $color-green;
+  transition: width 0.3s ease;
 }
 
 .investigation-question {
-margin: 18px 0 15px 44px;
+  margin: 18px 0 15px 44px;
   padding: 15px;
   border-radius: 12px;
   background: var(--adventure-cream);
 }
 
 .investigation-question h2 {
-margin: 0 0 15px;
-  font-family: "DM Sans", sans-serif;
-  font-size: 17px;
+  margin: 0 0 15px;
+
+  font-size: $font-md;
   font-weight: 700;
 }
 
 .lesson-options {
-margin-top: 28px;
+  margin-top: 28px;
   display: flex;
   flex-direction: column;
   gap: 7px;
 }
 
 .lesson-option {
-border-bottom-width: 4px;
+  border-bottom-width: 4px;
   font-weight: 700;
   display: flex;
   align-items: center;
@@ -281,8 +299,8 @@ border-bottom-width: 4px;
   background: white;
   color: var(--adventure-ink);
   text-align: left;
-  font-family: "DM Sans", sans-serif;
-  font-size: 13px;
+
+  font-size: $font-sm;
   cursor: pointer;
   transition:
     background 0.2s,
@@ -290,45 +308,45 @@ border-bottom-width: 4px;
 }
 
 .lesson-option:hover:not(:disabled) {
-border: none;
+  border: none;
   border-color: var(--adventure-green);
   background: var(--adventure-green-light);
 }
 
 .lesson-letter {
-display: grid;
+  display: grid;
   flex: 0 0 23px;
   width: 23px;
   height: 23px;
   place-items: center;
   border-radius: 5px;
-  background: #171717;
+  background: $color-text;
   color: white;
-  font-size: 11px;
+  font-size: $font-xs;
   font-weight: 700;
 }
 
 .lesson-option.correct {
-border-color: var(--adventure-green);
+  border-color: var(--adventure-green);
   background: var(--adventure-green-light);
 }
 
 .lesson-option.wrong {
-border-color: #e66c6c;
-  background: #fff0f0;
+  border-color: $color-coral;
+  background: $color-red-soft;
 }
 
 .lesson-feedback {
-flex: 1;
+  flex: 1;
   display: flex;
   flex-direction: column;
   gap: 5px;
-  font-family: "DM Sans", sans-serif;
-  font-size: 12px;
+
+  font-size: $font-sm;
 }
 
 .investigation-actions.lesson-footer {
-display: flex;
+  display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 15px;
@@ -340,136 +358,136 @@ display: flex;
 }
 
 .show-evidence {
-border: 0;
+  border: 0;
   background: transparent;
   color: var(--adventure-ink);
-  font-family: "DM Sans", sans-serif;
-  font-size: 12px;
+
+  font-size: $font-sm;
   cursor: pointer;
 }
 
 .investigation-actions .lesson-btn {
-border-bottom: 4px solid #9dba1f;
+  border-bottom: 4px solid $color-lime-dark;
   min-width: 160px;
   min-height: 43px;
   padding: 0 22px;
   border: 0;
   border-radius: 9px;
-  background: #d9f45f;
-  color: #171717;
-  font-family: "DM Sans", sans-serif;
-  font-size: 12px;
+  background: $color-lime;
+  color: $color-text;
+
+  font-size: $font-sm;
   font-weight: 700;
   text-transform: none;
   cursor: pointer;
 }
 
-.investigation-actions .lesson-btn:hover:not(:disabled), .investigation-chat .question-actions .lesson-btn:hover:not(:disabled) {
-background: #c9e64c;
+.investigation-actions .lesson-btn:hover:not(:disabled),
+.investigation-chat .question-actions .lesson-btn:hover:not(:disabled) {
+  background: $color-lime-dark;
 }
 
 .investigation-actions .lesson-btn:disabled {
-border-color: #ddd;
+  border-color: $color-border;
   border: 0;
-  background: #e9e9e9;
-  color: #999;
+  background: $color-border;
+  color: $color-muted;
   cursor: not-allowed;
 }
 
 .resume-dialog p {
-color: #777;
-  font-size: 13px;
+  color: $color-muted;
+  font-size: $font-sm;
 }
 
 .resume-dialog button {
-font-family: "DM Sans", sans-serif;
-  font-size: 13px;
+  font-size: $font-sm;
 }
 
 .investigation-chat::-webkit-scrollbar {
-width: 7px;
+  width: 7px;
 }
 
 .investigation-chat::-webkit-scrollbar-track {
-background: transparent;
+  background: transparent;
 }
 
 .investigation-chat::-webkit-scrollbar-thumb {
-background: #d5d5d5;
+  background: $color-border;
   border-radius: 20px;
 }
 
 .investigation-chat::-webkit-scrollbar-thumb:hover {
-background: #a8a8a8;
+  background: $color-muted;
 }
 
 .investigation-chat .chat-message-body strong {
-font-family: "DM Sans", sans-serif;
   display: block;
   margin-bottom: 4px;
-  font-size: 11px;
+  font-size: $font-xs;
   font-weight: 700;
 }
 
 .investigation-chat .chat-line.speaker-ane .chat-message-body {
-background: var(--chat-ane);
+  background: var(--chat-ane);
 }
 
 .investigation-chat .chat-line.speaker-mikel .chat-message-body {
-background: var(--chat-mikel);
+  background: var(--chat-mikel);
 }
 
 .investigation-chat .chat-line.speaker-student {
-justify-content: flex-end;
+  justify-content: flex-end;
 }
 
 .investigation-chat .chat-line.speaker-student .chat-message-body {
-flex: 0 1 82%;
-  background: #e5f0fe;
+  flex: 0 1 82%;
+  background: $color-blue-soft;
   border: none;
 }
 
 .investigation-chat .investigation-question {
-margin: 18px 0 15px;
+  margin: 18px 0 15px;
   padding: 16px;
   border-radius: 12px;
-  background: #4b75ff;
+  background: $color-blue;
 }
 
 .investigation-chat .lesson-options {
-display: flex;
+  display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
 .investigation-chat .lesson-option {
-min-height: 42px;
-  background: #ffffff;
+  min-height: 42px;
+  background: $color-white;
 }
 
-.investigation-chat .lesson-option:hover:not(:disabled), .investigation-chat .lesson-option.selected {
-background: #f8d2e4;
+.investigation-chat .lesson-option:hover:not(:disabled),
+.investigation-chat .lesson-option.selected {
+  background: $color-pink-soft;
 }
 
 .question-actions {
-display: flex;
+  display: flex;
   justify-content: flex-end;
   align-items: center;
   margin-top: 14px;
   padding-top: 12px;
-  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  border-top: 1px solid $color-overlay-light;
 }
 
 .question-actions .lesson-btn {
-min-width: 135px;
+  min-width: 135px;
   min-height: 42px;
   padding: 10px 22px;
   border: none;
   border-radius: 9px;
-  background: #d9f45f;
-  color: #171717;
-  font-family: "DM Sans", sans-serif;
-  font-size: 12px;
+  background: $color-lime;
+  color: $color-text;
+
+  font-size: $font-sm;
   font-weight: 700;
   cursor: pointer;
   transition:
@@ -478,34 +496,34 @@ min-width: 135px;
 }
 
 .question-actions .lesson-btn:hover {
-background: #c9e64c;
+  background: $color-lime-dark;
   transform: translateY(-1px);
 }
 
 .investigation-chat .question-actions {
-display: flex;
+  display: flex;
   justify-content: flex-end;
   margin-top: 14px;
   padding-top: 12px;
-  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  border-top: 1px solid $color-overlay-light;
 }
 
 .investigation-chat .question-actions .lesson-btn {
-min-width: 135px;
+  min-width: 135px;
   min-height: 42px;
   padding: 10px 22px;
   border: none;
   border-radius: 9px;
-  background: #d9f45f;
-  color: #171717;
-  font-size: 12px;
+  background: $color-lime;
+  color: $color-text;
+  font-size: $font-sm;
   font-weight: 700;
   cursor: pointer;
 }
 
 .investigation-chat .question-actions .lesson-btn:disabled {
-background: #e5e5e5;
-  color: #999;
+  background: $color-border;
+  color: $color-muted;
   opacity: 1;
   cursor: not-allowed;
   transform: none;
@@ -513,18 +531,17 @@ background: #e5e5e5;
 }
 
 .investigation-chat .question-actions .lesson-btn:not(:disabled) {
-background: #d9f45f;
-  color: #171717;
+  background: $color-lime;
+  color: $color-text;
   cursor: pointer;
 }
 
 .investigation-chat .result-actions .lesson-btn:focus-visible {
-outline: 2px solid #171717;
+  outline: 2px solid $color-text;
   outline-offset: 3px;
 }
 
 .investigation-chat .result-card {
-font-family: "DM Sans", sans-serif;
   box-shadow: none;
   width: 48%;
   max-width: 48%;
@@ -532,48 +549,47 @@ font-family: "DM Sans", sans-serif;
   margin: 12px auto;
   padding: 20px;
   border-radius: 12px;
-  background: #fd67ac;
-  color: #171717;
-  font-size: 12px;
+  background: $color-pink;
+  color: $color-text;
+  font-size: $font-sm;
   line-height: 1.5;
 }
 
 .investigation-chat .result-card h2 {
-margin: 0 0 16px;
-  font-family: "FF Providence Sans", cursive;
-  font-size: 25px;
+  margin: 0 0 16px;
+  font-family: var(--pdf-hand);
+  font-size: $font-2xl;
   font-weight: 400;
   line-height: 1.25;
   letter-spacing: 0;
-  color: #171717;
+  color: $color-text;
 }
 
 .investigation-chat .result-card p {
-font-family: "DM Sans", sans-serif;
   font-weight: 400;
   margin: 9px 0;
-  font-size: 12px;
+  font-size: $font-sm;
   line-height: 1.5;
-  color: #171717;
+  color: $color-text;
 }
 
 .investigation-chat .result-actions .lesson-btn:hover {
-transform: translateY(-1px);
-  background: #c9e64c;
+  transform: translateY(-1px);
+  background: $color-lime-dark;
 }
 
 .investigation-chat .result-actions {
-display: flex;
+  display: flex;
   justify-content: center;
   align-items: center;
   margin-top: 16px;
   padding-top: 14px;
-  border-top: 1px solid rgba(23, 23, 23, 0.15);
+  border-top: 1px solid $color-overlay;
 }
 
 .investigation-chat .result-actions .lesson-btn {
-padding: 0 20px;
-  font-family: "DM Sans", sans-serif;
+  padding: 0 20px;
+
   transition:
     background 0.2s,
     transform 0.2s;
@@ -583,14 +599,14 @@ padding: 0 20px;
   min-height: 40px;
   border: none;
   border-radius: 9px;
-  background: #d9f45f;
-  color: #171717;
-  font-size: 12px;
+  background: $color-lime;
+  color: $color-text;
+  font-size: $font-sm;
   font-weight: 700;
 }
 
 .investigation-chat .result-card .result-actions {
-display: flex;
+  display: flex;
   justify-content: center;
   align-items: center;
   width: 100%;
@@ -598,20 +614,20 @@ display: flex;
 }
 
 .investigation-chat .result-card .result-actions button.lesson-btn {
-display: block;
+  display: block;
   margin-left: auto;
   margin-right: auto;
   float: none;
 }
 
 .investigation-screen {
---adventure-green: #079f5a;
-  --adventure-green-light: #e5f5e7;
-  --adventure-yellow: #e5f06a;
-  --adventure-cream: #fff9f0;
-  --adventure-ink: #171717;
-  --adventure-muted: #777;
-  --adventure-line: #e5e5e5;
+  --adventure-green: $color-green;
+  --adventure-green-light: $color-green-soft;
+  --adventure-yellow: $color-lime;
+  --adventure-cream: $color-white;
+  --adventure-ink: $color-text;
+  --adventure-muted: $color-muted;
+  --adventure-line: $color-border;
   display: flex;
   flex-direction: column;
   width: 100%;
@@ -620,12 +636,11 @@ display: block;
   min-height: 0;
   margin: 0 auto;
   overflow: hidden;
-  font-family: Arial, Helvetica, sans-serif;
-  color: #111;
+  color: $color-text;
 }
 
 .investigation-top {
-display: grid;
+  display: grid;
   grid-template-columns: minmax(190px, 1fr) minmax(330px, 2fr) auto;
   gap: 28px;
   align-items: start;
@@ -634,31 +649,48 @@ display: grid;
 }
 
 .investigation-title {
-align-items: flex-start;
+  align-items: flex-start;
   display: flex;
   flex-direction: column;
   gap: 5px;
-  font-size: 17px;
+  font-size: $font-md;
 }
 
 .investigation-title span {
-font-family: "DM Sans", sans-serif;
-  font-size: 13px;
-  color: #666;
+  font-size: $font-sm;
+  color: $color-muted;
 }
 
 .finish-link {
-font-family: "DM Sans", sans-serif;
-  cursor: pointer;
-  background: none;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 135px;
+  min-height: 42px;
+  padding: 10px 22px;
   border: 0;
-  font-size: 13px;
+  border-radius: 9px;
+  background: $color-lime;
+  color: $color-text;
+  font-size: $font-sm;
   font-weight: 700;
-  padding: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.finish-link:hover {
+  background: $color-lime-dark;
+  transform: translateY(-1px);
+}
+
+.finish-link:focus-visible {
+  outline: 2px solid $color-green;
+  outline-offset: 3px;
 }
 
 .investigation-body {
-display: grid;
+  display: grid;
   align-items: start;
   min-width: 0;
   grid-template-columns: minmax(280px, 0.9fr) minmax(0, 2.1fr);
@@ -669,7 +701,7 @@ display: grid;
 }
 
 .investigation-evidence {
-align-self: start;
+  align-self: start;
   width: 100%;
   max-height: 100%;
   overflow: visible;
@@ -680,15 +712,15 @@ align-self: start;
   min-width: 0;
   min-height: 0;
   overflow-y: auto;
-  background: #079f5a;
+  background: $color-green;
   border-radius: 16px;
   padding: 12px;
   scrollbar-width: thin;
-  scrollbar-color: #b7d9c8 transparent;
+  scrollbar-color: $color-green-soft transparent;
 }
 
 .evidence-head {
-padding: 2px 3px 12px;
+  padding: 2px 3px 12px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -696,40 +728,38 @@ padding: 2px 3px 12px;
 }
 
 .evidence-head h2 {
-font-family: "DM Sans", sans-serif;
   margin: 0 0 10px;
-  color: #fff;
-  font-size: 14px;
+  color: $color-white;
+  font-size: $font-base;
   font-weight: 700;
 }
 
 .evidence-close {
-color: white;
+  color: white;
   border: 0;
   background: transparent;
   display: none;
 }
 
 .evidence-sheet {
-width: 100%;
+  width: 100%;
   min-width: 0;
   padding: 12px;
   border-radius: 11px;
-  background: #fff;
+  background: $color-white;
 }
 
 .evidence-sheet h3 {
-font-family: "DM Sans", sans-serif;
   margin: 0 0 10px;
-  color: #777;
-  font-size: 11px;
+  color: $color-muted;
+  font-size: $font-xs;
   font-weight: 500;
 }
 
 .evidence-row {
-justify-content: space-between;
+  justify-content: space-between;
   min-height: 31px;
-  font-family: "DM Sans", sans-serif;
+
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
@@ -739,56 +769,55 @@ justify-content: space-between;
   margin-bottom: 4px;
   padding: 8px 9px;
   border-radius: 5px;
-  background: #f2f2f2;
-  font-size: 11px;
+  background: $color-surface;
+  font-size: $font-xs;
   line-height: 1.35;
   transition: background 0.2s ease;
 }
 
 .evidence-row:hover {
-background: #eaeaea;
+  background: $color-border;
 }
 
 .evidence-row span {
-min-width: 0;
-  color: #444;
+  min-width: 0;
+  color: $color-text;
   overflow-wrap: anywhere;
 }
 
 .evidence-row strong {
-flex-shrink: 0;
-  color: #111;
+  flex-shrink: 0;
+  color: $color-text;
   text-align: right;
   white-space: nowrap;
-  font-size: 11px;
+  font-size: $font-xs;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
 
 .evidence-sheet a {
-font-family: "DM Sans", sans-serif;
   display: inline-block;
   margin-top: 12px;
-  color: #079f5a;
-  font-size: 10px;
+  color: $color-green;
+  font-size: $font-xs;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
 .investigation-chat {
-overflow: visible;
-  --chat-ane: #ffffff;
-  --chat-mikel: #ffffff;
-  --chat-student: #dfecff;
-  --chat-text: #171717;
-  --chat-muted: #777777;
+  overflow: visible;
+  --chat-ane: $color-white;
+  --chat-mikel: $color-white;
+  --chat-student: $color-blue-soft;
+  --chat-text: $color-text;
+  --chat-muted: $color-muted;
   width: 100%;
   max-height: 690px;
   box-sizing: border-box;
   overflow-x: hidden;
   overscroll-behavior-y: contain;
   scrollbar-gutter: stable;
-  font-family: "DM Sans", sans-serif;
+
   min-width: 0;
   height: 100%;
   min-height: 0;
@@ -798,7 +827,7 @@ overflow: visible;
 }
 
 .investigation-chat .chat-line {
-display: flex;
+  display: flex;
   align-items: flex-start;
   gap: 10px;
   min-width: 0;
@@ -806,7 +835,7 @@ display: flex;
 }
 
 .investigation-chat .chat-avatar {
-flex: 0 0 34px;
+  flex: 0 0 34px;
   overflow: hidden;
   border: none;
   border-radius: 50%;
@@ -814,33 +843,32 @@ flex: 0 0 34px;
   width: 32px;
   height: 32px;
   flex-basis: 32px;
-  font-size: 13px;
+  font-size: $font-sm;
 }
 
 .investigation-chat .chat-message-body {
-background: var(--adventure-cream);
+  background: var(--adventure-cream);
   flex: 1;
   min-width: 0;
   color: var(--chat-text);
   overflow-wrap: anywhere;
-  border: 1px solid #b3b3b3;
+  border: 1px solid $color-muted;
   max-width: 90%;
   padding: 9px 13px;
   border-radius: 11px;
 }
 
 .investigation-chat .chat-message-body p {
-font-family: "DM Sans", sans-serif;
   margin: 0;
   line-height: 1.5;
-  font-size: 14px;
+  font-size: $font-base;
 }
 
 .learning-progress-head .eyebrow {
-max-width: 245px;
+  max-width: 245px;
   margin: 0;
   font-family: var(--pdf-hand);
-  font-size: 34px;
+  font-size: $font-4xl;
   font-weight: 700;
   letter-spacing: 0.11em;
   line-height: 1.35;
@@ -848,121 +876,121 @@ max-width: 245px;
 }
 
 @media (min-width: 761px) {
-.learning-progress-head .eyebrow {
-display: none;
-}
+  .learning-progress-head .eyebrow {
+    display: none;
+  }
 }
 
 .learning-progress .learning-detail-head .eyebrow {
-text-transform: uppercase;
+  text-transform: uppercase;
   order: 2;
   margin-top: 8px;
   margin-bottom: 5px;
-  font-family: "DM Sans", sans-serif;
-  font-size: 10px;
+
+  font-size: $font-xs;
   font-weight: 600;
   letter-spacing: 0.1em;
 }
 
 .chat-avatar svg {
-display: block;
+  display: block;
 }
 
 @media (max-width: 760px) {
-.investigation-screen {
-width: calc(100% - 32px);
-}
+  .investigation-screen {
+    width: calc(100% - 32px);
+  }
 
-.investigation-top {
-grid-template-columns: 1fr auto;
+  .investigation-top {
+    grid-template-columns: 1fr auto;
     gap: 15px;
-}
+  }
 
-.investigation-title {
-grid-column: 1 / -1;
-}
+  .investigation-title {
+    grid-column: 1 / -1;
+  }
 
-.lesson-progress {
-grid-column: 1;
-}
+  .lesson-progress {
+    grid-column: 1;
+  }
 
-.finish-link {
-grid-column: 2;
-}
+  .finish-link {
+    grid-column: 2;
+  }
 
-.investigation-body {
-display: flex;
+  .investigation-body {
+    display: flex;
     flex-direction: column;
     gap: 20px;
-}
+  }
 
-.investigation-evidence {
-width: 100%;
+  .investigation-evidence {
+    width: 100%;
     box-sizing: border-box;
-}
+  }
 
-.investigation-question {
-margin-left: 0;
-}
+  .investigation-question {
+    margin-left: 0;
+  }
 
-.investigation-actions.lesson-footer {
-flex-wrap: wrap;
-}
+  .investigation-actions.lesson-footer {
+    flex-wrap: wrap;
+  }
 
-.lesson-feedback {
-width: 100%;
+  .lesson-feedback {
+    width: 100%;
     order: 3;
-}
+  }
 
-.investigation-actions .lesson-btn {
-margin-left: auto;
-}
+  .investigation-actions .lesson-btn {
+    margin-left: auto;
+  }
 
-.investigation-chat {
-height: 62vh;
+  .investigation-chat {
+    height: 62vh;
     min-height: 350px;
     max-height: 560px;
     padding: 10px;
-}
+  }
 
-.investigation-chat .chat-line.speaker-student .chat-message-body {
-flex-basis: 90%;
-}
+  .investigation-chat .chat-line.speaker-student .chat-message-body {
+    flex-basis: 90%;
+  }
 
-.investigation-chat .result-card {
-width: calc(100% - 44px);
+  .investigation-chat .result-card {
+    width: calc(100% - 44px);
     max-width: none;
     margin-left: 44px;
-}
+  }
 
-.learning-progress-head .eyebrow {
-font-size: 23px;
-}
+  .learning-progress-head .eyebrow {
+    font-size: $font-xl;
+  }
 
-.investigation-screen {
-height: auto;
+  .investigation-screen {
+    height: auto;
     min-height: 0;
-}
+  }
 
-.investigation-body {
-gap: 15px;
-}
+  .investigation-body {
+    gap: 15px;
+  }
 
-.investigation-evidence {
-display: block;
-}
+  .investigation-evidence {
+    display: block;
+  }
 
-.investigation-chat {
-overflow: visible;
-}
+  .investigation-chat {
+    overflow: visible;
+  }
 
-.investigation-actions.lesson-footer {
-position: static;
-}
+  .investigation-actions.lesson-footer {
+    position: static;
+  }
 }
 
 .investigation-screen .investigation-body {
-display: grid;
+  display: grid;
   grid-template-columns: minmax(270px, 0.9fr) minmax(0, 2fr);
   align-items: start;
   gap: clamp(18px, 2.5vw, 35px);
@@ -971,9 +999,9 @@ display: grid;
 }
 
 .investigation-screen .investigation-evidence {
-min-height: 0;
+  min-height: 0;
   flex: 0 0 auto;
-  background: #079f5a;
+  background: $color-green;
   border-radius: 16px;
   display: flex;
   flex-direction: column;
@@ -988,7 +1016,7 @@ min-height: 0;
 }
 
 .investigation-screen .evidence-sheet {
-display: block;
+  display: block;
   width: 100%;
   min-width: 0;
   box-sizing: border-box;
@@ -996,7 +1024,7 @@ display: block;
 }
 
 .investigation-screen .evidence-row {
-display: grid;
+  display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   gap: 10px;
@@ -1008,46 +1036,46 @@ display: grid;
 }
 
 .investigation-screen .evidence-row span {
-min-width: 0;
+  min-width: 0;
   overflow-wrap: anywhere;
   word-break: normal;
   white-space: normal;
 }
 
 .investigation-screen .evidence-row strong {
-min-width: max-content;
+  min-width: max-content;
   text-align: right;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
 
 .investigation-screen .investigation-chat {
-min-width: 0;
+  min-width: 0;
 }
 
 @media (max-width: 800px) {
-.investigation-screen {
-height: calc(100dvh - 75px);
-}
+  .investigation-screen {
+    height: calc(100dvh - 75px);
+  }
 
-.investigation-top {
-grid-template-columns: 1fr auto;
+  .investigation-top {
+    grid-template-columns: 1fr auto;
     gap: 12px;
     padding: 10px 0;
-}
+  }
 
-.finish-link {
-grid-column: 2;
+  .finish-link {
+    grid-column: 2;
     grid-row: 1;
-}
+  }
 
-.investigation-body {
-display: block;
+  .investigation-body {
+    display: block;
     overflow: hidden;
-}
+  }
 
-.investigation-evidence {
-display: none;
+  .investigation-evidence {
+    display: none;
     position: fixed;
     z-index: 1100;
     left: 0;
@@ -1057,82 +1085,82 @@ display: none;
     max-height: 75dvh;
     overflow: auto;
     border-radius: 18px 18px 0 0;
-    box-shadow: 0 -12px 40px #0003;
-}
+    box-shadow: 0 -12px 40px $color-overlay-strong;
+  }
 
-.investigation-evidence.open {
-display: block;
-}
+  .investigation-evidence.open {
+    display: block;
+  }
 
-.evidence-close {
-display: inline-block;
+  .evidence-close {
+    display: inline-block;
     border: 0;
-    background: #fff;
+    background: $color-white;
     border-radius: 6px;
     padding: 6px 10px;
-}
+  }
 
-.investigation-chat {
-height: 100%;
+  .investigation-chat {
+    height: 100%;
     overflow-y: auto;
     padding-right: 0;
-}
+  }
 
-.investigation-question {
-margin-left: 0;
-}
+  .investigation-question {
+    margin-left: 0;
+  }
 
-.investigation-actions {
-justify-content: space-between;
-}
+  .investigation-actions {
+    justify-content: space-between;
+  }
 
-.investigation-actions .show-evidence {
-display: inline-block;
-}
+  .investigation-actions .show-evidence {
+    display: inline-block;
+  }
 
-.lesson-progress {
-grid-column: 1 / -1;
+  .lesson-progress {
+    grid-column: 1 / -1;
     grid-row: 2;
-}
+  }
 
-.investigation-actions.lesson-footer {
-flex-wrap: wrap;
-}
+  .investigation-actions.lesson-footer {
+    flex-wrap: wrap;
+  }
 
-.lesson-feedback {
-order: -1;
+  .lesson-feedback {
+    order: -1;
     flex-basis: 100%;
-}
+  }
 
-.investigation-evidence {
-width: 100%;
+  .investigation-evidence {
+    width: 100%;
     padding: 16px;
-}
+  }
 
-.investigation-evidence.open {
-display: flex;
-}
+  .investigation-evidence.open {
+    display: flex;
+  }
 
-.evidence-sheet {
-padding: 12px;
-}
+  .evidence-sheet {
+    padding: 12px;
+  }
 
-.evidence-row {
-font-size: 12px;
+  .evidence-row {
+    font-size: $font-sm;
     padding: 9px 10px;
-}
+  }
 
-.evidence-row strong {
-font-size: 12px;
-}
+  .evidence-row strong {
+    font-size: $font-sm;
+  }
 
-.investigation-screen .investigation-body {
-display: block;
+  .investigation-screen .investigation-body {
+    display: block;
     overflow: visible;
-}
+  }
 
-.investigation-screen .investigation-evidence {
-display: none;
+  .investigation-screen .investigation-evidence {
+    display: none;
     position: fixed;
     z-index: 1100;
     left: 0;
@@ -1144,276 +1172,275 @@ display: none;
     overflow-y: auto;
     border-radius: 18px 18px 0 0;
     box-sizing: border-box;
-}
+  }
 
-.investigation-screen .investigation-evidence.open {
-display: flex;
-}
+  .investigation-screen .investigation-evidence.open {
+    display: flex;
+  }
 
-.investigation-screen .evidence-sheet {
-padding: 12px;
-}
+  .investigation-screen .evidence-sheet {
+    padding: 12px;
+  }
 
-.investigation-screen .evidence-row {
-font-size: 12px;
-}
+  .investigation-screen .evidence-row {
+    font-size: $font-sm;
+  }
 
-.investigation-screen .investigation-chat {
-width: 100%;
+  .investigation-screen .investigation-chat {
+    width: 100%;
     min-width: 0;
-}
+  }
 }
 
-      /* =================================
+/* =================================
          POPUP DE REANUDACIÓN ERRONKA
       ================================= */
 
-      .resume-overlay {
-        position: fixed;
-        inset: 0;
-        z-index: 1200;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 20px;
-        background: rgba(23, 23, 23, 0.55);
-        backdrop-filter: blur(2px);
-      }
+.resume-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: $color-overlay-strong;
+  backdrop-filter: blur(2px);
+}
 
-      .resume-dialog {
-        box-sizing: border-box;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 14px;
-        width: 100%;
-        max-width: 390px;
-        max-height: calc(100vh - 40px);
-        overflow-y: auto;
-        padding: 34px 30px 28px;
-        border-radius: 18px;
-        background: #fff;
-        color: #171717;
-        font-family: "DM Sans", sans-serif;
-        text-align: center;
-        box-shadow: 0 15px 45px rgba(0, 0, 0, 0.12);
-      }
+.resume-dialog {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  max-width: 390px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  padding: 34px 30px 28px;
+  border-radius: 18px;
+  background: $color-white;
+  color: $color-text;
 
-      .resume-dialog h2 {
-        width: 100%;
-        margin: 0;
-        font-family: "DM Sans", sans-serif;
-        font-size: 21px;
-        font-weight: 700;
-        line-height: 1.3;
-        color: #171717;
-      }
+  text-align: center;
+  box-shadow: 0 15px 45px $color-overlay;
+}
 
-      .resume-description {
-        max-width: 290px;
-        margin: 0;
-        font-size: 13px;
-        line-height: 1.6;
-        color: #666;
-      }
+.resume-dialog h2 {
+  width: 100%;
+  margin: 0;
 
-      .resume-progress {
-        margin: 2px 0 8px;
-        font-size: 12px;
-        font-weight: 600;
-        color: #079f5a;
-      }
+  font-size: $font-xl;
+  font-weight: 700;
+  line-height: 1.3;
+  color: $color-text;
+}
 
-      .resume-actions {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-        width: 100%;
-        gap: 10px;
-      }
+.resume-description {
+  max-width: 290px;
+  margin: 0;
+  font-size: $font-sm;
+  line-height: 1.6;
+  color: $color-muted;
+}
 
-      .resume-actions button {
-        box-sizing: border-box;
-        width: 100%;
-        min-height: 46px;
-        padding: 11px 18px;
-        border-radius: 11px;
-        font-family: "DM Sans", sans-serif;
-        font-size: 12px;
-        font-weight: 700;
-        cursor: pointer;
-        transition: background 0.2s, transform 0.2s;
-      }
+.resume-progress {
+  margin: 2px 0 8px;
+  font-size: $font-sm;
+  font-weight: 600;
+  color: $color-green;
+}
 
-      .resume-main {
-        border: none;
-        border-bottom: 3px solid #a8c72c;
-        background: #d9f45f;
-        color: #171717;
-      }
+.resume-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  gap: 10px;
+}
 
-      .resume-main:hover {
-        background: #c9e64c;
-        transform: translateY(-1px);
-      }
+.resume-actions button {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 18px;
+  border-radius: 11px;
 
-      .resume-second {
-        border: 1px solid #ddd;
-        background: #fff;
-        color: #171717;
-      }
+  font-size: $font-sm;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
 
-      .resume-second:hover {
-        background: #f5f5f5;
-      }
+.resume-main {
+  border: none;
+  border-bottom: 3px solid $color-lime-dark;
+  background: $color-lime;
+  color: $color-text;
+}
 
-      @media (max-width: 480px) {
-        .resume-dialog {
-          max-width: 360px;
-          padding: 28px 22px 24px;
-        }
-      }
+.resume-main:hover {
+  background: $color-lime-dark;
+  transform: translateY(-1px);
+}
 
+.resume-second {
+  border: 1px solid $color-border;
+  background: $color-white;
+  color: $color-text;
+}
 
-      /* =================================
+.resume-second:hover {
+  background: $color-surface;
+}
+
+@media (max-width: 480px) {
+  .resume-dialog {
+    max-width: 360px;
+    padding: 28px 22px 24px;
+  }
+}
+
+/* =================================
          BOTONES DENTRO DEL CHAT
       ================================= */
 
-      .chat-actions {
-        display: flex;
-        justify-content: flex-end;
-        align-items: center;
-        margin-top: 14px;
-        padding-top: 12px;
-        gap: 10px;
-      }
+.chat-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 14px;
+  padding-top: 12px;
+  gap: 10px;
+}
 
-      .chat-actions .lesson-btn {
-        min-width: 135px;
-        min-height: 42px;
-        padding: 10px 22px;
-        border: none;
-        border-radius: 9px;
-        background: #d9f45f;
-        color: #171717;
-        font-family: "DM Sans", sans-serif;
-        font-size: 12px;
-        font-weight: 700;
-        cursor: pointer;
-        transition:
-          background 0.2s,
-          transform 0.2s;
-      }
+.chat-actions .lesson-btn {
+  min-width: 135px;
+  min-height: 42px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 9px;
+  background: $color-lime;
+  color: $color-text;
 
-      /* Botón desactivado */
+  font-size: $font-sm;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
 
-      .chat-actions .lesson-btn:disabled {
-        background: #e5e5e5;
-        color: #999;
-        opacity: 1;
-        cursor: not-allowed;
-        transform: none;
-        box-shadow: none;
-      }
+/* Botón desactivado */
 
-      /* Botón activo */
+.chat-actions .lesson-btn:disabled {
+  background: $color-border;
+  color: $color-muted;
+  opacity: 1;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
 
-      .chat-actions .lesson-btn:not(:disabled) {
-        background: #d9f45f;
-        color: #171717;
-      }
+/* Botón activo */
 
-      .chat-actions .lesson-btn:hover:not(:disabled) {
-        background: #c9e64c;
-        transform: translateY(-1px);
-      }
+.chat-actions .lesson-btn:not(:disabled) {
+  background: $color-lime;
+  color: $color-text;
+}
 
-      .chat-actions .lesson-btn:focus-visible {
-        outline: 2px solid #079f5a;
-        outline-offset: 3px;
-      }
+.chat-actions .lesson-btn:hover:not(:disabled) {
+  background: $color-lime-dark;
+  transform: translateY(-1px);
+}
 
-      /* Separación para la introducción */
+.chat-actions .lesson-btn:focus-visible {
+  outline: 2px solid $color-green;
+  outline-offset: 3px;
+}
 
-      .intro-actions {
-        border-top: 1px solid #eee;
-      }
+/* Separación para la introducción */
 
-      /* Separación para las opciones */
+.intro-actions {
+  border-top: 1px solid $color-border;
+}
 
-      .arabic-hint-panel {
-        margin-top: 12px;
-        padding: 14px 16px;
-        border: 1px solid #d8e6ee;
-        border-radius: 12px;
-        background: #f3f8fb;
-        color: #172b3a;
-      }
+/* Separación para las opciones */
 
-      .arabic-hint-item + .arabic-hint-item {
-        margin-top: 12px;
-        padding-top: 12px;
-        border-top: 1px solid #d8e6ee;
-      }
+.arabic-hint-panel {
+  margin-top: 12px;
+  padding: 14px 16px;
+  border: 1px solid $color-blue-soft;
+  border-radius: 12px;
+  background: $color-blue-soft;
+  color: $color-blue-dark;
+}
 
-      .arabic-hint-label {
-        margin: 0 0 8px;
-        color: #426174;
-        font-size: 11px;
-        font-weight: 700;
-      }
+.arabic-hint-item + .arabic-hint-item {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid $color-blue-soft;
+}
 
-      .arabic-hint-text {
-        margin: 0;
-        direction: rtl;
-        text-align: right;
-        unicode-bidi: plaintext;
-        font-size: 17px;
-        line-height: 1.8;
-      }
+.arabic-hint-label {
+  margin: 0 0 8px;
+  color: $color-blue-dark;
+  font-size: $font-xs;
+  font-weight: 700;
+}
 
-      .arabic-hint-next {
-        margin-top: 10px;
-        border: 0;
-        padding: 0;
-        background: transparent;
-        color: #17658b;
-        font: inherit;
-        font-size: 12px;
-        font-weight: 700;
-        cursor: pointer;
-      }
+.arabic-hint-text {
+  margin: 0;
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: plaintext;
+  font-size: $font-md;
+  line-height: 1.8;
+}
 
-      /* =================================
+.arabic-hint-next {
+  margin-top: 10px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: $color-blue;
+  font: inherit;
+  font-size: $font-sm;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =================================
          RESULTADOS
       ================================= */
 
-      .result-card {
-        font-family: "DM Sans", sans-serif;
-        padding: 20px;
-        border-radius: 12px;
-        background: #e5f5e7;
-        color: #171717;
-      }
+.result-card {
+  padding: 20px;
+  border-radius: 12px;
+  background: $color-green-soft;
+  color: $color-text;
+}
 
-      .result-card h2 {
-        margin-top: 0;
-        margin-bottom: 16px;
-      }
+.result-card h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
 
-      .result-card p {
-        line-height: 1.5;
-      }
+.result-card p {
+  line-height: 1.5;
+}
 
-      .result-actions {
-        margin-top: 18px;
-        padding-top: 14px;
-        border-top: 1px solid rgba(0, 0, 0, 0.08);
-      }
+.result-actions {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid $color-overlay;
+}
 
-      @media (max-width: 760px) {
-        .chat-actions .lesson-btn {
-          width: 100%;
-        }
-      }
-    
+@media (max-width: 760px) {
+  .chat-actions .lesson-btn {
+    width: 100%;
+  }
+}

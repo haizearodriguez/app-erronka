@@ -1,19 +1,62 @@
-/* Tokens globales y variables CSS de ERRONKA. */
+/* Paleta reducida y unificada de ERRONKA.
+   Los tonos similares comparten token para evitar variaciones innecesarias. */
+$color-text: #171717;
+$color-muted: #777777;
+$color-white: #ffffff;
+$color-border: #dedede;
+$color-surface: #f3f3f3;
+
+$color-lime: #d9f45f;
+$color-lime-dark: #a8c72c;
+$color-cream: #ece8c9;
+
+$color-green: #079f5a;
+$color-green-soft: #e5f5e7;
+
+$color-blue: #2b64a0;
+$color-blue-dark: #172b3a;
+$color-blue-soft: #e5f0fe;
+
+$color-pink: #fd67ac;
+$color-pink-soft: #f8d2e4;
+
+$color-coral: #e66c6c;
+$color-red: #bf0413;
+$color-red-soft: #fff0f0;
+$color-yellow: #ffdd77;
+
+$color-overlay: rgba(0, 0, 0, 0.08);
+$color-overlay-strong: rgba(0, 0, 0, 0.24);
+$color-overlay-light: rgba(255, 255, 255, 0.25);
+
+/* Escala tipográfica común: tamaños coherentes y legibles. */
+$font-xs: 0.75rem;       // 12 px: etiquetas y metadatos
+$font-sm: 0.875rem;      // 14 px: texto secundario y controles
+$font-base: 1rem;        // 16 px: texto habitual
+$font-md: 1.125rem;      // 18 px: texto destacado
+$font-lg: 1.25rem;       // 20 px: subtítulos
+$font-xl: 1.5rem;        // 24 px: títulos de sección
+$font-2xl: 1.75rem;      // 28 px: títulos de bloque
+$font-3xl: 2rem;         // 32 px: títulos principales
+$font-4xl: 2.25rem;      // 36 px: títulos grandes
+$font-display: 4rem;     // 64 px: elementos decorativos
+$font-mobile-display: 3rem; // 48 px: título en móvil
 
 :root{
-  --erronka-black: #111;
-  --erronka-white: #fff;
-  --erronka-lime: #d9f45f;
-  --erronka-cream: #ece8c9;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
+  --erronka-black: #{$color-text};
+  --erronka-white: #{$color-white};
+  --erronka-lime: #{$color-lime};
+  --erronka-cream: #{$color-cream};
+  font-family: "DM Sans";
+  font-size: $font-base;
   color: var(--erronka-black);
-  --pdf-ink: #171717;
-  --pdf-muted: #777;
-  --pdf-line: #d7d7d7;
-  --pdf-coral: #fd67ac;
-  --pdf-yellow: #e5f0fe;
-  --pdf-blue: #07a054;
-  --pdf-green: #4b75ff;
-  --pdf-hand: "FF Providence Sans", "Comic Sans MS", cursive;
+  --pdf-ink: #{$color-text};
+  --pdf-muted: #{$color-muted};
+  --pdf-line: #{$color-border};
+  --pdf-coral: #{$color-pink};
+  --pdf-yellow: #{$color-blue-soft};
+  --pdf-blue: #{$color-green};
+  --pdf-green: #{$color-blue};
+  --pdf-red: #{$color-red};
+  --pdf-hand: "FF Providence Sans";
 }

@@ -1,7 +1,9 @@
+@use "variables" as *;
+
 /* Contenedores y comportamiento global de la aplicación. */
 
 html, body, ion-app, ion-content{
-  background: #fff;
+  background: $color-white;
 }
 
 .site{
@@ -10,5 +12,5 @@ html, body, ion-app, ion-content{
   max-width: 1500px;
   margin: 0 auto;
   padding-inline: clamp(24px, 5.2vw, 78px);
-  background: #fff;
+  background: $color-white;
 }

@@ -1,3 +1,5 @@
+@use "../base/variables" as *;
+
 /* Estilos de la página: Cómo funciona. */
 
 .pdf-how {
@@ -38,13 +40,12 @@
 
 .pdf-steps .step-number {
   font-family: var(--pdf-hand);
-  font-size: 25px;
+  font-size: $font-2xl;
   font-weight: 700;
 }
 
 .pdf-steps strong {
-  font-family: "DM Sans", Arial, sans-serif;
-  font-size: clamp(17px, 1.5vw, 22px);
+  font-size: clamp(1.0625rem, 1.5vw, 1.375rem);
   font-weight: 400;
   line-height: 1.4;
 }
@@ -61,8 +62,8 @@
     gap: 19px;
   }
 .pdf-steps .step-number {
-    font-size: 19px;
+    font-size: $font-lg;
   }
 .pdf-steps strong {
-    font-size: 15px;
+    font-size: $font-base;
   }}

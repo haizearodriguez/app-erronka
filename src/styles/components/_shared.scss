@@ -1,13 +1,15 @@
+@use "../base/variables" as *;
+
 /* Estilos compartidos de interfaz que no pertenecen a una página concreta. */
 
 .primary {
   padding: 18px;
-  border: 1.5px solid #111;
+  border: 1.5px solid $color-text;
   border-radius: 12px;
   background: var(--erronka-lime);
-  color: #111;
+  color: $color-text;
   text-align: left;
-  font-size: 17px;
+  font-size: $font-md;
   line-height: 1.4;
 }
 
@@ -16,9 +18,9 @@ footer {
   padding: 23px 0 25px;
   border-top: 1px solid var(--pdf-line);
   text-align: center;
-  font-size: 10px;
+  font-size: $font-xs;
   letter-spacing: 0.04em;
-  color: #333;
+  color: $color-text;
 }
 
 @media (max-width: 760px) {

@@ -1,3 +1,5 @@
+@use "variables" as *;
+
 /* Reset y elementos HTML base de ERRONKA. */
 
 *, *::before, *::after{
@@ -20,11 +22,11 @@ a{
 }
 
 ion-app, .resume-card .secondary{
-  background: #fff;
+  background: $color-white;
 }
 
 ion-content{
-  --background: #fff;
+  --background: $color-white;
   flex: 1 1 auto;
   min-height: 0;
 }
@@ -36,6 +38,6 @@ ion-content{
 }
 
 :where(button, a):focus-visible{
-  outline: 3px solid #3566c5;
+  outline: 3px solid $color-blue;
   outline-offset: 3px;
 }
