@@ -1,0 +1,10 @@
+name = "erronka-ai-api"
+main = "worker.js"
+compatibility_date = "2026-12-29"
+
+[vars]
+GROQ_MODEL = "openai/gpt-oss-120b"
+
+[observability]
+enabled = true
+head_sampling_rate = 1
