@@ -145,6 +145,24 @@ const eu: Record<string, string> = {
   evidenceField_120_255_kmh: "120–255 km/h",
   evidenceField_0_6_m: "0–6 m",
   evidenceField_6_999_m: "6–999 m",
+  close: "Itxi",
+  aiGeneratingShort: "Erronka sortzen…",
+  practiceWithAI: "Praktikatu IArekin",
+  aiPreparing: "Zure erronka prestatzen…",
+  aiPreparingDescription: "Zure aurrerapenaren arabera egokitutako jarduera sortzen ari gara.",
+  tryAgain: "Berriro saiatu",
+  checkAnswer: "Erantzuna egiaztatu",
+  reviewExplanation: "Berrikusi azalpena",
+  remember: "Gogoratu:",
+  aiGenerationError: "Ezin izan da erronka sortu. Saiatu berriro geroago.",
+  deleteAdventure: "Datuak Ezabatu",
+  deleteAdventureTitle: "Abenturako Datuak Ezabatu?",
+  deleteAdventureMessage: "Abentura honetako gordetako erantzun guztiak ezabatuko dira.",
+  confirmDelete: "Ezabatu",
+  cancelDelete: "Utzi",
+  
+
+
 
 };
 const es: Record<string, string> = {
@@ -293,6 +311,21 @@ const es: Record<string, string> = {
   evidenceField_120_255_kmh: "120–255 km/h",
   evidenceField_0_6_m: "0–6 m",
   evidenceField_6_999_m: "6–999 m",
+  close: "Cerrar",
+  aiGeneratingShort: "Generando reto…",
+  practiceWithAI: "Practicar con IA",
+  aiPreparing: "Estamos preparando tu reto…",
+  aiPreparingDescription: "La IA está creando una actividad adaptada a tu progreso.",
+  tryAgain: "Volver a intentarlo",
+  checkAnswer: "Comprobar respuesta",
+  reviewExplanation: "Vamos a revisar la explicación",
+  remember: "Recuerda:",
+  aiGenerationError: "No se ha podido generar el reto. Inténtalo de nuevo más tarde.",
+  deleteAdventure: "Borrar Datos",
+  deleteAdventureTitle: "¿Borrar Datos de la Aventura?",
+  deleteAdventureMessage: "Se eliminarán todas las respuestas guardadas de esta aventura.",
+  confirmDelete: "Borrar",
+  cancelDelete: "Cancelar",
   
 };
 @Injectable({ providedIn: "root" })

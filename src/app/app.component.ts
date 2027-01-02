@@ -1,9 +1,5 @@
 import { Component, signal } from '@angular/core';
 import { NgIf } from '@angular/common';
-import {
-  IonApp,
-  IonContent
-} from '@ionic/angular/standalone';
 
 import { SiteHeaderComponent } from './components/site-header.component';
 
@@ -21,8 +17,6 @@ import { PreferencesService } from './services/preferences.service';
   standalone: true,
 
   imports: [
-    IonApp,
-    IonContent,
     NgIf,
     SiteHeaderComponent,
     HomePage,
@@ -32,10 +26,35 @@ import { PreferencesService } from './services/preferences.service';
     HowPage
   ],
 
-  template: `
-    <ion-app>
+  /*
+   * Keep the application shell in the normal document flow.
+   * The AI dialog is rendered by ProgressPage and uses position: fixed.
+   * Removing ion-content here prevents Ionic's internal scroll container
+   * from clipping that fixed backdrop below the site header.
+   */
+  styles: [`
+    :host {
+      display: block;
+      min-height: 100vh;
+      overflow: visible;
+    }
 
-      <!-- HEADER FIJO -->
+    .app-root-shell {
+      display: block;
+      min-height: 100vh;
+      overflow: visible;
+      position: relative;
+    }
+
+    .app-main {
+      display: block;
+      min-height: 0;
+      overflow: visible;
+    }
+  `],
+
+  template: `
+    <div class="app-root-shell">
 
       <div class="site-header-wrapper">
         <app-site-header
@@ -43,22 +62,15 @@ import { PreferencesService } from './services/preferences.service';
         </app-site-header>
       </div>
 
-      <!-- CONTENIDO DESPLAZABLE -->
-
-      <ion-content>
-
+      <div class="app-main">
         <div class="site">
 
           <main>
-
-            <!-- INICIO / CATÁLOGO -->
 
             <app-home
               *ngIf="page() === 'home'"
               (select)="choose($event)">
             </app-home>
-
-            <!-- AVENTURA -->
 
             <app-adventure
               *ngIf="page() === 'adventure'"
@@ -66,20 +78,14 @@ import { PreferencesService } from './services/preferences.service';
               (exit)="navigate('home')">
             </app-adventure>
 
-            <!-- PROGRESO -->
-
             <app-progress
               *ngIf="page() === 'progress'"
               (resume)="resume($event)">
             </app-progress>
 
-            <!-- RECURSOS -->
-
             <app-resources
               *ngIf="page() === 'resources'">
             </app-resources>
-
-            <!-- CÓMO FUNCIONA -->
 
             <app-how
               *ngIf="page() === 'how'">
@@ -92,10 +98,9 @@ import { PreferencesService } from './services/preferences.service';
           </footer>
 
         </div>
+      </div>
 
-      </ion-content>
-
-    </ion-app>
+    </div>
   `
 })
 export class AppComponent {

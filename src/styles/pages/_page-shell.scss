@@ -1,13 +1,10 @@
 @use "../base/variables" as *;
-
 /* Contenedor y tipografía base compartidos por las páginas. */
-
 .page {
   width: 100%;
   max-width: 1300px;
   margin: 60px auto;
 }
-
 .page h1 {
   margin: 15px 0 30px;
   font-size: $font-4xl;
@@ -15,17 +12,14 @@
   letter-spacing: -0.05em;
   line-height: 1.05;
 }
-
 .page > p {
   font-size: $font-lg;
   line-height: 1.6;
 }
-
 @media (max-width: 620px) {
   .page {
     margin: 40px auto;
   }
-
   .page h1 {
     font-size: $font-4xl;
   }

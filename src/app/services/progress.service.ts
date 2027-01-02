@@ -72,6 +72,11 @@ export class ProgressService {
       delete copy[id + "-" + g];
       return copy;
     });
+
+    this.completedRecords.update((all) =>
+      all.filter((record) => !(record.id === id && record.grade === g))
+    );
+
     this.persist();
   }
   score(s: Save, a: number, b: number): number {

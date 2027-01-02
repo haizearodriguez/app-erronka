@@ -1,43 +1,33 @@
 @use "variables" as *;
-
 /* Reset y elementos HTML base de ERRONKA. */
-
-*, *::before, *::after{
+*, *::before, *::after {
   box-sizing: border-box;
 }
-
-html, body{
+html, body {
   width: 100%;
   min-height: 100%;
   margin: 0;
 }
-
-button{
-  font: inherit;
+button {
   cursor: pointer;
 }
-
-a{
+a {
   color: inherit;
 }
-
-ion-app, .resume-card .secondary{
+ion-app, .resume-card .secondary {
   background: $color-white;
 }
-
-ion-content{
+ion-content {
   --background: $color-white;
   flex: 1 1 auto;
   min-height: 0;
 }
-
-.site main{
+.site main {
   display: block;
   width: 100%;
   min-height: 300px;
 }
-
-:where(button, a):focus-visible{
+:where(button, a):focus-visible {
   outline: 3px solid $color-blue;
   outline-offset: 3px;
 }

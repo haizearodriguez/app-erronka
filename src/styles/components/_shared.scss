@@ -1,7 +1,5 @@
 @use "../base/variables" as *;
-
 /* Estilos compartidos de interfaz que no pertenecen a una página concreta. */
-
 .primary {
   padding: 18px;
   border: 1.5px solid $color-text;
@@ -12,7 +10,6 @@
   font-size: $font-lg;
   line-height: 1.4;
 }
-
 footer {
   margin-top: 52px;
   padding: 23px 0 25px;
@@ -22,7 +19,6 @@ footer {
   letter-spacing: 0.04em;
   color: $color-text;
 }
-
 @media (max-width: 760px) {
   .site {
     padding-inline: 18px;

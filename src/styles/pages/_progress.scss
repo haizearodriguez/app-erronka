@@ -1,5 +1,4 @@
 @use "../base/variables" as *;
-
 /* --------------------------------------------------------------------------
    PROGRESO · estilos base y elementos comunes
    -------------------------------------------------------------------------- */
@@ -7,7 +6,6 @@
 .learning-progress-head p {
   display: none;
 }
-
 .learning-progress-head h1,
 .learning-detail-head h1 {
   font-size: $font-4xl;
@@ -16,27 +14,22 @@
   margin: 8px 0 14px;
   font-weight: 900;
 }
-
 .learning-progress-head p {
   font-size: $font-lg;
   line-height: 1.5;
   max-width: 630px;
   color: $color-muted;
 }
-
 .learning-journey strong {
   font-size: $font-xl;
 }
-
 .learning-journey span {
   font-size: $font-compact;
   color: $color-muted;
 }
-
 .learning-journey b {
   font-size: $font-lg;
 }
-
 .learning-meter {
   display: block;
   width: 100%;
@@ -46,7 +39,6 @@
   overflow: hidden;
   margin: 12px 0;
 }
-
 .learning-meter>span {
   display: block;
   height: 100%;
@@ -54,30 +46,24 @@
   background: $color-text;
   transition: width 0.2s;
 }
-
 .learning-section {
   margin: 0 0 45px;
 }
-
 .learning-section h2 {
   font-size: $font-2xl;
   margin: 0 0 20px;
 }
-
 .learning-section-heading h2 {
   margin: 0;
 }
-
 .learning-section-heading p {
   margin: 0;
   color: $color-muted;
   font-size: $font-compact;
 }
-
 .learning-adventure-card:hover {
   background: $color-surface;
 }
-
 .learning-adventure-copy {
   flex: 1;
   min-width: 0;
@@ -85,24 +71,20 @@
   flex-direction: column;
   gap: 7px;
 }
-
 .learning-detail-head {
   display: flex;
   align-items: center;
   gap: 22px;
   margin-bottom: 35px;
 }
-
 .learning-detail-head h1 {
   font-size: $font-3xl;
   margin: 5px 0;
 }
-
 .learning-detail-head p {
   color: $color-muted;
   margin: 0;
 }
-
 .learning-continue {
   padding: 14px 22px;
   background: $color-text;
@@ -111,28 +93,167 @@
   border-radius: 9px;
   font-weight: 700;
 }
-
 .learning-empty {
   font-size: $font-lg;
   color: $color-muted;
 }
+/* --------------------------------------------------------------------------
+   DETALLE DE AVENTURA · acciones
+   -------------------------------------------------------------------------- */
+.learning-detail-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  margin: 32px auto;
+}
 
+.learning-progress .learning-detail-actions .learning-delete,
+.learning-progress .learning-detail-actions .learning-continue {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 192px;
+  align-items: center;
+  justify-content: center;
+  width: 192px;
+  min-width: 192px;
+  max-width: 192px;
+  height: 57px;
+  min-height: 57px;
+  max-height: 57px;
+  margin: 0;
+  padding: 0 12px;
+  border-radius: 14px;
+  font-family: inherit;
+  font-size: $font-compact;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.learning-progress .learning-detail-actions .learning-delete {
+  border: 1px solid $color-red;
+  background: $color-white;
+  color: $color-red;
+}
+
+.learning-progress .learning-detail-actions .learning-delete:hover {
+  background: $color-red-soft;
+}
+
+.learning-progress .learning-detail-actions .learning-continue {
+  border: 0;
+  background: $color-lime;
+  color: $color-text;
+}
+
+.learning-progress .learning-detail-actions .learning-continue:hover {
+  transform: translateY(-2px);
+}
+
+.learning-progress .learning-detail-actions button:focus-visible {
+  outline: 3px solid $color-text;
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .learning-detail-actions {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .learning-progress .learning-detail-actions .learning-delete,
+  .learning-progress .learning-detail-actions .learning-continue {
+    flex: 0 0 57px;
+    width: min(192px, 100%);
+    min-width: 0;
+    max-width: 192px;
+    height: 57px;
+    min-height: 57px;
+    max-height: 57px;
+  }
+}
+
+/* Modal de eliminación */
+.delete-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.45);
+}
+.delete-modal {
+  width: min(100%, 440px);
+  padding: 32px;
+  border-radius: 20px;
+  background: $color-white;
+  text-align: center;
+  box-shadow: 0 16px 50px rgba(0, 0, 0, 0.18);
+}
+.delete-modal h2 {
+  margin: 0 0 14px;
+}
+.delete-modal p {
+  margin: 0;
+  color: $color-muted;
+  line-height: 1.6;
+}
+.delete-modal-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+}
+.delete-modal-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  min-width: 130px;
+  padding: 0 22px;
+  border-radius: 14px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.delete-modal-confirm {
+  border: 1px solid $color-red;
+  background: $color-white;
+  color: $color-red;
+}
+.delete-modal-cancel {
+  border: 0;
+  background: $color-lime;
+  color: $color-text;
+}
+@media (max-width: 480px) {
+  .delete-modal-actions {
+    flex-direction: column;
+  }
+  .delete-modal-actions button {
+    width: 100%;
+  }
+}
 /* --------------------------------------------------------------------------
    VISTA GENERAL · cabecera, aventuras y competencias
    -------------------------------------------------------------------------- */
-
 @media (max-width: 1000px) {
   .global-competence-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
   .learning-adventures {
     grid-template-columns: 1fr;
   }
 }
-
-
-
 .learning-progress-head {
   grid-template-columns: minmax(0, 1fr) minmax(260px, 360px);
   align-items: start;
@@ -141,13 +262,6 @@
   display: block;
   margin: 0 0 48px;
 }
-
-.learning-progress-head>div:first-child {
-  position: relative;
-  min-height: 250px;
-  padding: 20px 0 0 290px;
-}
-
 .learning-progress-head>div:first-child::before {
   content: "";
   position: absolute;
@@ -157,7 +271,6 @@
   height: 255px;
   background: url("../../assets/images/estudiantes-leyendo.webp") center / contain no-repeat;
 }
-
 .learning-journey {
   flex-direction: column;
   gap: 6px;
@@ -166,7 +279,6 @@
   padding: 22px;
   display: none;
 }
-
 .learning-section-heading {
   align-items: baseline;
   justify-content: space-between;
@@ -175,7 +287,6 @@
   margin-bottom: 20px;
   display: none;
 }
-
 .global-percent {
   margin-top: auto;
   position: relative;
@@ -192,13 +303,11 @@
   font-weight: 600;
   box-shadow: 0 3px 8px $color-overlay;
 }
-
 .learning-adventures {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 25px;
 }
-
 .learning-adventure-card {
   display: flex;
   align-items: center;
@@ -212,32 +321,26 @@
   border-radius: 0;
   padding: 12px;
 }
-
 .learning-adventure-copy strong {
   font-family: var(--pdf-hand);
   font-size: $font-base;
 }
-
 .learning-adventure-copy small {
   color: $color-muted;
   font-size: $font-xs;
 }
-
 .learning-adventure-copy .learning-meter {
   margin: 3px 0 0;
   height: 4px;
 }
-
 .learning-adventure-arrow {
   font-weight: 700;
   white-space: nowrap;
   font-size: $font-xs;
 }
-
 /* --------------------------------------------------------------------------
    COMPETENCIAS · estructura de tarjetas y medidores
    -------------------------------------------------------------------------- */
-
 .global-competence-grid {
   grid-template-columns: 1fr;
   display: flex;
@@ -246,15 +349,12 @@
   width: 100%;
   margin: 25px 0 45px;
 }
-
 .global-competence-card {
-
   grid-template-rows: auto auto;
   position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas:
-    "info percent"
+  grid-template-areas: "info percent"
     "meter meter"
     "details details";
   align-items: center;
@@ -266,7 +366,6 @@
   border-bottom: 1px solid $color-border;
   border-radius: 0;
 }
-
 .global-competence-card .competence-info {
   grid-area: info;
   display: flex;
@@ -274,7 +373,6 @@
   gap: 7px;
   min-width: 0;
 }
-
 .global-competence-card h3 {
   grid-column: 1;
   grid-row: 1;
@@ -282,7 +380,6 @@
   font-size: $font-base;
   font-weight: 600;
 }
-
 .global-competence-card p {
   grid-column: 2;
   grid-row: 1;
@@ -292,7 +389,6 @@
   font-size: $font-sm;
   line-height: 1.5;
 }
-
 .global-competence-card .global-percent {
   grid-column: 3;
   grid-row: 1;
@@ -311,9 +407,7 @@
   font-weight: 600;
   white-space: nowrap;
 }
-
 .global-competence-card .learning-meter {
-
   z-index: 0;
   grid-column: 1 / -1;
   grid-row: 2;
@@ -328,7 +422,6 @@
   border-radius: 20px;
   background: $color-border;
 }
-
 .global-competence-card .learning-meter>span,
 .learning-phase-card .learning-meter>span {
   display: block;
@@ -336,7 +429,6 @@
   border-radius: 20px;
   background: $color-text;
 }
-
 .global-competence-card small {
   grid-column: 1 / -1;
   display: block;
@@ -346,14 +438,12 @@
   font-size: $font-sm;
   line-height: 1.4;
 }
-
 .learning-phase-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
   width: 100%;
 }
-
 .learning-phase-card {
   position: relative;
   display: flex;
@@ -367,16 +457,13 @@
   border-radius: 14px;
   background: $color-white;
 }
-
 .learning-phase-card h3 {
   margin: 0;
   font-size: $font-base;
 }
-
 .learning-phase-card strong {
   font-size: $font-compact;
 }
-
 .learning-phase-card .learning-meter {
   position: relative;
   inset: auto;
@@ -387,16 +474,13 @@
   border-radius: 20px;
   background: $color-border;
 }
-
 .learning-phase-card small {
   color: $color-muted;
   font-size: $font-sm;
 }
-
 /* --------------------------------------------------------------------------
    DISTRIBUCIÓN DE ESCRITORIO
    -------------------------------------------------------------------------- */
-
 @media (min-width: 761px) {
   .learning-progress {
     display: grid;
@@ -404,25 +488,21 @@
     column-gap: 55px;
     align-items: start;
   }
-
   .learning-progress-head {
     grid-column: 1;
     grid-row: 1;
     margin: 0;
   }
-
   .learning-progress-head>div:first-child {
     min-height: 255px;
     padding: 20px 0 0 0;
   }
-
   .learning-progress-head>div:first-child::before {
     left: 0;
     top: 0;
     width: 100%;
     height: 255px;
   }
-
   .global-competence-grid {
     grid-column: 2;
     grid-row: 1;
@@ -432,23 +512,19 @@
     margin: 0;
     gap: 20px;
   }
-
   .global-competence-card {
     width: 100%;
   }
-
   .learning-adventures {
     grid-column: 1 / -1;
     grid-row: 2;
     margin-top: 35px;
   }
-
   .learning-progress>.learning-section:nth-of-type(1) {
     grid-column: 2;
     grid-row: 1;
     min-width: 0;
   }
-
   .learning-progress>.learning-section:nth-of-type(2) {
     grid-column: 1 / -1;
     grid-row: 2;
@@ -456,7 +532,6 @@
     min-width: 0;
     margin-top: 35px;
   }
-
   .learning-progress .learning-adventures {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -464,7 +539,6 @@
     width: 100%;
     max-width: none;
   }
-
   .learning-progress .learning-adventure-card {
     display: flex;
     flex-direction: row;
@@ -477,7 +551,6 @@
     gap: 15px;
     box-sizing: border-box;
   }
-
   .learning-progress .learning-adventure-copy {
     display: flex;
     flex: 1;
@@ -485,7 +558,6 @@
     min-width: 0;
     gap: 8px;
   }
-
   .learning-progress .learning-adventure-copy strong {
     display: block;
     width: 100%;
@@ -494,50 +566,41 @@
     overflow-wrap: normal;
     word-break: normal;
   }
-
   .learning-progress .learning-adventure-copy small {
     display: block;
     font-size: $font-sm;
   }
-
   .learning-progress .learning-adventure-copy .learning-meter {
     position: relative;
     width: 100%;
     height: 5px;
     margin: 0;
   }
-
   .learning-progress .learning-adventure-arrow {
     flex-shrink: 0;
     white-space: nowrap;
     font-size: $font-sm;
   }
 }
-
 .learning-progress .learning-adventure-copy strong {
   font-family: var(--pdf-hand);
   font-size: $font-lg;
   font-weight: 400;
 }
-
-
 .learning-progress .learning-meter {
   background: $color-blue-soft;
   border-radius: 20px;
   overflow: hidden;
   height: 8px;
 }
-
 .learning-progress .learning-meter>span {
   background: $color-green;
   border-radius: 20px;
   height: 100%;
 }
-
 /* --------------------------------------------------------------------------
    DETALLE DE AVENTURA · resultados por fases y competencias
    -------------------------------------------------------------------------- */
-
 .learning-progress:has(.learning-detail-head) {
   display: flex;
   flex-direction: column;
@@ -546,7 +609,6 @@
   margin: 0 auto;
   gap: 0;
 }
-
 .learning-progress .learning-back {
   align-self: flex-start;
   margin-bottom: 35px;
@@ -558,34 +620,29 @@
   font-weight: 600;
   cursor: pointer;
 }
-
 .learning-progress .learning-detail-head {
   display: block;
   width: 100%;
   margin: 0 0 38px;
 }
-
 .learning-progress:has(.learning-detail-head) .learning-section {
   display: block;
   width: 100%;
   margin: 0 0 38px;
   min-width: 0;
 }
-
 .learning-progress:has(.learning-detail-head) .learning-section h2 {
   margin: 0 0 22px;
   font-size: $font-2xl;
   font-weight: 500;
   line-height: 1.3;
 }
-
 .learning-progress .learning-phase-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
   width: 100%;
 }
-
 .learning-progress .learning-phase-card {
   display: flex;
   flex-direction: column;
@@ -597,13 +654,11 @@
   border-radius: 14px;
   background: white;
 }
-
 .learning-progress .learning-phase-card h3 {
   margin: 0;
   font-size: $font-base;
   font-weight: 500;
 }
-
 .learning-progress:has(.learning-detail-head) .global-competence-grid {
   display: flex;
   flex-direction: column;
@@ -611,12 +666,10 @@
   gap: 12px;
   margin: 0;
 }
-
 .learning-progress:has(.learning-detail-head) .global-competence-card {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas:
-    "info percent"
+  grid-template-areas: "info percent"
     "meter meter"
     "details details";
   align-items: center;
@@ -625,35 +678,35 @@
   width: 100%;
   padding: 16px 0;
 }
+.learning-progress .learning-continue {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-width: 230px;
+  margin: 25px auto 40px;
+  padding: 16px 28px;
+  border: 0;
+  border-radius: 12px;
+  background: $color-lime;
+  color: $color-text;
+  font-size: $font-compact;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.learning-progress .learning-continue:hover {
+  transform: translateY(-2px);
+}
 
 .learning-progress .learning-continue:active {
   transform: translateY(0);
 }
-
-.learning-progress .learning-continue {
-  width: auto;
-  min-width: 230px;
-  font-size: $font-compact;
-  font-weight: 600;
-  background: $color-lime;
-  color: black;
-  border: none;
-  border-radius: 12px;
-  padding: 16px 28px;
-  transition:
-    background 0.2s ease,
-    transform 0.2s ease;
-  display: flex;
-  margin: 25px auto 40px;
-  justify-content: center;
-  align-self: center;
-}
-
 .learning-progress .learning-detail-head>div {
   display: flex;
   flex-direction: column;
 }
-
 .learning-progress .learning-detail-head h1 {
   max-width: 100%;
   margin: 0 0 8px;
@@ -664,7 +717,6 @@
   overflow-wrap: normal;
   order: 1;
 }
-
 .learning-progress:has(.learning-detail-head) .global-competence-card h3 {
   font-size: $font-base;
   font-weight: 600;
@@ -672,7 +724,6 @@
   letter-spacing: 0;
   text-transform: none;
 }
-
 .learning-progress .learning-empty {
   font-size: $font-compact;
   font-weight: 400;
@@ -682,58 +733,47 @@
   color: $color-muted;
   margin: 35px 0;
 }
-
 .learning-progress .learning-detail-head p {
   margin: 0;
   color: $color-muted;
   order: 3;
   font-size: $font-sm;
 }
-
 /* --------------------------------------------------------------------------
    RESPONSIVE · tablet y móvil
    -------------------------------------------------------------------------- */
-
 @media (max-width: 700px) {
   .learning-progress {
     margin: 25px auto;
   }
-
   .learning-progress-head {
     grid-template-columns: 1fr;
     gap: 15px;
     margin-bottom: 35px;
   }
-
   .global-competence-grid,
   .learning-phase-grid {
     grid-template-columns: 1fr;
   }
-
   .global-competence-card {
     min-height: 200px;
   }
-
   .learning-detail-head {
     gap: 12px;
   }
-
   .learning-adventure-arrow {
     font-size: 0;
   }
-
   .learning-adventure-arrow::after {
     content: "→";
     font-size: $font-xl;
   }
 }
-
 @media (max-width: 1100px) {
   .global-competence-grid {
     margin-left: 250px;
   }
 }
-
 .progress-panel {
   width: 100%;
   padding: clamp(18px, 2.2vw, 30px);
@@ -742,7 +782,6 @@
   border-radius: 20px;
   box-shadow: 0 5px 22px $color-overlay;
 }
-
 .learning-progress {
   color: $color-text;
   display: grid;
@@ -755,32 +794,27 @@
   margin: 38px auto 60px;
   box-sizing: border-box;
 }
-
 .learning-progress>.learning-progress-head {
   grid-column: 1;
   grid-row: 2;
   min-width: 0;
   margin: 0;
 }
-
 .learning-progress>.learning-section[aria-labelledby="global-competences"] {
   grid-column: 2;
   grid-row: 2;
   min-width: 0;
   margin: 0;
 }
-
 .learning-progress>.learning-section[aria-labelledby="my-adventures"] {
   grid-column: 1 / -1;
   grid-row: 3;
   min-width: 0;
   margin: 28px 0 0;
 }
-
 .learning-progress>.learning-section[aria-labelledby="my-adventures"] .learning-section-heading {
   display: flex;
 }
-
 .learning-progress .global-competence-grid {
   display: flex;
   flex-direction: column;
@@ -788,30 +822,15 @@
   margin: 0;
   gap: 0;
 }
-
-.learning-progress .global-competence-card {
-  display: grid;
-
-  width: 100%;
-  min-height: 78px;
-  padding: 12px 0;
-  border: 0;
-  border-bottom: 1px solid $color-border;
-  border-radius: 0;
-  box-sizing: border-box;
-}
-
 .learning-progress .global-competence-card h3 {
   font-weight: 600;
   letter-spacing: normal;
   font-size: $font-base;
 }
-
 .learning-progress .global-competence-card p {
   margin: 0;
   font-size: $font-sm;
 }
-
 .learning-progress .global-percent {
   position: static;
   display: block;
@@ -824,14 +843,12 @@
   box-shadow: none;
   font-size: $font-compact;
 }
-
 .learning-progress .learning-adventures {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
   width: 100%;
 }
-
 .learning-progress .learning-adventure-card {
   display: flex;
   flex-direction: row;
@@ -843,125 +860,105 @@
   padding: 14px;
   box-sizing: border-box;
 }
-
 @media (max-width: 760px) {
-
   .learning-phase-grid,
   .learning-adventures {
     grid-template-columns: 1fr;
   }
-
   .learning-progress .learning-adventures {
     display: grid;
     gap: 15px;
   }
-
   .learning-progress .learning-adventure-card {
     width: 100%;
     min-width: 0;
   }
-
   .learning-progress .learning-phase-grid,
   .learning-progress .learning-adventures {
     grid-template-columns: 1fr;
   }
-
   .learning-progress .learning-detail-head h1 {
     font-size: $font-3xl;
   }
-
   .learning-progress .learning-section h2 {
     font-size: $font-xl;
   }
-
-  .learning-progress .learning-continue {
+  .learning-progress:not(:has(.learning-detail-head)) .learning-continue {
     width: 100%;
   }
-
   .learning-progress-head>div:first-child {
     min-height: 170px;
     padding: 0 0 0 145px;
   }
-
   .learning-progress-head>div:first-child::before {
     width: 130px;
     height: 165px;
   }
-
   .global-competence-grid {
     margin: 20px 0 45px;
     gap: 22px;
   }
-
   .global-competence-card {
     grid-template-columns: 90px minmax(0, 1fr) 45px;
     gap: 7px;
     min-height: 65px;
   }
-
   .global-competence-card p {
     display: none;
   }
-
   .global-competence-card .learning-meter {
-
     height: 42px;
   }
-
   .global-percent {
     width: 44px;
     height: 44px;
     font-size: $font-sm;
   }
-
   .learning-progress {
     display: block;
     width: min(100% - 32px, 600px);
     margin: 24px auto 40px;
   }
-
   .learning-progress>.learning-progress-head {
     margin-bottom: 24px;
   }
-
   .learning-progress>.learning-section[aria-labelledby="global-competences"] {
     margin-bottom: 36px;
   }
-
   .learning-progress .global-competence-grid {
     margin: 0;
   }
-
 }
-
 /* --------------------------------------------------------------------------
    COMPETENCIAS · barra de progreso y acción de IA debajo
    -------------------------------------------------------------------------- */
-
 .learning-progress .global-competence-card {
+  display: grid;
+  width: 100%;
+  min-height: 78px;
+  padding: 12px 0;
+  border: 0;
+  border-bottom: 1px solid $color-border;
+  border-radius: 0;
+  box-sizing: border-box;
   grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas:
-    "info percent"
+  grid-template-areas: "info percent"
     "meter meter"
     "action action";
   align-items: center;
   column-gap: 18px;
   row-gap: 10px;
   min-width: 0;
-  
 }
-
 .learning-progress .global-competence-card .competence-info {
   grid-area: info;
   min-width: 0;
 }
-
 .learning-progress .global-competence-card .global-percent {
   grid-area: percent;
   grid-column: auto;
   white-space: nowrap;
 }
-
 .learning-progress .global-competence-card .learning-meter {
   grid-area: meter;
   grid-column: 1 / -1;
@@ -970,10 +967,7 @@
   width: 100%;
   height: 6px;
   margin: 0;
-
-  
 }
-
 .learning-progress .global-competence-card .ai-area-button {
   grid-area: action;
   justify-self: end;
@@ -987,61 +981,71 @@
   line-height: 1.2;
   white-space: nowrap;
 }
-
 .learning-progress-head,
 .learning-progress-head>div:first-child {
   min-width: 0;
 }
-
 .learning-progress-head>div:first-child {
+  position: relative;
+  min-height: 250px;
+  padding: 20px 0 0 290px;
   overflow: hidden;
 }
-
 /* --------------------------------------------------------------------------
    RETO PERSONALIZADO CON IA · modal, estados y respuestas
+   Diseño centrado y coherente con la identidad visual de ERRONKA.
    -------------------------------------------------------------------------- */
-
 .ai-area-button {
-  margin-top: 12px;
   display: flex;
   align-items: center;
   justify-content: center;
+  margin-top: 12px;
 }
 
 .ai-modal-backdrop {
   position: fixed;
   inset: 0;
-  z-index: 3000;
+  z-index: 10000;
   display: grid;
   place-items: center;
+  overflow-y: auto;
   padding: 24px;
-  background: $color-overlay-strong;
-  backdrop-filter: blur(3px);
+  background: rgba(23, 23, 23, 0.42);
+  backdrop-filter: blur(5px);
 }
 
 .ai-modal {
   display: flex;
   flex-direction: column;
   gap: 0;
-  width: min(100%, 720px);
-  max-height: min(88vh, 820px);
+  width: min(100%, 900px);
+  max-height: calc(100vh - 48px);
+  max-height: calc(100dvh - 48px);
+  min-height: 0;
   overflow: hidden;
+  border: 1px solid $color-border;
+  border-radius: 22px;
   background: $color-white;
   color: $color-text;
-  border: 1px solid $color-border;
-  border-radius: 20px;
-  box-shadow: 0 24px 80px $color-overlay-strong;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+  font-family: inherit;
 }
 
+/* Cabecera: compacta, con cierre discreto a la derecha. */
 .ai-modal-header {
   display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 20px;
-  padding: 24px 28px 18px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 58px;
+  padding: 10px 20px;
   border-bottom: 1px solid $color-border;
-  direction: ltr;
+  text-align: center;
+}
+
+.ai-modal-header > div {
+  flex: 1;
+  min-width: 0;
 }
 
 .ai-modal-header .eyebrow {
@@ -1053,188 +1057,243 @@
 .ai-modal-header h2 {
   margin: 0 0 7px;
   font-size: $font-2xl;
-  line-height: 1.15;
+  line-height: 1.2;
+  text-align: center;
 }
 
 .ai-modal-area {
   display: inline-block;
   color: $color-muted;
   font-size: $font-compact;
-}
-
-.ai-modal-header>div {
-  flex: 1;
-  min-width: 0;
+  text-align: center;
 }
 
 .ai-modal-close {
-  order: 2;
+  display: flex;
   flex: 0 0 38px;
+  align-items: center;
+  justify-content: center;
   width: 38px;
   height: 38px;
   margin-left: auto;
   padding: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  border: 0;
+  border: 1px solid transparent;
   border-radius: 50%;
   background: $color-surface;
   color: $color-text;
+  font-family: inherit;
   font-size: $font-2xl;
   line-height: 1;
   cursor: pointer;
+  transition: background 0.2s ease;
 }
 
+.ai-modal-close:hover {
+  background: $color-border;
+}
+
+/* El scroll queda limitado al cuerpo del modal. */
 .ai-modal-body {
-  padding: 24px 28px;
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 34px 42px;
   overflow-y: auto;
-  min-height: 120px;
+  overscroll-behavior: contain;
+  font-family: inherit;
 }
 
+/* Estado de carga. */
 .ai-loading {
-  min-height: 230px;
   display: flex;
+  min-height: 230px;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
-  gap: 12px;
+  justify-content: center;
+  gap: 16px;
   text-align: center;
+}
+
+.ai-loading strong {
+  font-size: $font-xl;
+  font-weight: 600;
 }
 
 .ai-loading p {
   max-width: 430px;
   margin: 0;
   color: $color-muted;
-  line-height: 1.5;
+  line-height: 1.6;
+  text-align: center;
 }
 
 .ai-loading-spinner {
   width: 38px;
   height: 38px;
-  border: 4px solid $color-pink-soft;
-  border-top-color: $color-pink;
+  border: 4px solid $color-blue-soft;
+  border-top-color: $color-green;
   border-radius: 50%;
-  animation: ai-spin .8s linear infinite;
+  animation: ai-spin 0.8s linear infinite;
 }
 
 @keyframes ai-spin {
-  to {
-    transform: rotate(360deg);
-  }
+  to { transform: rotate(360deg); }
 }
 
+/* Error. */
 .ai-error-state {
-  display: grid;
-  justify-items: start;
-  gap: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
 }
 
 .ai-error-state p {
   margin: 0;
   color: $color-red;
+  text-align: center;
 }
 
+/* Enunciado y contexto. */
 .ai-challenge {
-  display: grid;
-  gap: 14px;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  text-align: center;
 }
 
 .ai-challenge h3,
 .ai-challenge h4,
 .ai-challenge p {
+  width: 100%;
   margin: 0;
+  text-align: center;
 }
 
 .ai-challenge h3 {
-  font-size: $font-xl;
+  font-size: $font-2xl;
+  font-weight: 600;
+  line-height: 1.35;
 }
 
 .ai-challenge h4 {
-  font-size: $font-lg;
-  line-height: 1.45;
+  font-size: $font-xl;
+  font-weight: 500;
+  line-height: 1.5;
 }
 
 .ai-context {
-  display: grid;
-  gap: 10px;
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
   color: $color-muted;
   line-height: 1.6;
-  min-width: 0;
+  text-align: center;
 }
 
 .ai-context p {
+  width: 100%;
+  max-width: 760px;
   margin: 0;
+  text-align: center;
 }
 
+/* Tabla de datos. */
 .ai-context-table-wrap {
   width: 100%;
   overflow-x: auto;
   border: 1px solid $color-border;
-  border-radius: 10px;
+  border-radius: 13px;
+  background: $color-white;
 }
 
 .ai-context-table {
   width: 100%;
-  border-collapse: collapse;
   min-width: 360px;
+  border-collapse: collapse;
   font: inherit;
   font-size: $font-compact;
+  text-align: center;
 }
 
 .ai-context-table th {
   background: $color-surface;
   color: $color-text;
   font-weight: 700;
-  text-align: left;
+  text-align: center;
 }
 
 .ai-context-table th,
 .ai-context-table td {
-  padding: 10px 12px;
+  padding: 13px 16px;
   border-bottom: 1px solid $color-border;
+  text-align: center;
 }
 
 .ai-context-table tbody tr:last-child td {
   border-bottom: 0;
 }
 
+/* Opciones de respuesta. */
 .ai-options {
   display: grid;
-  gap: 9px;
-  font-size: $font-sm;
-  font-family: "DM Sans";
+  width: 100%;
+  gap: 12px;
+  font-family: inherit;
+  font-size: $font-base;
 }
 
 .ai-options button {
+  position: relative;
   display: flex;
-  gap: 12px;
-  align-items: flex-start;
-  text-align: left;
+  align-items: center;
+  justify-content: center;
   width: 100%;
-  padding: 13px 15px;
+  min-height: 62px;
+  padding: 14px 52px;
   border: 1px solid $color-border;
-  border-radius: 11px;
+  border-radius: 13px;
   background: $color-white;
   color: $color-text;
   font: inherit;
-  line-height: 1.45;
+  line-height: 1.5;
+  text-align: center;
   cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.ai-options button:hover:not(:disabled) {
+  border-color: $color-lime-dark;
+  background: #fbfdf3;
 }
 
 .ai-options button span {
+  position: absolute;
+  top: 50%;
+  left: 15px;
   display: grid;
+  width: 30px;
+  height: 30px;
   place-items: center;
-  flex: 0 0 25px;
-  height: 25px;
-  border-radius: 7px;
+  transform: translateY(-50%);
+  border-radius: 9px;
   background: $color-surface;
-  font-weight: 800;
+  color: $color-text;
+  font-weight: 700;
 }
 
 .ai-options button.selected {
-  border-color: $color-pink;
-  background: $color-pink-soft;
+  border-color: $color-lime-dark;
+  background: #f0facb;
+}
+
+.ai-options button.selected span {
+  background: $color-lime;
 }
 
 .ai-options button.correct {
@@ -1252,30 +1311,71 @@
   opacity: 1;
 }
 
+/* Acción principal. */
 .ai-check {
-  justify-self: start;
-  margin-top: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+  min-width: 220px;
+  min-height: 50px;
+  margin: 8px auto 0;
+  padding: 13px 28px;
+  border: 0;
+  border-radius: 12px;
+  background: $color-lime;
+  color: $color-text;
+  font-family: inherit;
+  font-size: $font-base;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
+.ai-check:hover:not(:disabled) {
+  background: $color-lime-dark;
+  transform: translateY(-2px);
+}
+
+.ai-check:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+/* Feedback de la respuesta. */
 .ai-feedback {
-  display: grid;
-  gap: 8px;
-  padding: 15px;
-  border-radius: 11px;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 22px;
+  border: 1px solid $color-green-soft;
+  border-radius: 14px;
   background: $color-green-soft;
-  line-height: 1.5;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.ai-feedback strong {
+  font-size: $font-xl;
+  font-weight: 700;
 }
 
 .ai-feedback p {
+  max-width: 700px;
   margin: 0;
+  text-align: center;
 }
 
+/* Pie opcional, si la plantilla lo utiliza. */
 .ai-modal-footer {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: center;
   gap: 18px;
-  padding: 16px 28px 22px;
+  padding: 18px 28px 24px;
   border-top: 1px solid $color-border;
 }
 
@@ -1285,51 +1385,82 @@
   color: $color-muted;
   font-size: $font-sm;
   line-height: 1.45;
+  text-align: center;
 }
 
 .ai-modal-done {
   flex: 0 0 auto;
-  padding: 11px 16px;
+  padding: 12px 24px;
   border: 0;
-  border-radius: 9px;
-  background: $color-pink;
+  border-radius: 12px;
+  background: $color-lime;
   color: $color-text;
-  font-size: $font-sm;
+  font-family: inherit;
+  font-size: $font-base;
   font-weight: 700;
+  cursor: pointer;
 }
 
 @media (max-width: 560px) {
   .ai-modal-backdrop {
     padding: 10px;
-    align-items: end;
   }
 
   .ai-modal {
     width: 100%;
-    max-height: 94dvh;
-    border-radius: 18px 18px 12px 12px;
+    max-height: calc(100vh - 20px);
+    max-height: calc(100dvh - 20px);
+    border-radius: 17px;
   }
 
   .ai-modal-header {
-    padding: 20px 18px 15px;
+    min-height: 52px;
+    padding: 7px 12px;
   }
 
   .ai-modal-body {
-    padding: 20px 18px;
+    padding: 24px 17px;
+  }
+
+  .ai-challenge {
+    gap: 17px;
+  }
+
+  .ai-challenge h3 {
+    font-size: $font-xl;
+  }
+
+  .ai-challenge h4 {
+    font-size: $font-lg;
+  }
+
+  .ai-options button {
+    min-height: 56px;
+    padding: 12px 42px;
+    font-size: $font-base;
+  }
+
+  .ai-options button span {
+    left: 10px;
+    width: 27px;
+    height: 27px;
+  }
+
+  .ai-check {
+    width: 100%;
   }
 
   .ai-modal-footer {
-    align-items: stretch;
+    align-items: center;
     flex-direction: column;
-    padding: 14px 18px 18px;
+    padding: 16px;
   }
 
   .ai-modal-footer p {
     max-width: none;
   }
 
-  .ai-modal-done,
-  .ai-check {
+  .ai-modal-done {
     width: 100%;
   }
 

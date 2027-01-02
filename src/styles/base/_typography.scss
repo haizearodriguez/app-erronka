@@ -1,5 +1,4 @@
 /* Fuentes y tipografía global. */
-
 @font-face {
   font-family: "FF Providence Sans";
   src: url("../../assets/fonts/ff-providence-sans-regular.woff2") format("woff2");
@@ -7,7 +6,6 @@
   font-weight: 400;
   font-display: swap;
 }
-
 @font-face {
   font-family: "FF Providence Sans";
   src: url("../../assets/fonts/ff-providence-sans-bold.woff2") format("woff2");
@@ -15,8 +13,7 @@
   font-weight: 700;
   font-display: swap;
 }
-
-body, button, input, textarea, select, p, footer, strong, h2, h3, span, small, h4, th, tr{
+body, button, input, textarea, select, p, footer, strong, h2, h3, span, small, h4, th, tr {
   font-family: "DM Sans";
   color: var(--pdf-ink);
 }

@@ -116,118 +116,13 @@ interface AreaMetric {
                 (click)="generateChallenge(metric.key)"
               >
                 {{ aiLoading && selectedArea === metric.key
-                  ? (prefs.lang() === 'eu' ? 'Erronka sortzen…' : 'Generando reto…')
-                  : (prefs.lang() === 'eu' ? 'Praktikatu IArekin' : 'Practicar con IA') }}
+                  ? (i18n.t('aiGeneratingShort'))
+                  : (i18n.t('practiceWithAI')) }}
               </button>
             </article>
 
           </div>
         </section>
-
-        <!-- MODAL DE RETO PERSONALIZADO CON IA -->
-        <div
-          class="ai-modal-backdrop"
-          *ngIf="aiModalOpen"
-          role="presentation"
-          (click)="closeAIModal()"
-          (keydown.escape)="closeAIModal()"
-        >
-          <section
-            class="ai-modal"
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="ai-modal-title"
-            [attr.aria-busy]="aiLoading"
-            (click)="$event.stopPropagation()"
-          >
-            <header class="ai-modal-header">
-              <button
-                type="button"
-                class="ai-modal-close"
-                [attr.aria-label]="prefs.lang() === 'eu' ? 'Itxi' : 'Cerrar'"
-                (click)="closeAIModal()"
-              >×</button>
-            </header>
-
-            <div class="ai-modal-body">
-              <div class="ai-loading" *ngIf="aiLoading" role="status">
-                <span class="ai-loading-spinner" aria-hidden="true"></span>
-                <strong>{{ prefs.lang() === 'eu' ? 'Zure erronka prestatzen…' : 'Estamos preparando tu reto…' }}</strong>
-                <p>{{ prefs.lang() === 'eu' ? 'Zure aurrerapenaren arabera egokitutako jarduera sortzen ari gara.' : 'La IA está creando una actividad adaptada a tu progreso.' }}</p>
-              </div>
-
-              <div class="ai-error-state" *ngIf="aiError" role="alert">
-                <p>{{ aiError }}</p>
-                <button
-                  type="button"
-                  class="learning-continue"
-                  [disabled]="aiLoading || !selectedArea"
-                  (click)="generateChallenge(selectedArea!)"
-                >{{ prefs.lang() === 'eu' ? 'Berriro saiatu' : 'Volver a intentarlo' }}</button>
-              </div>
-
-              <article class="ai-challenge" *ngIf="aiChallenge as challenge">
-                <h3>{{ challenge.title }}</h3>
-                <div class="ai-context">
-                  <ng-container *ngFor="let block of contextBlocks">
-                    <p *ngIf="block.text">{{ block.text }}</p>
-                    <div class="ai-context-table-wrap" *ngIf="block.headers && block.rows">
-                      <table class="ai-context-table">
-                        <thead>
-                          <tr><th *ngFor="let heading of block.headers">{{ heading }}</th></tr>
-                        </thead>
-                        <tbody>
-                          <tr *ngFor="let row of block.rows">
-                            <td *ngFor="let cell of row">{{ cell }}</td>
-                          </tr>
-                        </tbody>
-                      </table>
-                    </div>
-                  </ng-container>
-                </div>
-                <h3>{{ challenge.question }}</h3>
-
-                <div class="ai-options">
-                  <button
-                    *ngFor="let option of challenge.options; let i = index"
-                    type="button"
-                    [disabled]="aiSubmitted"
-                    [class.selected]="aiSelected === i"
-                    [class.correct]="aiSubmitted && i === challenge.answerIndex"
-                    [class.incorrect]="aiSubmitted && aiSelected === i && i !== challenge.answerIndex"
-                    [attr.aria-pressed]="aiSelected === i"
-                    (click)="aiSelected = i"
-                  >
-                    <span>{{ ['A', 'B', 'C', 'D'][i] }}</span>
-                    {{ option }}
-                  </button>
-                </div>
-
-                <button
-                  type="button"
-                  class="learning-continue ai-check"
-                  [disabled]="aiSelected === null || aiSubmitted"
-                  (click)="checkAIAnswer()"
-                >
-                  {{ prefs.lang() === 'eu' ? 'Erantzuna egiaztatu' : 'Comprobar respuesta' }}
-                </button>
-
-                <div class="ai-feedback" *ngIf="aiSubmitted" role="status">
-                  <strong>
-                    {{ aiSelected === challenge.answerIndex
-                      ? (prefs.lang() === 'eu' ? 'Oso ondo!' : '¡Muy bien!')
-                      : (prefs.lang() === 'eu' ? 'Berrikusi azalpena' : 'Vamos a revisar la explicación') }}
-                  </strong>
-                  <p>{{ challenge.explanation }}</p>
-                  <p *ngIf="challenge.hint">
-                    <b>{{ prefs.lang() === 'eu' ? 'Gogoratu:' : 'Recuerda:' }}</b>
-                    {{ challenge.hint }}
-                  </p>
-                </div>
-              </article>
-            </div>
-          </section>
-        </div>
 
         <!-- MIS AVENTURAS -->
         <section
@@ -389,17 +284,69 @@ interface AreaMetric {
           </section>
 
           <!-- Continuar -->
-          <button
-            type="button"
-            class="learning-continue"
-            (click)="resume.emit(saved)"
+          <!-- Acciones de la aventura -->
+          <div class="learning-detail-actions">
+
+            <button
+              type="button"
+              class="learning-delete"
+              (click)="deleteModalOpen = true"
+            >
+              {{ i18n.t('deleteAdventure') }}
+            </button>
+
+            <button
+              type="button"
+              class="learning-continue"
+              (click)="resume.emit(saved)"
+            >
+              {{
+                saved.answers.length === 12
+                  ? i18n.t('reviewAdventure')
+                  : i18n.t('continueAdventure')
+              }}
+            </button>
+
+          </div>
+
+          <div
+            class="delete-modal-backdrop"
+            *ngIf="deleteModalOpen"
+            role="presentation"
           >
-            {{
-              saved.answers.length === 12
-                ? i18n.t('reviewAdventure')
-                : i18n.t('continueAdventure')
-            }}
-          </button>
+            <section
+              class="delete-modal"
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="delete-modal-title"
+              aria-describedby="delete-modal-description"
+            >
+              <h2 id="delete-modal-title">
+                {{ i18n.t('deleteAdventureTitle') }}
+              </h2>
+
+              <p id="delete-modal-description">
+                {{ i18n.t('deleteAdventureMessage') }}
+              </p>
+
+              <div class="delete-modal-actions">
+                <button
+                  type="button"
+                  class="delete-modal-cancel"
+                  (click)="deleteModalOpen = false"
+                >
+                  {{ i18n.t('cancelDelete') }}
+                </button>
+                <button
+                  type="button"
+                  class="delete-modal-confirm"
+                  (click)="confirmDeleteAdventure()"
+                >
+                  {{ i18n.t('confirmDelete') }}
+                </button>
+              </div>
+            </section>
+          </div>
 
         </ng-container>
 
@@ -412,6 +359,111 @@ interface AreaMetric {
       </ng-template>
 
     </section>
+
+        <!-- MODAL DE RETO PERSONALIZADO CON IA -->
+        <div
+          class="ai-modal-backdrop"
+          *ngIf="aiModalOpen"
+          role="presentation"
+          (click)="closeAIModal()"
+          (keydown.escape)="closeAIModal()"
+        >
+          <section
+            class="ai-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="ai-modal-title"
+            [attr.aria-busy]="aiLoading"
+            (click)="$event.stopPropagation()"
+          >
+            <header class="ai-modal-header">
+              <button
+                type="button"
+                class="ai-modal-close"
+                [attr.aria-label]="i18n.t('close')"
+                (click)="closeAIModal()"
+              >×</button>
+            </header>
+
+            <div class="ai-modal-body">
+              <div class="ai-loading" *ngIf="aiLoading" role="status">
+                <span class="ai-loading-spinner" aria-hidden="true"></span>
+                <strong>{{ i18n.t('aiPreparing') }}</strong>
+                <p>{{ i18n.t('aiPreparingDescription') }}</p>
+              </div>
+
+              <div class="ai-error-state" *ngIf="aiError" role="alert">
+                <p>{{ aiError }}</p>
+                <button
+                  type="button"
+                  class="learning-continue"
+                  [disabled]="aiLoading || !selectedArea"
+                  (click)="generateChallenge(selectedArea!)"
+                >{{ i18n.t('tryAgain') }}</button>
+              </div>
+
+              <article class="ai-challenge" *ngIf="aiChallenge as challenge">
+                <h3>{{ challenge.title }}</h3>
+                <div class="ai-context">
+                  <ng-container *ngFor="let block of contextBlocks">
+                    <p *ngIf="block.text">{{ block.text }}</p>
+                    <div class="ai-context-table-wrap" *ngIf="block.headers && block.rows">
+                      <table class="ai-context-table">
+                        <thead>
+                          <tr><th *ngFor="let heading of block.headers">{{ heading }}</th></tr>
+                        </thead>
+                        <tbody>
+                          <tr *ngFor="let row of block.rows">
+                            <td *ngFor="let cell of row">{{ cell }}</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </ng-container>
+                </div>
+                <h3>{{ challenge.question }}</h3>
+
+                <div class="ai-options">
+                  <button
+                    *ngFor="let option of challenge.options; let i = index"
+                    type="button"
+                    [disabled]="aiSubmitted"
+                    [class.selected]="aiSelected === i"
+                    [class.correct]="aiSubmitted && i === challenge.answerIndex"
+                    [class.incorrect]="aiSubmitted && aiSelected === i && i !== challenge.answerIndex"
+                    [attr.aria-pressed]="aiSelected === i"
+                    (click)="aiSelected = i"
+                  >
+                    <span>{{ ['A', 'B', 'C', 'D'][i] }}</span>
+                    {{ option }}
+                  </button>
+                </div>
+
+                <button
+                  type="button"
+                  class="learning-continue ai-check"
+                  [disabled]="aiSelected === null || aiSubmitted"
+                  (click)="checkAIAnswer()"
+                >
+                  {{ i18n.t('checkAnswer') }}
+                </button>
+
+                <div class="ai-feedback" *ngIf="aiSubmitted" role="status">
+                  <strong>
+                    {{ aiSelected === challenge.answerIndex
+                      ? (i18n.t('wellDone'))
+                      : (i18n.t('reviewExplanation')) }}
+                  </strong>
+                  <p>{{ challenge.explanation }}</p>
+                  <p *ngIf="challenge.hint">
+                    <b>{{ i18n.t('remember') }}</b>
+                    {{ challenge.hint }}
+                  </p>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
   `,
 })
 export class ProgressPage {
@@ -431,6 +483,7 @@ export class ProgressPage {
   aiSelected: number | null = null;
   aiSubmitted = false;
   private readonly ai = inject(AiChallengeService);
+  deleteModalOpen = false;
 
   get selectedAreaName(): string {
     return this.areas.find((area) => area.key === this.selectedArea)?.name || "";
@@ -568,9 +621,7 @@ export class ProgressPage {
 
         this.aiError = detail
           ? `Error de Groq: ${detail}`
-          : this.prefs.lang() === "eu"
-            ? "Ezin izan da erronka sortu. Saiatu berriro geroago."
-            : "No se ha podido generar el reto. Inténtalo de nuevo más tarde.";
+          : this.i18n.t('aiGenerationError');
     }  finally {
       this.aiLoading = false;
     }
@@ -791,5 +842,13 @@ export class ProgressPage {
 
   adventureMetrics(s: Save): AreaMetric[] {
     return this.calculate([s]);
+  }
+
+  confirmDeleteAdventure(): void {
+    if (!this.selected) return;
+
+    this.progress.clear(this.selected, this.prefs.grade());
+    this.deleteModalOpen = false;
+    this.selected = null;
   }
 }

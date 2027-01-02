@@ -1,12 +1,9 @@
 @use "variables" as *;
-
 /* Contenedores y comportamiento global de la aplicación. */
-
-html, body, ion-app, ion-content{
+html, body, ion-app, ion-content {
   background: $color-white;
 }
-
-.site{
+.site {
   width: 100%;
   min-height: 100%;
   max-width: 1500px;

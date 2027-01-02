@@ -1,18 +1,14 @@
 @use "../base/variables" as *;
-
 /* Estilos de la página: Recursos. */
-
 .resource-plazas, .resource-aire, .resource-trafico, .resource-juventud {
   background: transparent;
 }
-
 .pdf-resources {
   position: relative;
   min-height: 570px;
   max-width: 1250px;
   margin: 35px auto 55px;
 }
-
 .resource-card {
   position: relative;
   display: flex;
@@ -23,23 +19,18 @@
   color: $color-text;
   background: transparent;
 }
-
 .resource-card:nth-child(1) {
   margin-top: 145px;
 }
-
 .resource-card:nth-child(2) {
   margin-top: 350px;
 }
-
 .resource-card:nth-child(3) {
   margin-top: 95px;
 }
-
 .resource-card:nth-child(4) {
   margin-top: 295px;
 }
-
 .resource-card h1, .resource-card h2 {
   margin: 0;
   font-family: var(--pdf-hand);
@@ -47,13 +38,11 @@
   font-weight: 700;
   line-height: 1.05;
 }
-
 .resource-card p {
   margin-top: 12px;
   font-size: $font-compact;
   line-height: 1.4;
 }
-
 .resource-card a {
   position: absolute;
   right: 2px;
@@ -63,7 +52,6 @@
   text-decoration: none;
   color: $color-text;
 }
-
 .resources-plant {
   position: absolute;
   z-index: 0;
@@ -74,7 +62,6 @@
   object-fit: contain;
   pointer-events: none;
 }
-
 .resources-flowers {
   position: absolute;
   z-index: 0;
@@ -84,7 +71,6 @@
   height: 155px;
   object-fit: contain;
 }
-
 .resources-grid {
   position: relative;
   display: grid;
@@ -94,24 +80,25 @@
   min-height: 500px;
   z-index: 1;
 }
-
-@media (max-width: 760px) {.resources-grid {
+@media (max-width: 760px) {
+  .resources-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 15px;
   }
-.resources-grid > .resource-card {
+  .resources-grid > .resource-card {
     min-height: 145px;
     margin-top: 0;
   }
-.resources-plant {
+  .resources-plant {
     width: 85px;
     height: 105px;
     left: 42%;
     top: 80px;
   }
-.resources-flowers {
+  .resources-flowers {
     width: 85px;
     height: 110px;
     right: 0;
     bottom: 80px;
-  }}
+  }
+}

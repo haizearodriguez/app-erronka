@@ -1,10 +1,8 @@
 @use "../base/variables" as *;
-
 /* =====================================================
    ERRONKA · AVENTURA
    Estructura: cabecera / evidencias + conversación / feedback
    ===================================================== */
-
 .investigation-screen {
   --adventure-green: #{$color-green};
   --adventure-green-light: #{$color-green-soft};
@@ -12,7 +10,6 @@
   --adventure-ink: #{$color-text};
   --adventure-muted: #{$color-muted};
   --adventure-line: #{$color-border};
-
   box-sizing: border-box;
   display: grid;
   grid-template-rows: auto minmax(0, 1fr) auto;
@@ -22,7 +19,6 @@
   margin: 0 auto;
   color: $color-text;
 }
-
 /* Cabecera */
 .investigation-top {
   display: grid !important;
@@ -39,19 +35,16 @@
   gap: 5px;
   min-width: 0;
 }
-
 .investigation-title strong {
   font-family: var(--pdf-hand);
   font-size: $font-2xl;
   font-weight: 400;
   line-height: 1.2;
 }
-
 .investigation-title span {
   color: $color-muted;
   font-size: $font-compact;
 }
-
 .lesson-progress {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -60,7 +53,6 @@
   min-width: 0;
   width: 100%;
 }
-
 .lesson-progress p {
   grid-column: 1;
   grid-row: 1;
@@ -69,7 +61,6 @@
   font-size: $font-base;
   font-weight: 600;
 }
-
 .lesson-progress strong {
   grid-column: 2;
   grid-row: 1;
@@ -77,7 +68,6 @@
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
-
 .lesson-bar {
   grid-column: 1 / -1;
   grid-row: 2;
@@ -88,7 +78,6 @@
   border-radius: 999px;
   background: $color-border;
 }
-
 .lesson-bar span {
   display: block;
   height: 100%;
@@ -96,7 +85,6 @@
   background: $color-green;
   transition: width 0.3s ease;
 }
-
 .finish-link,
 .chat-actions .lesson-btn,
 .investigation-actions .lesson-btn {
@@ -114,25 +102,21 @@
   cursor: pointer;
   transition: background 0.2s ease, transform 0.2s ease;
 }
-
 .finish-link {
   min-width: 140px;
 }
-
 .finish-link:hover,
 .chat-actions .lesson-btn:hover:not(:disabled),
 .investigation-actions .lesson-btn:hover:not(:disabled) {
   background: $color-lime-dark;
   transform: translateY(-1px);
 }
-
 .finish-link:focus-visible,
 .chat-actions .lesson-btn:focus-visible,
 .investigation-actions .lesson-btn:focus-visible {
   outline: 2px solid $color-green;
   outline-offset: 3px;
 }
-
 /* Cuerpo principal */
 .investigation-body {
   display: grid;
@@ -142,7 +126,6 @@
   min-width: 0;
   min-height: 0;
 }
-
 /* Evidencias */
 .investigation-evidence {
   box-sizing: border-box;
@@ -158,7 +141,6 @@
   scrollbar-width: thin;
   scrollbar-color: $color-green-soft transparent;
 }
-
 .evidence-head {
   display: flex;
   align-items: center;
@@ -166,18 +148,15 @@
   gap: 12px;
   padding: 2px 3px 12px;
 }
-
 .evidence-head h2 {
   margin: 0;
   color: $color-white;
   font-size: $font-lg;
   font-weight: 700;
 }
-
 .evidence-close {
   display: none;
 }
-
 .evidence-sheet {
   box-sizing: border-box;
   width: 100%;
@@ -186,14 +165,12 @@
   border-radius: 12px;
   background: $color-white;
 }
-
 .evidence-sheet h3 {
   margin: 0 0 12px;
   color: $color-muted;
   font-size: $font-compact;
   font-weight: 500;
 }
-
 .evidence-row {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -210,13 +187,11 @@
   font-size: $font-compact;
   line-height: 1.4;
 }
-
 .evidence-row span {
   min-width: 0;
   color: $color-text;
   overflow-wrap: anywhere;
 }
-
 .evidence-row strong {
   color: $color-text;
   text-align: right;
@@ -224,7 +199,6 @@
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
-
 .evidence-sheet a {
   display: inline-block;
   margin-top: 12px;
@@ -233,7 +207,6 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-
 /* Conversación */
 .investigation-chat {
   box-sizing: border-box;
@@ -249,7 +222,6 @@
   scrollbar-width: thin;
   scrollbar-color: $color-border transparent;
 }
-
 .investigation-chat .chat-line {
   display: flex;
   align-items: flex-start;
@@ -257,7 +229,6 @@
   min-width: 0;
   margin: 0 0 14px;
 }
-
 .investigation-chat .chat-avatar {
   flex: 0 0 38px;
   width: 38px;
@@ -267,7 +238,6 @@
   border-radius: 50%;
   background: transparent;
 }
-
 .investigation-chat .chat-message-body {
   flex: 1;
   min-width: 0;
@@ -279,38 +249,31 @@
   color: $color-text;
   overflow-wrap: anywhere;
 }
-
 .investigation-chat .chat-message-body strong {
   display: block;
   margin-bottom: 5px;
   font-size: $font-compact;
   font-weight: 700;
 }
-
 .investigation-chat .chat-message-body p {
   margin: 0;
   font-size: $font-base;
   line-height: 1.55;
 }
-
 .investigation-chat .chat-line.speaker-ane .chat-message-body {
   background: $color-white;
 }
-
 .investigation-chat .chat-line.speaker-mikel .chat-message-body {
   background: $color-surface;
 }
-
 .investigation-chat .chat-line.speaker-student {
   justify-content: flex-end;
 }
-
 .investigation-chat .chat-line.speaker-student .chat-message-body {
   flex: 0 1 82%;
   border-color: transparent;
   background: $color-blue-soft;
 }
-
 /* Pregunta y respuestas */
 .investigation-chat .investigation-question {
   margin: 18px 0 16px;
@@ -319,14 +282,12 @@
   background: $color-blue;
   color: $color-white;
 }
-
 .lesson-options {
   display: flex;
   flex-direction: column;
   gap: 9px;
   margin-top: 18px;
 }
-
 .lesson-option {
   display: flex;
   align-items: center;
@@ -345,27 +306,22 @@
   cursor: pointer;
   transition: background 0.2s ease, border-color 0.2s ease;
 }
-
 .lesson-option:hover:not(:disabled),
 .lesson-option.selected {
   border-color: $color-lime-dark;
   background: $color-pink-soft;
 }
-
 .lesson-option:disabled {
   cursor: default;
 }
-
 .lesson-option.correct {
   border-color: $color-green;
   background: $color-green-soft;
 }
-
 .lesson-option.wrong {
   border-color: $color-coral;
   background: $color-red-soft;
 }
-
 .lesson-letter {
   display: grid;
   flex: 0 0 28px;
@@ -378,7 +334,6 @@
   font-size: $font-sm;
   font-weight: 700;
 }
-
 /* Acciones de conversación */
 .chat-actions,
 .question-actions,
@@ -392,18 +347,15 @@
   padding-top: 14px;
   border-top: 1px solid $color-overlay-light;
 }
-
 .chat-actions .lesson-btn {
   min-width: 135px;
 }
-
 .chat-actions .lesson-btn:disabled {
   background: $color-border;
   color: $color-muted;
   cursor: not-allowed;
   transform: none;
 }
-
 /* Pistas en árabe */
 .arabic-hint-panel {
   margin-top: 14px;
@@ -413,20 +365,17 @@
   background: $color-blue-soft;
   color: $color-blue-dark;
 }
-
 .arabic-hint-item + .arabic-hint-item {
   margin-top: 12px;
   padding-top: 12px;
   border-top: 1px solid $color-border;
 }
-
 .arabic-hint-label {
   margin: 0 0 8px;
   color: $color-blue-dark;
   font-size: $font-sm;
   font-weight: 700;
 }
-
 .arabic-hint-text {
   margin: 0;
   direction: rtl;
@@ -435,7 +384,6 @@
   font-size: $font-lg;
   line-height: 1.8;
 }
-
 /* Resultados */
 .result-card {
   width: min(100%, 680px);
@@ -447,29 +395,24 @@
   color: $color-text;
   line-height: 1.55;
 }
-
 .result-card h2 {
   margin: 0 0 14px;
   font-size: $font-2xl;
 }
-
 .result-card p {
   margin: 9px 0;
   font-size: $font-base;
   line-height: 1.5;
 }
-
 .result-actions {
   justify-content: center;
   border-color: $color-overlay;
 }
-
 /* Pie de retroalimentación */
 .investigation-actions .show-evidence,
 .lesson-feedback:empty {
   display: none;
 }
-
 .investigation-actions.lesson-footer {
   display: flex;
   align-items: center;
@@ -481,7 +424,6 @@
   border-top: 1px solid $color-border;
   background: $color-white;
 }
-
 .lesson-feedback {
   display: flex;
   flex: 1;
@@ -490,19 +432,15 @@
   font-size: $font-compact;
   line-height: 1.5;
 }
-
 .lesson-feedback strong {
   font-weight: 700;
 }
-
 .investigation-actions.lesson-footer.ok {
   background: $color-green-soft;
 }
-
 .investigation-actions.lesson-footer.ko {
   background: $color-red-soft;
 }
-
 /* Modal de reanudación */
 .resume-overlay {
   position: fixed;
@@ -515,7 +453,6 @@
   background: $color-overlay-strong;
   backdrop-filter: blur(2px);
 }
-
 .resume-dialog {
   box-sizing: border-box;
   display: flex;
@@ -533,7 +470,6 @@
   text-align: center;
   box-shadow: 0 15px 45px $color-overlay;
 }
-
 .resume-dialog h2 {
   width: 100%;
   margin: 0;
@@ -541,7 +477,6 @@
   font-weight: 700;
   line-height: 1.3;
 }
-
 .resume-description {
   max-width: 320px;
   margin: 0;
@@ -549,14 +484,12 @@
   font-size: $font-compact;
   line-height: 1.6;
 }
-
 .resume-progress {
   margin: 2px 0 8px;
   color: $color-green;
   font-size: $font-sm;
   font-weight: 600;
 }
-
 .resume-actions {
   display: flex;
   flex-direction: column;
@@ -564,7 +497,6 @@
   gap: 10px;
   width: 100%;
 }
-
 .resume-actions button {
   box-sizing: border-box;
   width: 100%;
@@ -576,58 +508,47 @@
   cursor: pointer;
   transition: background 0.2s ease, transform 0.2s ease;
 }
-
 .resume-main {
   border: 0;
   background: $color-lime;
   color: $color-text;
 }
-
 .resume-main:hover {
   background: $color-lime-dark;
   transform: translateY(-1px);
 }
-
 .resume-second {
   border: 1px solid $color-border;
   background: $color-white;
   color: $color-text;
 }
-
 .resume-second:hover {
   background: $color-surface;
 }
-
 /* Adaptación a tablet y móvil */
 @media (max-width: 900px) {
   .investigation-screen {
     width: min(100% - 32px, 760px);
     min-height: calc(100dvh - 130px);
   }
-
   .investigation-top {
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 14px 18px;
   }
-
   .investigation-title {
     grid-column: 1 / -1;
   }
-
   .lesson-progress {
     grid-column: 1;
   }
-
   .finish-link {
     grid-column: 2;
   }
-
   .investigation-body {
     grid-template-columns: minmax(230px, 0.8fr) minmax(0, 1.6fr);
     gap: 36px;
   }
 }
-
 @media (max-width: 680px) {
   .investigation-screen {
     display: flex;
@@ -636,26 +557,21 @@
     width: calc(100% - 28px);
     min-height: 0;
   }
-
   .investigation-top {
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 12px;
     padding-top: 12px;
   }
-
   .investigation-title {
     grid-column: 1 / -1;
   }
-
   .investigation-title strong {
     font-size: $font-xl;
   }
-
   .lesson-progress {
     grid-column: 1 / -1;
     grid-row: 2;
   }
-
   .finish-link {
     grid-column: 2;
     grid-row: 1;
@@ -663,12 +579,10 @@
     min-height: 40px;
     padding: 8px 14px;
   }
-
   .investigation-body {
     display: block;
     overflow: visible;
   }
-
   .investigation-evidence {
     display: none;
     position: fixed;
@@ -683,11 +597,9 @@
     border-radius: 18px 18px 0 0;
     box-shadow: 0 -12px 40px $color-overlay-strong;
   }
-
   .investigation-evidence.open {
     display: flex;
   }
-
   .evidence-close {
     display: inline-flex;
     align-items: center;
@@ -699,46 +611,37 @@
     background: $color-white;
     color: $color-text;
   }
-
   .investigation-chat {
     height: auto;
     max-height: none;
     overflow: visible;
     padding: 0 0 12px;
   }
-
   .investigation-chat .chat-message-body {
     padding: 11px 13px;
   }
-
   .investigation-chat .chat-line.speaker-student .chat-message-body {
     flex-basis: 90%;
   }
-
   .investigation-chat .investigation-question {
     margin: 14px 0;
     padding: 14px;
   }
-
   .lesson-option {
     min-height: 48px;
     padding: 10px 11px;
     font-size: $font-compact;
   }
-
   .question-actions {
     justify-content: stretch;
   }
-
   .question-actions .lesson-btn {
     flex: 1 1 140px;
     min-width: 0;
   }
-
   .investigation-actions.lesson-footer {
     flex-wrap: wrap;
   }
-
   .investigation-actions .show-evidence {
     display: inline-flex;
     align-items: center;
@@ -749,17 +652,14 @@
     font-size: $font-compact;
     font-weight: 700;
   }
-
   .lesson-feedback {
     flex-basis: 100%;
     order: -1;
   }
-
   .result-card {
     width: 100%;
     padding: 18px;
   }
-
   .resume-dialog {
     max-width: 360px;
     padding: 28px 22px 24px;
