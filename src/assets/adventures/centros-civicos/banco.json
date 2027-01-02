@@ -1,12 +1,12 @@
 {
   "schema": "erronka.question-bank.v1",
-  "estado": "BORRADOR_REVISAR_DIDACTICA_EUSKERA",
+  "estado": "revisado",
   "aventura": "plazas",
   "titulo": {
     "es": "El misterio de las plazas",
     "eu": "Plazen misterioa"
   },
-  "fuente": "Modelo inscripciones_centros_civicos.json",
+  "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml",
   "advertencias": [
     "No hay observaciones de 2026 en el archivo.",
     "El año 2020 no contiene cifras y se excluye de los registros.",
@@ -33,7 +33,7 @@
         "plazas_pagadas": 14278,
         "plazas_libres": 10536
       },
-      "fuente": "Modelo inscripciones_centros_civicos.json"
+      "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2007": {
       "anio": 2007,
@@ -50,7 +50,7 @@
         "plazas_pagadas": 15300,
         "plazas_libres": 10470
       },
-      "fuente": "Modelo inscripciones_centros_civicos.json"
+      "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2009": {
       "anio": 2009,
@@ -67,7 +67,7 @@
         "plazas_pagadas": 15590,
         "plazas_libres": 10135
       },
-      "fuente": "Modelo inscripciones_centros_civicos.json"
+      "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2011": {
       "anio": 2011,
@@ -84,7 +84,7 @@
         "plazas_pagadas": 18540,
         "plazas_libres": 12032
       },
-      "fuente": "Modelo inscripciones_centros_civicos.json"
+      "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2013": {
       "anio": 2013,
@@ -101,7 +101,7 @@
         "plazas_pagadas": 20833,
         "plazas_libres": 12329
       },
-      "fuente": "Modelo inscripciones_centros_civicos.json"
+      "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2015": {
       "anio": 2015,
@@ -118,7 +118,7 @@
         "plazas_pagadas": 24417,
         "plazas_libres": 10771
       },
-      "fuente": "Modelo inscripciones_centros_civicos.json"
+      "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2016": {
       "anio": 2016,
@@ -135,7 +135,7 @@
         "plazas_pagadas": 22368,
         "plazas_libres": 12352
       },
-      "fuente": "Modelo inscripciones_centros_civicos.json"
+      "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2017": {
       "anio": 2017,
@@ -152,7 +152,7 @@
         "plazas_pagadas": 26166,
         "plazas_libres": 11100
       },
-      "fuente": "Modelo inscripciones_centros_civicos.json"
+      "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2018": {
       "anio": 2018,
@@ -169,7 +169,7 @@
         "plazas_pagadas": 25881,
         "plazas_libres": 11724
       },
-      "fuente": "Modelo inscripciones_centros_civicos.json"
+      "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2019": {
       "anio": 2019,
@@ -186,7 +186,7 @@
         "plazas_pagadas": 26323,
         "plazas_libres": 11395
       },
-      "fuente": "Modelo inscripciones_centros_civicos.json"
+      "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2023": {
       "anio": 2023,
@@ -203,7 +203,7 @@
         "plazas_pagadas": 22207,
         "plazas_libres": 11575
       },
-      "fuente": "Modelo inscripciones_centros_civicos.json"
+      "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2025": {
       "anio": 2025,
@@ -220,7 +220,7 @@
         "plazas_pagadas": 23620,
         "plazas_libres": 15175
       },
-      "fuente": "Modelo inscripciones_centros_civicos.json"
+      "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     }
   },
   "cursos": {

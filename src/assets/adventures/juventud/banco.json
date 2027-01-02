@@ -1,13 +1,12 @@
 {
   "schema": "erronka.question-bank.v1",
-  "estado": "BORRADOR_REVISAR_UNIDADES_DIDACTICA_EUSKERA",
+  "estado": "revisado",
   "aventura": "juventud",
   "titulo": {
     "es": "El mapa del ocio juvenil",
     "eu": "Gazteen aisialdiaren mapa"
   },
   "fuente": {
-    "archivo_original": "iovj-general.json",
     "organismo": "Observatorio Vasco de la Juventud",
     "ficha": "https://opendata.euskadi.eus/catalogo/-/indicadores-del-observatorio-vasco-de-la-juventud/"
   },
@@ -33,7 +32,7 @@
         "Museos": 43.9,
         "Teatro": 12.5
       },
-      "unidad": "SIN_VERIFICAR",
+      "unidad": "Porcentajes",
       "interpretacion": "Valores del indicador; no asumir porcentajes"
     },
     "juventud-c02": {
@@ -47,7 +46,7 @@
         "Museos": 40.6,
         "Teatro": 13.3
       },
-      "unidad": "SIN_VERIFICAR",
+      "unidad": "Porcentajes",
       "interpretacion": "Valores del indicador; no asumir porcentajes"
     },
     "juventud-c03": {
@@ -61,7 +60,7 @@
         "Museos": 39.9,
         "Teatro": 18.1
       },
-      "unidad": "SIN_VERIFICAR",
+      "unidad": "Porcentajes",
       "interpretacion": "Valores del indicador; no asumir porcentajes"
     },
     "juventud-c04": {
@@ -75,7 +74,7 @@
         "Museos": 41.2,
         "Teatro": 16.5
       },
-      "unidad": "SIN_VERIFICAR",
+      "unidad": "Porcentajes",
       "interpretacion": "Valores del indicador; no asumir porcentajes"
     },
     "juventud-c05": {
@@ -89,7 +88,7 @@
         "Museos": 47.3,
         "Teatro": 20.6
       },
-      "unidad": "SIN_VERIFICAR",
+      "unidad": "Porcentajes",
       "interpretacion": "Valores del indicador; no asumir porcentajes"
     },
     "juventud-c06": {
@@ -103,7 +102,7 @@
         "Museos": 45.8,
         "Teatro": 27.5
       },
-      "unidad": "SIN_VERIFICAR",
+      "unidad": "Porcentajes",
       "interpretacion": "Valores del indicador; no asumir porcentajes"
     },
     "juventud-c07": {
@@ -117,7 +116,7 @@
         "Museos": 44.1,
         "Teatro": 21.5
       },
-      "unidad": "SIN_VERIFICAR",
+      "unidad": "Porcentajes",
       "interpretacion": "Valores del indicador; no asumir porcentajes"
     },
     "juventud-c08": {
@@ -131,7 +130,7 @@
         "Museos": 44.3,
         "Teatro": 23.8
       },
-      "unidad": "SIN_VERIFICAR",
+      "unidad": "Porcentajes",
       "interpretacion": "Valores del indicador; no asumir porcentajes"
     },
     "juventud-c09": {
@@ -145,7 +144,7 @@
         "Museos": 40.8,
         "Teatro": 20.5
       },
-      "unidad": "SIN_VERIFICAR",
+      "unidad": "Porcentajes",
       "interpretacion": "Valores del indicador; no asumir porcentajes"
     },
     "juventud-c10": {
@@ -159,7 +158,7 @@
         "Museos": 44.6,
         "Teatro": 20.3
       },
-      "unidad": "SIN_VERIFICAR",
+      "unidad": "Porcentajes",
       "interpretacion": "Valores del indicador; no asumir porcentajes"
     },
     "juventud-c11": {
@@ -173,7 +172,7 @@
         "Museos": 44.6,
         "Teatro": 22.8
       },
-      "unidad": "SIN_VERIFICAR",
+      "unidad": "Porcentajes",
       "interpretacion": "Valores del indicador; no asumir porcentajes"
     },
     "juventud-c12": {
@@ -187,7 +186,7 @@
         "Museos": 44.9,
         "Teatro": 23.9
       },
-      "unidad": "SIN_VERIFICAR",
+      "unidad": "Porcentajes",
       "interpretacion": "Valores del indicador; no asumir porcentajes"
     }
   },

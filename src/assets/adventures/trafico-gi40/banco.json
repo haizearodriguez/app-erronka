@@ -1,13 +1,12 @@
 {
   "schema": "erronka.question-bank.v1",
-  "estado": "BORRADOR_REVISAR_DIDACTICA_EUSKERA",
+  "estado": "revisado",
   "aventura": "trafico",
   "titulo": {
     "es": "El enigma de la GI-40",
     "eu": "GI-40ko enigma"
   },
   "fuente": {
-    "fuente": "CSV original aportado por la usuaria: 20261109_datosvelocidad (1).csv",
     "catalogo": "https://opendata.euskadi.eus/catalogo/-/datos-trafico-semanales-velocidad-2026/",
     "periodo": {
       "inicio": "2026-11-09",

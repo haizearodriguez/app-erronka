@@ -1,6 +1,6 @@
 {
   "schema": "erronka.question-bank.v1",
-  "estado": "BORRADOR_REVISAR_DIDACTICA_EUSKERA",
+  "estado": "revisado",
   "aventura": "aire",
   "titulo": {
     "es": "El aire bajo la lupa",
@@ -382,7 +382,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 8 µg/m³ el 2026-01-11.",
             "eu": "Fitxak 8 µg/m³ adierazten du 2026-01-11 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c01-m",
@@ -411,7 +412,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 7, 8, 8 µg/m³. El resultado es 1 µg/m³.",
             "eu": "7, 8, 8 µg/m³ balioak erabilita, emaitza 1 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c01-c",
@@ -440,7 +442,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c02-l",
@@ -469,7 +472,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 57 µg/m³ el 2026-02-22.",
             "eu": "Fitxak 57 µg/m³ adierazten du 2026-02-22 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c02-m",
@@ -498,7 +502,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 25, 65, 57 µg/m³. El resultado es 32 µg/m³.",
             "eu": "25, 65, 57 µg/m³ balioak erabilita, emaitza 32 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c02-c",
@@ -527,7 +532,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c03-l",
@@ -556,7 +562,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 25 µg/m³ el 2026-03-03.",
             "eu": "Fitxak 25 µg/m³ adierazten du 2026-03-03 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c03-m",
@@ -585,7 +592,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 25, 34, 48 µg/m³. El resultado es 23 µg/m³.",
             "eu": "25, 34, 48 µg/m³ balioak erabilita, emaitza 23 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c03-c",
@@ -614,7 +622,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         }
       ],
       "investigacion": [
@@ -645,7 +654,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 34 µg/m³ el 2026-04-09.",
             "eu": "Fitxak 34 µg/m³ adierazten du 2026-04-09 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c04-m",
@@ -674,7 +684,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 21, 34, 35 µg/m³. El resultado es 14 µg/m³.",
             "eu": "21, 34, 35 µg/m³ balioak erabilita, emaitza 14 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c04-c",
@@ -703,7 +714,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c05-l",
@@ -732,7 +744,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 31 µg/m³ el 2026-05-23.",
             "eu": "Fitxak 31 µg/m³ adierazten du 2026-05-23 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c05-m",
@@ -761,7 +774,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 25, 27, 31 µg/m³. El resultado es 6 µg/m³.",
             "eu": "25, 27, 31 µg/m³ balioak erabilita, emaitza 6 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c05-c",
@@ -790,7 +804,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c06-l",
@@ -819,7 +834,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 13 µg/m³ el 2026-06-21.",
             "eu": "Fitxak 13 µg/m³ adierazten du 2026-06-21 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c06-m",
@@ -848,7 +864,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 13, 19, 29 µg/m³. El resultado es 16 µg/m³.",
             "eu": "13, 19, 29 µg/m³ balioak erabilita, emaitza 16 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c06-c",
@@ -877,7 +894,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c07-l",
@@ -906,7 +924,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 34 µg/m³ el 2026-07-07.",
             "eu": "Fitxak 34 µg/m³ adierazten du 2026-07-07 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c07-m",
@@ -935,7 +954,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 22, 34, 43 µg/m³. El resultado es 21 µg/m³.",
             "eu": "22, 34, 43 µg/m³ balioak erabilita, emaitza 21 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c07-c",
@@ -964,7 +984,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c08-l",
@@ -993,7 +1014,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 9 µg/m³ el 2026-08-12.",
             "eu": "Fitxak 9 µg/m³ adierazten du 2026-08-12 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c08-m",
@@ -1022,7 +1044,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 9, 9, 9 µg/m³. El resultado es 0 µg/m³.",
             "eu": "9, 9, 9 µg/m³ balioak erabilita, emaitza 0 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c08-c",
@@ -1051,7 +1074,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c09-l",
@@ -1080,7 +1104,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 17 µg/m³ el 2026-09-22.",
             "eu": "Fitxak 17 µg/m³ adierazten du 2026-09-22 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c09-m",
@@ -1109,7 +1134,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 17, 19, 21 µg/m³. El resultado es 4 µg/m³.",
             "eu": "17, 19, 21 µg/m³ balioak erabilita, emaitza 4 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c09-c",
@@ -1138,7 +1164,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": true
         }
       ],
       "transferencia": [
@@ -1169,7 +1196,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 57 µg/m³ el 2026-10-15.",
             "eu": "Fitxak 57 µg/m³ adierazten du 2026-10-15 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c10-m",
@@ -1198,7 +1226,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 44, 57, 22 µg/m³. El resultado es 22 µg/m³.",
             "eu": "44, 57, 22 µg/m³ balioak erabilita, emaitza 22 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c10-c",
@@ -1227,7 +1256,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c11-l",
@@ -1256,7 +1286,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 22 µg/m³ el 2026-11-07.",
             "eu": "Fitxak 22 µg/m³ adierazten du 2026-11-07 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c11-m",
@@ -1285,7 +1316,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 20, 27, 22 µg/m³. El resultado es 2 µg/m³.",
             "eu": "20, 27, 22 µg/m³ balioak erabilita, emaitza 2 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c11-c",
@@ -1314,7 +1346,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c12-l",
@@ -1343,7 +1376,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 75 µg/m³ el 2026-12-01.",
             "eu": "Fitxak 75 µg/m³ adierazten du 2026-12-01 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c12-m",
@@ -1372,7 +1406,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 75, 48, 65 µg/m³. El resultado es 10 µg/m³.",
             "eu": "75, 48, 65 µg/m³ balioak erabilita, emaitza 10 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g1-c12-c",
@@ -1401,7 +1436,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         }
       ],
       "reglas_partida": {
@@ -1440,7 +1476,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 8 µg/m³ el 2026-01-12.",
             "eu": "Fitxak 8 µg/m³ adierazten du 2026-01-12 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c01-m",
@@ -1469,7 +1506,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 7, 8, 8 µg/m³. El resultado es 1 µg/m³.",
             "eu": "7, 8, 8 µg/m³ balioak erabilita, emaitza 1 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c01-c",
@@ -1498,7 +1536,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c02-l",
@@ -1527,7 +1566,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 25 µg/m³ el 2026-02-20.",
             "eu": "Fitxak 25 µg/m³ adierazten du 2026-02-20 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c02-m",
@@ -1556,7 +1596,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 25, 65, 57 µg/m³. El resultado es 40 µg/m³.",
             "eu": "25, 65, 57 µg/m³ balioak erabilita, emaitza 40 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c02-c",
@@ -1585,7 +1626,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c03-l",
@@ -1614,7 +1656,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 34 µg/m³ el 2026-03-04.",
             "eu": "Fitxak 34 µg/m³ adierazten du 2026-03-04 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c03-m",
@@ -1643,7 +1686,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 25, 34, 48 µg/m³. El resultado es 23 µg/m³.",
             "eu": "25, 34, 48 µg/m³ balioak erabilita, emaitza 23 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c03-c",
@@ -1672,7 +1716,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         }
       ],
       "investigacion": [
@@ -1703,7 +1748,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 35 µg/m³ el 2026-04-10.",
             "eu": "Fitxak 35 µg/m³ adierazten du 2026-04-10 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c04-m",
@@ -1732,7 +1778,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 21, 34, 35 µg/m³. El resultado es 14 µg/m³.",
             "eu": "21, 34, 35 µg/m³ balioak erabilita, emaitza 14 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c04-c",
@@ -1761,7 +1808,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c05-l",
@@ -1790,7 +1838,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 25 µg/m³ el 2026-05-21.",
             "eu": "Fitxak 25 µg/m³ adierazten du 2026-05-21 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c05-m",
@@ -1819,7 +1868,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 25, 27, 31 µg/m³. El resultado es 6 µg/m³.",
             "eu": "25, 27, 31 µg/m³ balioak erabilita, emaitza 6 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c05-c",
@@ -1848,7 +1898,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c06-l",
@@ -1877,7 +1928,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 19 µg/m³ el 2026-06-22.",
             "eu": "Fitxak 19 µg/m³ adierazten du 2026-06-22 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c06-m",
@@ -1906,7 +1958,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 13, 19, 29 µg/m³. El resultado es 16 µg/m³.",
             "eu": "13, 19, 29 µg/m³ balioak erabilita, emaitza 16 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c06-c",
@@ -1935,7 +1988,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c07-l",
@@ -1964,7 +2018,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 43 µg/m³ el 2026-07-08.",
             "eu": "Fitxak 43 µg/m³ adierazten du 2026-07-08 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c07-m",
@@ -1993,7 +2048,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 22, 34, 43 µg/m³. El resultado es 21 µg/m³.",
             "eu": "22, 34, 43 µg/m³ balioak erabilita, emaitza 21 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c07-c",
@@ -2022,7 +2078,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c08-l",
@@ -2051,7 +2108,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 9 µg/m³ el 2026-08-10.",
             "eu": "Fitxak 9 µg/m³ adierazten du 2026-08-10 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c08-m",
@@ -2080,7 +2138,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 9, 9, 9 µg/m³. El resultado es 0 µg/m³.",
             "eu": "9, 9, 9 µg/m³ balioak erabilita, emaitza 0 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c08-c",
@@ -2109,7 +2168,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c09-l",
@@ -2138,7 +2198,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 19 µg/m³ el 2026-09-23.",
             "eu": "Fitxak 19 µg/m³ adierazten du 2026-09-23 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c09-m",
@@ -2167,7 +2228,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 17, 19, 21 µg/m³. El resultado es 4 µg/m³.",
             "eu": "17, 19, 21 µg/m³ balioak erabilita, emaitza 4 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c09-c",
@@ -2196,7 +2258,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": true
         }
       ],
       "transferencia": [
@@ -2227,7 +2290,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 22 µg/m³ el 2026-10-16.",
             "eu": "Fitxak 22 µg/m³ adierazten du 2026-10-16 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c10-m",
@@ -2256,7 +2320,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 44, 57, 22 µg/m³. El resultado es 35 µg/m³.",
             "eu": "44, 57, 22 µg/m³ balioak erabilita, emaitza 35 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c10-c",
@@ -2285,7 +2350,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c11-l",
@@ -2314,7 +2380,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 20 µg/m³ el 2026-11-05.",
             "eu": "Fitxak 20 µg/m³ adierazten du 2026-11-05 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c11-m",
@@ -2343,7 +2410,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 20, 27, 22 µg/m³. El resultado es 7 µg/m³.",
             "eu": "20, 27, 22 µg/m³ balioak erabilita, emaitza 7 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c11-c",
@@ -2372,7 +2440,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c12-l",
@@ -2401,7 +2470,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 48 µg/m³ el 2026-12-02.",
             "eu": "Fitxak 48 µg/m³ adierazten du 2026-12-02 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c12-m",
@@ -2430,7 +2500,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 75, 48, 65 µg/m³. El resultado es 27 µg/m³.",
             "eu": "75, 48, 65 µg/m³ balioak erabilita, emaitza 27 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g2-c12-c",
@@ -2459,7 +2530,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         }
       ],
       "reglas_partida": {
@@ -2498,7 +2570,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 7 µg/m³ el 2026-01-10.",
             "eu": "Fitxak 7 µg/m³ adierazten du 2026-01-10 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c01-m",
@@ -2527,7 +2600,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 7, 8, 8 µg/m³. El resultado es 7,7 µg/m³.",
             "eu": "7, 8, 8 µg/m³ balioak erabilita, emaitza 7,7 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c01-c",
@@ -2556,7 +2630,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c02-l",
@@ -2585,7 +2660,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 65 µg/m³ el 2026-02-21.",
             "eu": "Fitxak 65 µg/m³ adierazten du 2026-02-21 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c02-m",
@@ -2614,7 +2690,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 25, 65, 57 µg/m³. El resultado es 49 µg/m³.",
             "eu": "25, 65, 57 µg/m³ balioak erabilita, emaitza 49 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c02-c",
@@ -2643,7 +2720,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c03-l",
@@ -2672,7 +2750,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 48 µg/m³ el 2026-03-05.",
             "eu": "Fitxak 48 µg/m³ adierazten du 2026-03-05 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c03-m",
@@ -2701,7 +2780,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 25, 34, 48 µg/m³. El resultado es 35,7 µg/m³.",
             "eu": "25, 34, 48 µg/m³ balioak erabilita, emaitza 35,7 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c03-c",
@@ -2730,7 +2810,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         }
       ],
       "investigacion": [
@@ -2761,7 +2842,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 21 µg/m³ el 2026-04-08.",
             "eu": "Fitxak 21 µg/m³ adierazten du 2026-04-08 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c04-m",
@@ -2790,7 +2872,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 21, 34, 35 µg/m³. El resultado es 30 µg/m³.",
             "eu": "21, 34, 35 µg/m³ balioak erabilita, emaitza 30 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c04-c",
@@ -2819,7 +2902,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c05-l",
@@ -2848,7 +2932,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 27 µg/m³ el 2026-05-22.",
             "eu": "Fitxak 27 µg/m³ adierazten du 2026-05-22 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c05-m",
@@ -2877,7 +2962,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 25, 27, 31 µg/m³. El resultado es 27,7 µg/m³.",
             "eu": "25, 27, 31 µg/m³ balioak erabilita, emaitza 27,7 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c05-c",
@@ -2906,7 +2992,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c06-l",
@@ -2935,7 +3022,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 29 µg/m³ el 2026-06-23.",
             "eu": "Fitxak 29 µg/m³ adierazten du 2026-06-23 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c06-m",
@@ -2964,7 +3052,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 13, 19, 29 µg/m³. El resultado es 20,3 µg/m³.",
             "eu": "13, 19, 29 µg/m³ balioak erabilita, emaitza 20,3 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c06-c",
@@ -2993,7 +3082,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c07-l",
@@ -3022,7 +3112,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 22 µg/m³ el 2026-07-06.",
             "eu": "Fitxak 22 µg/m³ adierazten du 2026-07-06 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c07-m",
@@ -3051,7 +3142,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 22, 34, 43 µg/m³. El resultado es 33 µg/m³.",
             "eu": "22, 34, 43 µg/m³ balioak erabilita, emaitza 33 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c07-c",
@@ -3080,7 +3172,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c08-l",
@@ -3109,7 +3202,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 9 µg/m³ el 2026-08-11.",
             "eu": "Fitxak 9 µg/m³ adierazten du 2026-08-11 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c08-m",
@@ -3138,7 +3232,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 9, 9, 9 µg/m³. El resultado es 9 µg/m³.",
             "eu": "9, 9, 9 µg/m³ balioak erabilita, emaitza 9 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c08-c",
@@ -3167,7 +3262,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c09-l",
@@ -3196,7 +3292,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 21 µg/m³ el 2026-09-24.",
             "eu": "Fitxak 21 µg/m³ adierazten du 2026-09-24 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c09-m",
@@ -3225,7 +3322,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 17, 19, 21 µg/m³. El resultado es 19 µg/m³.",
             "eu": "17, 19, 21 µg/m³ balioak erabilita, emaitza 19 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c09-c",
@@ -3254,7 +3352,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": true
         }
       ],
       "transferencia": [
@@ -3285,7 +3384,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 44 µg/m³ el 2026-10-14.",
             "eu": "Fitxak 44 µg/m³ adierazten du 2026-10-14 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c10-m",
@@ -3314,7 +3414,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 44, 57, 22 µg/m³. El resultado es 41 µg/m³.",
             "eu": "44, 57, 22 µg/m³ balioak erabilita, emaitza 41 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c10-c",
@@ -3343,7 +3444,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c11-l",
@@ -3372,7 +3474,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 27 µg/m³ el 2026-11-06.",
             "eu": "Fitxak 27 µg/m³ adierazten du 2026-11-06 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c11-m",
@@ -3401,7 +3504,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 20, 27, 22 µg/m³. El resultado es 23 µg/m³.",
             "eu": "20, 27, 22 µg/m³ balioak erabilita, emaitza 23 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c11-c",
@@ -3430,7 +3534,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c12-l",
@@ -3459,7 +3564,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 65 µg/m³ el 2026-12-03.",
             "eu": "Fitxak 65 µg/m³ adierazten du 2026-12-03 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c12-m",
@@ -3488,7 +3594,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 75, 48, 65 µg/m³. El resultado es 62,7 µg/m³.",
             "eu": "75, 48, 65 µg/m³ balioak erabilita, emaitza 62,7 µg/m³ da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g3-c12-c",
@@ -3517,7 +3624,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         }
       ],
       "reglas_partida": {
@@ -3556,7 +3664,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 8 µg/m³ el 2026-01-11.",
             "eu": "Fitxak 8 µg/m³ adierazten du 2026-01-11 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c01-m",
@@ -3585,7 +3694,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 7, 8, 8 µg/m³. El resultado es 14 %.",
             "eu": "7, 8, 8 µg/m³ balioak erabilita, emaitza 14 % da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c01-c",
@@ -3614,7 +3724,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c02-l",
@@ -3643,7 +3754,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 57 µg/m³ el 2026-02-22.",
             "eu": "Fitxak 57 µg/m³ adierazten du 2026-02-22 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c02-m",
@@ -3672,7 +3784,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 25, 65, 57 µg/m³. El resultado es 128 %.",
             "eu": "25, 65, 57 µg/m³ balioak erabilita, emaitza 128 % da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c02-c",
@@ -3701,7 +3814,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c03-l",
@@ -3730,7 +3844,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 25 µg/m³ el 2026-03-03.",
             "eu": "Fitxak 25 µg/m³ adierazten du 2026-03-03 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c03-m",
@@ -3759,7 +3874,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 25, 34, 48 µg/m³. El resultado es 92 %.",
             "eu": "25, 34, 48 µg/m³ balioak erabilita, emaitza 92 % da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c03-c",
@@ -3788,7 +3904,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         }
       ],
       "investigacion": [
@@ -3819,7 +3936,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 34 µg/m³ el 2026-04-09.",
             "eu": "Fitxak 34 µg/m³ adierazten du 2026-04-09 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c04-m",
@@ -3848,7 +3966,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 21, 34, 35 µg/m³. El resultado es 67 %.",
             "eu": "21, 34, 35 µg/m³ balioak erabilita, emaitza 67 % da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c04-c",
@@ -3877,7 +3996,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c05-l",
@@ -3906,7 +4026,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 31 µg/m³ el 2026-05-23.",
             "eu": "Fitxak 31 µg/m³ adierazten du 2026-05-23 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c05-m",
@@ -3935,7 +4056,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 25, 27, 31 µg/m³. El resultado es 24 %.",
             "eu": "25, 27, 31 µg/m³ balioak erabilita, emaitza 24 % da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c05-c",
@@ -3964,7 +4086,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c06-l",
@@ -3993,7 +4116,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 13 µg/m³ el 2026-06-21.",
             "eu": "Fitxak 13 µg/m³ adierazten du 2026-06-21 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c06-m",
@@ -4022,7 +4146,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 13, 19, 29 µg/m³. El resultado es 123 %.",
             "eu": "13, 19, 29 µg/m³ balioak erabilita, emaitza 123 % da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c06-c",
@@ -4051,7 +4176,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c07-l",
@@ -4080,7 +4206,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 34 µg/m³ el 2026-07-07.",
             "eu": "Fitxak 34 µg/m³ adierazten du 2026-07-07 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c07-m",
@@ -4109,7 +4236,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 22, 34, 43 µg/m³. El resultado es 95 %.",
             "eu": "22, 34, 43 µg/m³ balioak erabilita, emaitza 95 % da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c07-c",
@@ -4138,7 +4266,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c08-l",
@@ -4167,7 +4296,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 9 µg/m³ el 2026-08-12.",
             "eu": "Fitxak 9 µg/m³ adierazten du 2026-08-12 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c08-m",
@@ -4196,7 +4326,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 9, 9, 9 µg/m³. El resultado es 0 %.",
             "eu": "9, 9, 9 µg/m³ balioak erabilita, emaitza 0 % da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c08-c",
@@ -4225,7 +4356,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c09-l",
@@ -4254,7 +4386,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 17 µg/m³ el 2026-09-22.",
             "eu": "Fitxak 17 µg/m³ adierazten du 2026-09-22 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c09-m",
@@ -4283,7 +4416,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 17, 19, 21 µg/m³. El resultado es 24 %.",
             "eu": "17, 19, 21 µg/m³ balioak erabilita, emaitza 24 % da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c09-c",
@@ -4312,7 +4446,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": true
         }
       ],
       "transferencia": [
@@ -4343,7 +4478,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 57 µg/m³ el 2026-10-15.",
             "eu": "Fitxak 57 µg/m³ adierazten du 2026-10-15 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c10-m",
@@ -4372,7 +4508,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 44, 57, 22 µg/m³. El resultado es -50 %.",
             "eu": "44, 57, 22 µg/m³ balioak erabilita, emaitza -50 % da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c10-c",
@@ -4401,7 +4538,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c11-l",
@@ -4430,7 +4568,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 22 µg/m³ el 2026-11-07.",
             "eu": "Fitxak 22 µg/m³ adierazten du 2026-11-07 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c11-m",
@@ -4459,7 +4598,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 20, 27, 22 µg/m³. El resultado es 10 %.",
             "eu": "20, 27, 22 µg/m³ balioak erabilita, emaitza 10 % da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c11-c",
@@ -4488,7 +4628,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c12-l",
@@ -4517,7 +4658,8 @@
           "retroalimentacion": {
             "es": "La ficha indica 75 µg/m³ el 2026-12-01.",
             "eu": "Fitxak 75 µg/m³ adierazten du 2026-12-01 egunean."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c12-m",
@@ -4546,7 +4688,8 @@
           "retroalimentacion": {
             "es": "Se utilizan los valores 75, 48, 65 µg/m³. El resultado es -13 %.",
             "eu": "75, 48, 65 µg/m³ balioak erabilita, emaitza -13 % da."
-          }
+          },
+          "decision_ciudadana": false
         },
         {
           "id": "aire-g4-c12-c",
@@ -4575,7 +4718,8 @@
           "retroalimentacion": {
             "es": "Los registros describen mediciones concretas; no prueban por sí solos causas ni representan toda la ciudad.",
             "eu": "Erregistroek neurketa zehatzak deskribatzen dituzte; ez dituzte berez kausak frogatzen, ezta hiri osoa ordezkatzen ere."
-          }
+          },
+          "decision_ciudadana": false
         }
       ],
       "reglas_partida": {
