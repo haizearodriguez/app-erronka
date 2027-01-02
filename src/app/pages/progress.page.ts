@@ -1,5 +1,5 @@
 
-import { Component, EventEmitter, Output, inject } from "@angular/core";
+import { Component, EventEmitter, Output, ViewChild, ElementRef, inject } from "@angular/core";
 import { NgFor, NgIf } from "@angular/common";
 import { AdventureService } from "../services/adventure.service";
 import { ProgressService } from "../services/progress.service";
@@ -290,7 +290,7 @@ interface AreaMetric {
             <button
               type="button"
               class="learning-delete"
-              (click)="deleteModalOpen = true"
+              (click)="openDeleteModal()"
             >
               {{ i18n.t('deleteAdventure') }}
             </button>
@@ -309,44 +309,7 @@ interface AreaMetric {
 
           </div>
 
-          <div
-            class="delete-modal-backdrop"
-            *ngIf="deleteModalOpen"
-            role="presentation"
-          >
-            <section
-              class="delete-modal"
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby="delete-modal-title"
-              aria-describedby="delete-modal-description"
-            >
-              <h2 id="delete-modal-title">
-                {{ i18n.t('deleteAdventureTitle') }}
-              </h2>
 
-              <p id="delete-modal-description">
-                {{ i18n.t('deleteAdventureMessage') }}
-              </p>
-
-              <div class="delete-modal-actions">
-                <button
-                  type="button"
-                  class="delete-modal-cancel"
-                  (click)="deleteModalOpen = false"
-                >
-                  {{ i18n.t('cancelDelete') }}
-                </button>
-                <button
-                  type="button"
-                  class="delete-modal-confirm"
-                  (click)="confirmDeleteAdventure()"
-                >
-                  {{ i18n.t('confirmDelete') }}
-                </button>
-              </div>
-            </section>
-          </div>
 
         </ng-container>
 
@@ -360,7 +323,42 @@ interface AreaMetric {
 
     </section>
 
-        <!-- MODAL DE RETO PERSONALIZADO CON IA -->
+    <dialog
+      #deleteDialog
+      class="delete-modal-dialog"
+      aria-labelledby="delete-modal-title"
+      aria-describedby="delete-modal-description"
+      (click)="onDeleteDialogClick($event)"
+    >
+      <section class="delete-modal">
+        <h2 id="delete-modal-title">
+          {{ i18n.t('deleteAdventureTitle') }}
+        </h2>
+
+        <p id="delete-modal-description">
+          {{ i18n.t('deleteAdventureMessage') }}
+        </p>
+
+        <div class="delete-modal-actions">
+          <button
+            type="button"
+            class="delete-modal-cancel"
+            (click)="closeDeleteModal()"
+          >
+            {{ i18n.t('cancelDelete') }}
+          </button>
+          <button
+            type="button"
+            class="delete-modal-confirm"
+            (click)="confirmDeleteAdventure()"
+          >
+            {{ i18n.t('confirmDelete') }}
+          </button>
+        </div>
+      </section>
+    </dialog>
+
+    <!-- MODAL DE RETO PERSONALIZADO CON IA -->
         <div
           class="ai-modal-backdrop"
           *ngIf="aiModalOpen"
@@ -483,7 +481,7 @@ export class ProgressPage {
   aiSelected: number | null = null;
   aiSubmitted = false;
   private readonly ai = inject(AiChallengeService);
-  deleteModalOpen = false;
+  @ViewChild("deleteDialog") private deleteDialog?: ElementRef<HTMLDialogElement>;
 
   get selectedAreaName(): string {
     return this.areas.find((area) => area.key === this.selectedArea)?.name || "";
@@ -839,11 +837,31 @@ export class ProgressPage {
     return this.calculate([s]);
   }
 
+  openDeleteModal(): void {
+    const dialog = this.deleteDialog?.nativeElement;
+    if (!dialog || dialog.open) return;
+    dialog.showModal();
+  }
+
+  closeDeleteModal(): void {
+    const dialog = this.deleteDialog?.nativeElement;
+    if (dialog?.open) dialog.close();
+  }
+
+  onDeleteDialogClick(event: MouseEvent): void {
+    if (event.target === this.deleteDialog?.nativeElement) {
+      this.closeDeleteModal();
+    }
+  }
+
   confirmDeleteAdventure(): void {
-    if (!this.selected) return;
+    if (!this.selected) {
+      this.closeDeleteModal();
+      return;
+    }
 
     this.progress.deleteProgress(this.selected, this.prefs.grade());
-    this.deleteModalOpen = false;
+    this.closeDeleteModal();
     this.selected = null;
   }
 }

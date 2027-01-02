@@ -80,42 +80,19 @@ import { Question, Save } from "../models/adventure.model";
 
         <!-- PANEL DE EVIDENCIAS -->
 
-        <aside
-          class="investigation-evidence"
-          [class.open]="evidenceOpen"
-          [attr.aria-label]="i18n.t('evidence')"
-        >
-
+        <aside class="investigation-evidence desktop-evidence">
           <div class="evidence-head">
-
             <p>{{ i18n.t('evidence') }}</p>
-
-            <button
-              class="evidence-close"
-              type="button"
-              (click)="evidenceOpen = false"
-            >
-              ✕
-            </button>
-
           </div>
-
           <div class="evidence-sheet">
-
             <h3>{{ i18n.t('caseData') }}</h3>
-
             <p *ngIf="!evidence.length">
               {{ i18n.t('noEvidence') }}
             </p>
-
-            <div
-              *ngFor="let item of evidence"
-              class="evidence-row"
-            >
+            <div *ngFor="let item of evidence" class="evidence-row">
               <span>{{ item[0] }}</span>
               <strong>{{ item[1] }}</strong>
             </div>
-
             <a
               [href]="data.sources[id][1]"
               target="_blank"
@@ -123,10 +100,43 @@ import { Question, Save } from "../models/adventure.model";
             >
               {{ i18n.t('officialData') }} ↗
             </a>
-
           </div>
-
         </aside>
+
+        <dialog
+          #evidenceDialog
+          class="evidence-dialog"
+          aria-label="Evidencias"
+          (click)="onEvidenceDialogClick($event)"
+        >
+          <aside class="investigation-evidence mobile-evidence">
+            <div class="evidence-head">
+              <p>{{ i18n.t('evidence') }}</p>
+              <button
+                class="evidence-close"
+                type="button"
+                (click)="closeEvidence()"
+              >✕</button>
+            </div>
+            <div class="evidence-sheet">
+              <h3>{{ i18n.t('caseData') }}</h3>
+              <p *ngIf="!evidence.length">
+                {{ i18n.t('noEvidence') }}
+              </p>
+              <div *ngFor="let item of evidence" class="evidence-row">
+                <span>{{ item[0] }}</span>
+                <strong>{{ item[1] }}</strong>
+              </div>
+              <a
+                [href]="data.sources[id][1]"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {{ i18n.t('officialData') }} ↗
+              </a>
+            </div>
+          </aside>
+        </dialog>
 
 
         <!-- =================================
@@ -354,7 +364,7 @@ import { Question, Save } from "../models/adventure.model";
         <button
           type="button"
           class="show-evidence"
-          (click)="evidenceOpen = true"
+          (click)="openEvidence()"
         >
           {{ i18n.t('viewEvidence') }}
         </button>
@@ -389,17 +399,14 @@ import { Question, Save } from "../models/adventure.model";
            MODAL PARA REANUDAR
       ================================= -->
 
-      <div
+      <dialog
+        #resumeDialog
         *ngIf="mode === 'resume'"
         class="resume-overlay"
+        aria-labelledby="resume-title"
       >
 
-        <div
-          class="resume-dialog"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="resume-title"
-        >
+        <div class="resume-dialog">
 
           <h2 id="resume-title">
             {{
@@ -448,7 +455,7 @@ import { Question, Save } from "../models/adventure.model";
 
         </div>
 
-      </div>
+      </dialog>
 
     </section>
   `,
@@ -475,7 +482,31 @@ export class AdventurePage implements OnChanges {
   answers: number[] = [];
   step = 0;
 
-  evidenceOpen = false;
+  @ViewChild("resumeDialog")
+  set resumeDialog(ref: ElementRef<HTMLDialogElement> | undefined) {
+    const dialog = ref?.nativeElement;
+    if (dialog && !dialog.open) {
+      dialog.showModal();
+    }
+  }
+
+  @ViewChild("evidenceDialog") private evidenceDialog?: ElementRef<HTMLDialogElement>;
+
+  openEvidence(): void {
+    const dialog = this.evidenceDialog?.nativeElement;
+    if (dialog && !dialog.open) dialog.showModal();
+  }
+
+  closeEvidence(): void {
+    const dialog = this.evidenceDialog?.nativeElement;
+    if (dialog?.open) dialog.close();
+  }
+
+  onEvidenceDialogClick(event: MouseEvent): void {
+    if (event.target === this.evidenceDialog?.nativeElement) {
+      this.closeEvidence();
+    }
+  }
 
   selected: number | null = null;
   checked = false;
@@ -702,7 +733,7 @@ export class AdventurePage implements OnChanges {
     this.selected = null;
     this.checked = false;
     this.hintLevel = 0;
-    this.evidenceOpen = false;
+    this.closeEvidence();
 
     this.answers = [...(saved?.answers || [])];
     const savedQuestions = saved
