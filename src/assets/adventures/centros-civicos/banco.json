@@ -19,7 +19,6 @@
   ],
   "casos": {
     "centros-2005": {
-      "anio": 2005,
       "datos": {
         "anio": 2005,
         "solicitantes": 25335,
@@ -36,7 +35,6 @@
       "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2007": {
-      "anio": 2007,
       "datos": {
         "anio": 2007,
         "solicitantes": 25258,
@@ -53,7 +51,6 @@
       "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2009": {
-      "anio": 2009,
       "datos": {
         "anio": 2009,
         "solicitantes": 25654,
@@ -70,7 +67,6 @@
       "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2011": {
-      "anio": 2011,
       "datos": {
         "anio": 2011,
         "solicitantes": 27738,
@@ -87,7 +83,6 @@
       "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2013": {
-      "anio": 2013,
       "datos": {
         "anio": 2013,
         "solicitantes": 27046,
@@ -104,7 +99,6 @@
       "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2015": {
-      "anio": 2015,
       "datos": {
         "anio": 2015,
         "solicitantes": 28701,
@@ -121,7 +115,6 @@
       "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2016": {
-      "anio": 2016,
       "datos": {
         "anio": 2016,
         "solicitantes": 28613,
@@ -138,7 +131,6 @@
       "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2017": {
-      "anio": 2017,
       "datos": {
         "anio": 2017,
         "solicitantes": 29662,
@@ -155,7 +147,6 @@
       "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2018": {
-      "anio": 2018,
       "datos": {
         "anio": 2018,
         "solicitantes": 30077,
@@ -172,7 +163,6 @@
       "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2019": {
-      "anio": 2019,
       "datos": {
         "anio": 2019,
         "solicitantes": 30559,
@@ -189,7 +179,6 @@
       "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2023": {
-      "anio": 2023,
       "datos": {
         "anio": 2023,
         "solicitantes": 27121,
@@ -206,7 +195,6 @@
       "fuente": "https://opendata.euskadi.eus/catalogo/contenidos/ds_localizaciones/aabp107kaaaaaac4maaa/es_def/index.shtml"
     },
     "centros-2025": {
-      "anio": 2025,
       "datos": {
         "anio": 2025,
         "solicitantes": 29689,

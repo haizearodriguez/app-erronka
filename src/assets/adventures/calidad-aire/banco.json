@@ -17,11 +17,6 @@
   "casos": {
     "aire-2026-c01": {
       "estacion": "AV_GASTEIZ",
-      "periodo": [
-        "2026-01-10",
-        "2026-01-11",
-        "2026-01-12"
-      ],
       "mediciones": [
         {
           "fecha": "2026-01-10",
@@ -40,16 +35,10 @@
         }
       ],
       "unidad": "µg/m³",
-      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
-      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json"
     },
     "aire-2026-c02": {
       "estacion": "AV_GASTEIZ",
-      "periodo": [
-        "2026-02-20",
-        "2026-02-21",
-        "2026-02-22"
-      ],
       "mediciones": [
         {
           "fecha": "2026-02-20",
@@ -68,16 +57,10 @@
         }
       ],
       "unidad": "µg/m³",
-      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
-      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json"
     },
     "aire-2026-c03": {
       "estacion": "AV_GASTEIZ",
-      "periodo": [
-        "2026-03-03",
-        "2026-03-04",
-        "2026-03-05"
-      ],
       "mediciones": [
         {
           "fecha": "2026-03-03",
@@ -96,16 +79,10 @@
         }
       ],
       "unidad": "µg/m³",
-      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
-      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json"
     },
     "aire-2026-c04": {
       "estacion": "AV_GASTEIZ",
-      "periodo": [
-        "2026-04-08",
-        "2026-04-09",
-        "2026-04-10"
-      ],
       "mediciones": [
         {
           "fecha": "2026-04-08",
@@ -124,16 +101,10 @@
         }
       ],
       "unidad": "µg/m³",
-      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
-      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json"
     },
     "aire-2026-c05": {
       "estacion": "AV_GASTEIZ",
-      "periodo": [
-        "2026-05-21",
-        "2026-05-22",
-        "2026-05-23"
-      ],
       "mediciones": [
         {
           "fecha": "2026-05-21",
@@ -152,16 +123,10 @@
         }
       ],
       "unidad": "µg/m³",
-      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
-      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json"
     },
     "aire-2026-c06": {
       "estacion": "AV_GASTEIZ",
-      "periodo": [
-        "2026-06-21",
-        "2026-06-22",
-        "2026-06-23"
-      ],
       "mediciones": [
         {
           "fecha": "2026-06-21",
@@ -180,16 +145,10 @@
         }
       ],
       "unidad": "µg/m³",
-      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
-      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json"
     },
     "aire-2026-c07": {
       "estacion": "AV_GASTEIZ",
-      "periodo": [
-        "2026-07-06",
-        "2026-07-07",
-        "2026-07-08"
-      ],
       "mediciones": [
         {
           "fecha": "2026-07-06",
@@ -208,16 +167,10 @@
         }
       ],
       "unidad": "µg/m³",
-      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
-      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json"
     },
     "aire-2026-c08": {
       "estacion": "AV_GASTEIZ",
-      "periodo": [
-        "2026-08-10",
-        "2026-08-11",
-        "2026-08-12"
-      ],
       "mediciones": [
         {
           "fecha": "2026-08-10",
@@ -236,16 +189,10 @@
         }
       ],
       "unidad": "µg/m³",
-      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
-      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json"
     },
     "aire-2026-c09": {
       "estacion": "AV_GASTEIZ",
-      "periodo": [
-        "2026-09-22",
-        "2026-09-23",
-        "2026-09-24"
-      ],
       "mediciones": [
         {
           "fecha": "2026-09-22",
@@ -264,16 +211,10 @@
         }
       ],
       "unidad": "µg/m³",
-      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
-      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json"
     },
     "aire-2026-c10": {
       "estacion": "AV_GASTEIZ",
-      "periodo": [
-        "2026-10-14",
-        "2026-10-15",
-        "2026-10-16"
-      ],
       "mediciones": [
         {
           "fecha": "2026-10-14",
@@ -292,16 +233,10 @@
         }
       ],
       "unidad": "µg/m³",
-      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
-      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json"
     },
     "aire-2026-c11": {
       "estacion": "AV_GASTEIZ",
-      "periodo": [
-        "2026-11-05",
-        "2026-11-06",
-        "2026-11-07"
-      ],
       "mediciones": [
         {
           "fecha": "2026-11-05",
@@ -320,16 +255,10 @@
         }
       ],
       "unidad": "µg/m³",
-      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
-      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json"
     },
     "aire-2026-c12": {
       "estacion": "AV_GASTEIZ",
-      "periodo": [
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03"
-      ],
       "mediciones": [
         {
           "fecha": "2026-12-01",
@@ -348,8 +277,7 @@
         }
       ],
       "unidad": "µg/m³",
-      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json",
-      "nota": "Valores diarios; no equivalen a un índice global de calidad del aire"
+      "fuente": "https://opendata.euskadi.eus/contenidos/ds_informes_estudios/calidad_aire_2026/es_def/adjuntos/datos_diarios/AV_GASTEIZ.json"
     }
   },
   "cursos": {

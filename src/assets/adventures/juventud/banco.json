@@ -22,7 +22,6 @@
   ],
   "casos": {
     "juventud-c01": {
-      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
       "anio": 2022,
       "grupo": "15-19 años",
       "dimension": "Sexo, edad y TTHH",
@@ -32,11 +31,8 @@
         "Museos": 43.9,
         "Teatro": 12.5
       },
-      "unidad": "Porcentajes",
-      "interpretacion": "Valores del indicador; no asumir porcentajes"
-    },
+      "unidad": "%"    },
     "juventud-c02": {
-      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
       "anio": 2022,
       "grupo": "Álava",
       "dimension": "Sexo, edad y TTHH",
@@ -46,11 +42,8 @@
         "Museos": 40.6,
         "Teatro": 13.3
       },
-      "unidad": "Porcentajes",
-      "interpretacion": "Valores del indicador; no asumir porcentajes"
-    },
+      "unidad": "%"    },
     "juventud-c03": {
-      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
       "anio": 2022,
       "grupo": "Gipuzkoa",
       "dimension": "Sexo, edad y TTHH",
@@ -60,11 +53,8 @@
         "Museos": 39.9,
         "Teatro": 18.1
       },
-      "unidad": "Porcentajes",
-      "interpretacion": "Valores del indicador; no asumir porcentajes"
-    },
+      "unidad": "%"    },
     "juventud-c04": {
-      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
       "anio": 2022,
       "grupo": "Total",
       "dimension": "Sexo, edad y TTHH",
@@ -74,11 +64,8 @@
         "Museos": 41.2,
         "Teatro": 16.5
       },
-      "unidad": "Porcentajes",
-      "interpretacion": "Valores del indicador; no asumir porcentajes"
-    },
+      "unidad": "%"    },
     "juventud-c05": {
-      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
       "anio": 2024,
       "grupo": "15-19 años",
       "dimension": "Sexo, edad y TTHH",
@@ -88,11 +75,8 @@
         "Museos": 47.3,
         "Teatro": 20.6
       },
-      "unidad": "Porcentajes",
-      "interpretacion": "Valores del indicador; no asumir porcentajes"
-    },
+      "unidad": "%"    },
     "juventud-c06": {
-      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
       "anio": 2024,
       "grupo": "Álava",
       "dimension": "Sexo, edad y TTHH",
@@ -102,11 +86,8 @@
         "Museos": 45.8,
         "Teatro": 27.5
       },
-      "unidad": "Porcentajes",
-      "interpretacion": "Valores del indicador; no asumir porcentajes"
-    },
+      "unidad": "%"    },
     "juventud-c07": {
-      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
       "anio": 2024,
       "grupo": "Gipuzkoa",
       "dimension": "Sexo, edad y TTHH",
@@ -116,11 +97,8 @@
         "Museos": 44.1,
         "Teatro": 21.5
       },
-      "unidad": "Porcentajes",
-      "interpretacion": "Valores del indicador; no asumir porcentajes"
-    },
+      "unidad": "%"    },
     "juventud-c08": {
-      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
       "anio": 2024,
       "grupo": "Total",
       "dimension": "Sexo, edad y TTHH",
@@ -130,11 +108,8 @@
         "Museos": 44.3,
         "Teatro": 23.8
       },
-      "unidad": "Porcentajes",
-      "interpretacion": "Valores del indicador; no asumir porcentajes"
-    },
+      "unidad": "%"    },
     "juventud-c09": {
-      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
       "anio": 2026,
       "grupo": "15-19 años",
       "dimension": "Sexo, edad y TTHH",
@@ -144,11 +119,8 @@
         "Museos": 40.8,
         "Teatro": 20.5
       },
-      "unidad": "Porcentajes",
-      "interpretacion": "Valores del indicador; no asumir porcentajes"
-    },
+      "unidad": "%"    },
     "juventud-c10": {
-      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
       "anio": 2026,
       "grupo": "Álava",
       "dimension": "Sexo, edad y TTHH",
@@ -158,11 +130,8 @@
         "Museos": 44.6,
         "Teatro": 20.3
       },
-      "unidad": "Porcentajes",
-      "interpretacion": "Valores del indicador; no asumir porcentajes"
-    },
+      "unidad": "%"    },
     "juventud-c11": {
-      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
       "anio": 2026,
       "grupo": "Gipuzkoa",
       "dimension": "Sexo, edad y TTHH",
@@ -172,11 +141,8 @@
         "Museos": 44.6,
         "Teatro": 22.8
       },
-      "unidad": "Porcentajes",
-      "interpretacion": "Valores del indicador; no asumir porcentajes"
-    },
+      "unidad": "%"    },
     "juventud-c12": {
-      "indicador": "Asistencia a eventos culturales, según sexo, grupos de edad y TTHH",
       "anio": 2026,
       "grupo": "Total",
       "dimension": "Sexo, edad y TTHH",
@@ -186,9 +152,7 @@
         "Museos": 44.9,
         "Teatro": 23.9
       },
-      "unidad": "Porcentajes",
-      "interpretacion": "Valores del indicador; no asumir porcentajes"
-    }
+      "unidad": "%"    }
   },
   "cursos": {
     "1": {
