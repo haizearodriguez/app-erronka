@@ -5,6 +5,17 @@ compatibility_date = "2026-12-29"
 [vars]
 GROQ_MODEL = "openai/gpt-oss-120b"
 
+# Límite aproximado: 12 solicitudes por minuto y por IP,
+# aplicado de forma independiente en cada ubicación de Cloudflare.
+# namespace_id debe ser un entero único dentro de tu cuenta Cloudflare.
+[[ratelimits]]
+name = "AI_RATE_LIMITER"
+namespace_id = "27010201"
+
+[ratelimits.simple]
+limit = 12
+period = 60
+
 [observability]
 enabled = true
 head_sampling_rate = 1

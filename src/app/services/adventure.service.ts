@@ -1,11 +1,13 @@
-import { Injectable } from "@angular/core";
+import { Injectable, inject } from "@angular/core";
 import PLAZAS from "../../assets/adventures/centros-civicos/banco.json";
 import AIRE from "../../assets/adventures/calidad-aire/banco.json";
 import TRAFICO from "../../assets/adventures/trafico-gi40/banco.json";
 import JUVENTUD from "../../assets/adventures/juventud/banco.json";
-import { Bank, Question } from "../models/adventure.model";
+import { Bank, Question, Lang } from "../models/adventure.model";
+import { I18nService } from "./i18n.service";
 @Injectable({ providedIn: "root" })
 export class AdventureService {
+  private readonly i18n = inject(I18nService);
   banks = Object.fromEntries(
     ([PLAZAS, AIRE, TRAFICO, JUVENTUD] as unknown as Bank[]).map((b) => [
       b.aventura,
@@ -13,18 +15,6 @@ export class AdventureService {
     ]),
   ) as Record<string, Bank>;
   ids = Object.keys(this.banks);
-  titles: Record<string, [string, string]> = {
-    plazas: ["El misterio de las plazas", "Plazen misterioa"],
-    aire: ["El aire bajo la lupa", "Airea lupapean"],
-    trafico: ["El enigma de la GI-40", "GI-40ko enigma"],
-    juventud: ["El mapa del ocio juvenil", "Gazteen aisialdiaren mapa"],
-  };
-  subtitles: Record<string, string> = {
-    plazas: "¿Por qué quedan plazas libres?",
-    aire: "¿Cómo cambia el aire que respiramos?",
-    trafico: "¿Cuándo circulan más vehículos?",
-    juventud: "¿Cómo usamos nuestro tiempo libre?",
-  };
   sources: Record<string, [string, string]> = {
     plazas: [
       "Ayuntamiento de Vitoria-Gasteiz",
@@ -43,8 +33,16 @@ export class AdventureService {
       "https://opendata.euskadi.eus/catalogo/-/indicadores-del-observatorio-vasco-de-la-juventud/",
     ],
   };
-  title(id: string, l: "es" | "eu") {
-    return this.titles[id]?.[l === "es" ? 0 : 1] || id;
+  private readonly titleKeys: Record<string, string> = {
+    plazas: "adventureTitlePlazas",
+    aire: "adventureTitleAire",
+    trafico: "adventureTitleTrafico",
+    juventud: "adventureTitleJuventud",
+  };
+
+  title(id: string, lang: Lang): string {
+    const key = this.titleKeys[id];
+    return key ? this.i18n.t(key, lang) : id;
   }
   private recent(id: string, g: number): Set<string> {
     try {
@@ -106,12 +104,33 @@ export class AdventureService {
     return result.length === 12 ? result : [];
   }
   byIds(id: string, g: number, ids: string[]): Question[] {
-    const c = this.banks[id]?.cursos[String(g)];
-    if (!c) return [];
-    const all = [...c.diagnostico, ...c.investigacion, ...c.transferencia];
-    return ids
-      .map((x) => all.find((q) => q.id === x))
-      .filter((q): q is Question => !!q);
+    const course = this.banks[id]?.cursos[String(g)];
+    if (!course || !Array.isArray(ids) || ids.length !== 12) return [];
+
+    // Una partida debe contener doce identificadores distintos.
+    if (
+      !ids.every((questionId) => typeof questionId === "string" && questionId.length > 0) ||
+      new Set(ids).size !== ids.length
+    ) {
+      return [];
+    }
+
+    const all = [
+      ...course.diagnostico,
+      ...course.investigacion,
+      ...course.transferencia,
+    ];
+    const byId = new Map(all.map((question) => [question.id, question]));
+    const questions: Question[] = [];
+
+    for (const questionId of ids) {
+      const question = byId.get(questionId);
+      if (!question) return [];
+      questions.push(question);
+    }
+
+    // El orden guardado se conserva exactamente.
+    return questions;
   }
   evidence(id: string, caseId: string): string[][] {
     const value = this.banks[id]?.casos[caseId];

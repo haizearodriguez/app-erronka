@@ -31,7 +31,7 @@ import { I18nService } from '../services/i18n.service';
               <div class="immersive-content">
                 <small>{{ i18n.t(labels[id]) }}</small>
                 <h2>{{ data.title(id, prefs.lang()) }}</h2>
-                <p>{{ i18n.t('sub' + (id === 'plazas' ? 'Plazas' : id === 'aire' ? 'Aire' : id === 'trafico' ? 'Trafico' : 'Juventud')) }}</p>
+                <p>{{ i18n.t(subtitleKeys[id]) }}</p>
               </div>
             </button>
           </div>
@@ -42,14 +42,21 @@ import { I18nService } from '../services/i18n.service';
 })
 export class HomePage {
   readonly data = inject(AdventureService);
-  readonly prefs = inject(PreferencesService);
   readonly i18n = inject(I18nService);
+  readonly prefs = inject(PreferencesService);
   @Output() select = new EventEmitter<string>();
 
   readonly labels: Record<string, string> = {
     plazas: 'plazas',
     aire: 'aire',
     trafico: 'trafico',
-    juventud: 'juventud'
+    juventud: 'juventud',
+  };
+
+  readonly subtitleKeys: Record<string, string> = {
+    plazas: 'subPlazas',
+    aire: 'subAire',
+    trafico: 'subTrafico',
+    juventud: 'subJuventud',
   };
 }

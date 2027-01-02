@@ -1,97 +1,65 @@
 # Backend ERRONKA AI (Cloudflare Workers)
 
-## Despliegue en el Worker existente
+## Qué protege esta versión
 
-1. Entra en Cloudflare Dashboard.
-2. Abre el Worker `erronka-ai-api`.
-3. Selecciona `Edit code`.
-4. Sustituye el código por el contenido actualizado de `worker.js`.
-5. Guarda los cambios y pulsa `Deploy`.
-6. Comprueba que el endpoint de salud responde correctamente:
+- Limita las solicitudes a `/api/challenge` mediante el binding `AI_RATE_LIMITER`.
+- Rechaza solicitudes cuyo origen web no esté en la lista permitida.
+- Limita el tamaño del cuerpo y normaliza los campos recibidos.
+- Valida que el reto generado tenga textos no vacíos, cuatro opciones distintas y un índice correcto.
+- No devuelve al navegador los mensajes internos de error de Groq.
+- Cancela la petición al proveedor si supera 45 segundos.
 
-   `https://erronka-ai-api.haizea-dev.workers.dev/api/health`
+## Configuración de Cloudflare
 
-El Worker utiliza Groq para generar los retos educativos personalizados.
-
-## Variables y secretos de Cloudflare
-
-En Settings → Variables and Secrets deben estar configurados:
+El Worker necesita estos valores en Settings → Variables and Secrets:
 
 - `GROQ_API_KEY`: secreto con la clave de API de Groq.
 - `GROQ_MODEL`: variable opcional para seleccionar el modelo.
 
-Si no se configura `GROQ_MODEL`, se utiliza por defecto:
+También necesita un binding de tipo **Rate Limiting**:
 
-`openai/gpt-oss-120b`
+- Variable name: `AI_RATE_LIMITER`
+- Namespace ID: un entero positivo único de tu cuenta. En `wrangler.toml` se propone `20270102`; comprueba que no esté ya utilizado y cámbialo si hace falta.
+- Requests: `12`
+- Period: `60 seconds`
 
-La clave `GROQ_API_KEY` debe mantenerse como secreto en Cloudflare.
+Si despliegas con Wrangler, la configuración está en `wrangler.toml`. Si editas el Worker desde el Dashboard, crea el binding manualmente con esos mismos valores. El Worker falla de forma cerrada (503) si falta el binding: no procesa solicitudes de IA sin el límite configurado.
 
-No introduzcas claves de API en el código Angular ni las publiques en GitHub.
+**Alcance del límite:** el Rate Limiting API de Workers es aproximado y se aplica por ubicación de Cloudflare; no es una cuota global estricta. La clave utiliza la IP de origen, por lo que varios alumnos que compartan la misma red escolar pueden compartir el límite. Ajusta el valor tras probarlo en el entorno real. Para límites globales estrictos o por alumno se necesitaría una identidad autenticada y un contador centralizado, por ejemplo con Durable Objects.
 
-## Desarrollo local (opcional)
+## Despliegue
 
-Para ejecutar el Worker localmente puedes utilizar Wrangler.
+1. Comprueba el `namespace_id` en `wrangler.toml` y sustitúyelo si ya existe en tu cuenta.
+2. Configura `GROQ_API_KEY` como secreto en Cloudflare. No lo introduzcas en Angular ni en GitHub.
+3. Despliega `worker.js` y crea/verifica el binding `AI_RATE_LIMITER`.
+4. Comprueba `https://erronka-ai-api.haizea-dev.workers.dev/api/health`.
+5. Prueba una generación correcta, una solicitud mal formada y el límite de peticiones.
 
-1. Instala Wrangler:
+Para desarrollo local, crea `.dev.vars` con `GROQ_API_KEY=...` y ejecuta `npx wrangler dev`. No subas `.dev.vars` al repositorio.
 
-   `npm install --save-dev wrangler`
+## Endpoint POST /api/challenge
 
-2. Copia `.dev.vars.example` a `.dev.vars`.
-3. Añade la clave real de Groq en `.dev.vars`:
+Recibe idioma (`eu`/`es`), curso (1–4), competencia (`lectura`, `matematicas` o `ciencias`), progreso, aventuras e historial de hasta 30 respuestas recientes.
 
-   `GROQ_API_KEY=tu_clave_de_groq`
+El historial puede incluir el enunciado, la respuesta elegida, la respuesta correcta y si fue acertada. Aunque la aplicación no necesita nombres, estos datos de actividad no deben describirse como información exclusivamente agregada ni como anónima por defecto.
 
-4. Ejecuta:
+La respuesta incluye `title`, `context`, `question`, cuatro `options`, `answerIndex`, `explanation` y `hint`.
 
-   `npx wrangler dev`
+## Privacidad
 
-No subas `.dev.vars` a GitHub.
+La solicitud se envía desde el Worker a Groq para generar el reto. El historial de respuestas se utiliza como contexto. Antes de publicar o utilizar la aplicación con alumnado, informa de forma clara sobre:
 
-## Endpoint
+- qué campos se envían (curso, idioma, competencia, progreso y fragmentos del historial de respuestas);
+- la finalidad (adaptar el reto generado);
+- el proveedor externo que recibe la solicitud (Groq);
+- los plazos y condiciones de conservación aplicables, que deben verificarse en las condiciones vigentes del proveedor;
+- cómo contactar con la persona o entidad responsable y cómo ejercer los derechos que correspondan.
 
-### POST /api/challenge
+No incluyas nombres, correos, identificadores escolares ni texto libre identificativo en el historial. No registres cuerpos de solicitudes ni claves en logs. La descripción de este README no sustituye una política de privacidad ni una revisión legal aplicable al centro y al alumnado.
 
-Genera un reto educativo personalizado.
+## Seguridad adicional recomendada
 
-Recibe:
-
-- `language`: idioma del reto (`eu` o `es`).
-- `grade`: curso del alumnado.
-- `area`: competencia que se quiere practicar (`lectura`, `matematicas` o `ciencias`).
-- `progress`: resumen agregado del progreso en esa competencia.
-- `adventures`: número de preguntas respondidas en cada aventura.
-- `history`: historial de hasta 30 respuestas anteriores de la competencia seleccionada.
-
-El historial puede incluir el enunciado de la pregunta, la respuesta elegida, la respuesta correcta y si fue acertada.
-
-La IA utiliza esta información para adaptar el contenido y la dificultad del nuevo reto.
-
-### Respuesta
-
-Devuelve un objeto JSON con:
-
-- `title`: título del reto.
-- `context`: contexto y datos para investigar.
-- `question`: pregunta que debe resolver el estudiante.
-- `options`: cuatro opciones de respuesta.
-- `answerIndex`: índice de la respuesta correcta.
-- `explanation`: explicación de la solución.
-- `hint`: pista de apoyo.
-
-La respuesta correcta se muestra en la interfaz únicamente después de que el estudiante comprueba su respuesta.
-
-## Privacidad y seguridad
-
-El backend no necesita nombres ni datos identificativos del alumnado.
-
-Sin embargo, sí recibe información sobre las respuestas anteriores para adaptar los retos. Por tanto, no debe describirse como un envío exclusivamente agregado o anónimo.
-
-Antes de abrir el servicio al público:
-
-- Configura límites de peticiones (Rate Limiting).
-- Valora incorporar Cloudflare Turnstile.
-- Controla el consumo y presupuesto de la API de Groq.
-- Revisa la política de privacidad y el tratamiento de datos del alumnado.
-- Mantén las claves de API exclusivamente en los secretos de Cloudflare.
-
-CORS no sustituye la autenticación ni los límites de uso.
+- Configura también una regla de rate limiting/WAF en Cloudflare para `/api/challenge`; el binding de Worker es aproximado.
+- Controla el presupuesto y consumo de Groq.
+- Revisa periódicamente los logs y respuestas 429/502, sin registrar contenido personal.
+- CORS no es autenticación: un cliente que no sea navegador puede llamar al endpoint. Si el servicio se abre a gran escala, añade una estrategia de autenticación o verificación de cliente adecuada.

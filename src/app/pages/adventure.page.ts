@@ -705,8 +705,19 @@ export class AdventurePage implements OnChanges {
     this.evidenceOpen = false;
 
     this.answers = [...(saved?.answers || [])];
-    this.questions = saved
+    const savedQuestions = saved
       ? this.data.byIds(this.id, grade, saved.ids)
+      : [];
+
+    // Si una partida antigua ya no coincide con el banco, se descarta completa.
+    if (saved && savedQuestions.length !== 12) {
+      this.progress.resetAttempt(this.id, grade);
+      saved = undefined;
+      this.answers = [];
+    }
+
+    this.questions = saved
+      ? savedQuestions
       : this.data.pick(this.id, grade);
     this.step = this.answers.length;
 
@@ -889,7 +900,7 @@ export class AdventurePage implements OnChanges {
   // =================================
 
   restart() {
-    this.progress.clear(this.id, this.prefs.grade());
+    this.progress.resetAttempt(this.id, this.prefs.grade());
     this.load();
     this.scrollDown();
   }

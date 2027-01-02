@@ -613,16 +613,11 @@ export class ProgressPage {
         adventures,
         history,
       });
-    } catch (error: any) {
-        console.error("ERRONKA AI challenge error:", error);
-        console.error("Respuesta del servidor:", error?.error);
-
-        const detail = error?.error?.detail;
-
-        this.aiError = detail
-          ? `Error de Groq: ${detail}`
-          : this.i18n.t('aiGenerationError');
-    }  finally {
+    } catch {
+      // No exponer detalles internos del Worker ni del proveedor de IA.
+      // La interfaz muestra un mensaje localizado y genérico.
+      this.aiError = this.i18n.t("aiGenerationError");
+    } finally {
       this.aiLoading = false;
     }
   }
@@ -847,7 +842,7 @@ export class ProgressPage {
   confirmDeleteAdventure(): void {
     if (!this.selected) return;
 
-    this.progress.clear(this.selected, this.prefs.grade());
+    this.progress.deleteProgress(this.selected, this.prefs.grade());
     this.deleteModalOpen = false;
     this.selected = null;
   }

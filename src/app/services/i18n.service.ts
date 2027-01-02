@@ -164,6 +164,21 @@ const eu: Record<string, string> = {
 
 
 
+  adventureTitlePlazas: "Plazen misterioa",
+  adventureTitleAire: "Airea lupapean",
+  adventureTitleTrafico: "GI-40ko enigma",
+  adventureTitleJuventud: "Gazteen aisialdiaren mapa",
+  narrativeTopicPlazas: "gizarte-etxeetako jarduerak",
+  narrativeTopicAire: "airearen kalitatea",
+  narrativeTopicTrafico: "GI-40ko trafikoa",
+  narrativeTopicJuventud: "gazteen aisialdia",
+  narrativeHello: "Kaixo! Ane naiz. Misterio bat ikertuko dugu.",
+  narrativeExplore: "Azter dezagun zer dioten datuek honi buruz: {topic}.",
+  narrativeDecision: "Zuk erabakiko duzu zer ondorio justifika ditzakegun. Ebidentziak kontsulta ditzakezu.",
+  narrativeStep3: "Lehen arrastoa dugu. Azter ditzagun kasuak.",
+  narrativeStep8: "Orain herritarren erabaki bat hartu behar dugu, ebidentzietan oinarrituta.",
+  narrativeStep9: "Erabil dezagun ikasitakoa beste egoera batean.",
+  narrativeAfterAnswer: "Ongi, ikerketaren atal hau amaitu dugu.",
 };
 const es: Record<string, string> = {
   openMenu: "Abrir menú",
@@ -327,12 +342,27 @@ const es: Record<string, string> = {
   confirmDelete: "Borrar",
   cancelDelete: "Cancelar",
   
+  adventureTitlePlazas: "El misterio de las plazas",
+  adventureTitleAire: "El aire bajo la lupa",
+  adventureTitleTrafico: "El enigma de la GI-40",
+  adventureTitleJuventud: "El mapa del ocio juvenil",
+  narrativeTopicPlazas: "las actividades de los centros cívicos",
+  narrativeTopicAire: "la calidad del aire",
+  narrativeTopicTrafico: "el tráfico de la GI-40",
+  narrativeTopicJuventud: "el ocio juvenil",
+  narrativeHello: "¡Hola! Soy Ane. Tenemos un misterio que investigar.",
+  narrativeExplore: "Vamos a descubrir qué nos cuentan los datos sobre {topic}.",
+  narrativeDecision: "Tú decides qué conclusiones podemos defender. Las evidencias están a tu disposición.",
+  narrativeStep3: "Ya tenemos una primera pista. Pasemos a investigar los casos.",
+  narrativeStep8: "Ahora toca tomar una decisión ciudadana basada en lo que sabemos.",
+  narrativeStep9: "Vamos a aplicar lo aprendido a una situación diferente.",
+  narrativeAfterAnswer: "Bien, hemos cerrado esta parte de la investigación.",
 };
 @Injectable({ providedIn: "root" })
 export class I18nService {
   private prefs = inject(PreferencesService);
-  t(key: string): string {
-    const lang = this.prefs.lang();
-    return (lang === "eu" ? eu : es)[key] ?? key;
+  t(key: string, language?: "es" | "eu"): string {
+    const currentLanguage = language ?? this.prefs.lang();
+    return (currentLanguage === "eu" ? eu : es)[key] ?? key;
   }
 }
